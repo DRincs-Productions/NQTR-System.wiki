@@ -1,6 +1,6 @@
 ### Quest system
 
-![alt text](/images/Quest.webp "Quest")
+![Quest](https://user-images.githubusercontent.com/67595890/178110166-5712ff8e-7b89-4caf-b3df-d8411e6bd575.jpg)
 
 The system of quests is a bit more complicated, it consists of Quests containing one or more Stages which in turn may contain one or more Goals. The stage can belong to the Quest or Stage dictionary.
 To create Quests you just have to enter the right values in Quests and Quest_stages.
