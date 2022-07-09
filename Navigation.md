@@ -78,7 +78,7 @@ define locations = {
 
 ## Map
 
-![alt text](/images/Map.webp "Map")
+![Map](https://user-images.githubusercontent.com/67595890/178110045-34cd7b96-5010-48bb-89a0-5598d5848fb0.jpg)
 
 I preferred not to create a map class. the reason why I preferred to create a list of maps is to give the possibility to create more maps to travel in.
 
