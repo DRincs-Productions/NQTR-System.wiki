@@ -102,7 +102,7 @@ define quest_stages = {
 
 ### Routine system
 
-![alt text](/images/Routine.webp "Routine")
+![Routine](https://user-images.githubusercontent.com/67595890/178110207-3b0d2932-dd08-4937-8897-47b65c70b33d.jpg)
 
 To skim the routines, simply compile df_routine and correctly add Commitment to sp_routine (the difference is explained later).
 The Commitment() class has the following parameters:
