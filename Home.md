@@ -1,1 +1,1 @@
-- Navigation and Map
+- [Navigation and Map](/Navigation)
