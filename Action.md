@@ -50,7 +50,7 @@ actions.pop("id_action")
 ```
 
 
-
+## Normal Action wich Picture in background
 
 Other parameters (not mandatory) are:
 
