@@ -1,6 +1,6 @@
 ### Talk system
 
-The Talk system is related to routines. As explained in [Routine system](#Routine-system) the TalkObject() classes are inserted in the following ways:
+The Talk system is related to routines. As explained in [Routine system](Routine-system) the TalkObject() classes are inserted in the following ways:
 
 ```renpy
 # This will start the default dialog
