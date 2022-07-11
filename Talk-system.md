@@ -8,18 +8,7 @@ TalkObject(bg=None)
 TalkObject(bg="bg alice terrace talk")
 ```
 
-The TalkObject () class has no required parameters, and has the following parameters:
-
-label_talk: is the label where the dialogue is located. 
-ch_secondary: for group dialogs, you need to specify other chs besides the primary ch (in process).
-
-bg_talk: is the image shown while speaking.
-
-bg_before_after: by default when the dialogue is finished the image before the dialogue is shown. otherwise specify in the bg_before_after parameter the image you want to show after the dialog.
-
-after_label_event: TODO:
-
-###### Talk system default
+## Talk system default
 
 As specified before if you don't specify label_talk in TalkObject() the default dialog will be started: first "label talk", after "label talk_menu".
 
