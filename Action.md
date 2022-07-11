@@ -53,17 +53,33 @@ actions.pop("id_action")
 ## Action wich Picture in background
 ![image](https://user-images.githubusercontent.com/67595890/178355639-21fe3fb0-1e93-4d61-9c5e-1aa8d227f0a6.png)
 
-Other parameters (not mandatory) are:
+These Actions have insert a button at the x,y position. 
 
-sp_room: it is used only in sp_actions (explained later), and is the place where the action will take place.
-IMPORTANT: specify in sp_room the id of the room where the action will take place.
+To create one just value the parameter `picture_in_background` and `xpos`, `ypos`
 
-icon_selected: if it is not icon_selected=None then in the icon_selected will be used for selected_idle & selected_hover
+**Info**: An Action can have both the side button and the x,y button
 
-tm_start & tm_stop: time when the event can be executed
+Add an Action wich Picture in background:
 
-day_start & day_deadline: day when the event will start. and the day when it will end, if it is in sp_actions it will be deleted
+(**code-snippets**: `DR_ActionAdd`) 
 
-is_in_room & xpos & ypos: if is_in_room=True then the action will not be in the buttons at the side, but is an image with xalign yalign position.
+```renpy
+$ actions["id_action"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", label_name = "label_be_started", rooms=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24)
+$ actions["deleted after 2 days"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", day_deadline=2)
+$ actions["will start after 2 days"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", day_start=3)
+```
 
+Add an Action wich Picture in background in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_value.rpy):
 
+(**code-snippets**: `DR_ActionAdd_in_dict`) 
+
+```renpy
+# dictionary editable at runtime, but it is strongly discouraged to pre-enter elements (dictionary contents are based only on saves)
+default actions = {}
+
+# habitual actions
+# dictionary that cannot be modified at runtime, only by modifying the code. (content is not based on saves, but from the code)
+define df_actions = {
+    "id_action" : Action(name = _("Name"),  button_icon = "/icon_url.webp", label_name = "label_be_started", rooms=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24),
+}
+```
