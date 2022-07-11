@@ -7,6 +7,21 @@ TalkObject(label_name="talk_sleep")
 TalkObject(bg=None)
 TalkObject(bg="bg alice terrace talk")
 ```
+
+
+To add the choices in talkch_choices:
+
+```renpy
+addTalkChoice(ch = "alice", choice_text = _("About the Ann"), label = "stage_talkalice")
+```
+
+To remove the choices in talkch_choices:
+
+```renpy
+delTalkChoice(ch = "alice", choice_text = _("About the Ann"))
+```
+
+
 ## Constants
 
 ```renpy
@@ -46,15 +61,3 @@ label talk:
 ```
 
 label talk_menu: is a label that shows the choices contained in talkch_choices.
-
-To add the choices in talkch_choices:
-
-```renpy
-addTalkChoice(ch = "alice", choice_text = _("About the Ann"), label = "stage_talkalice")
-```
-
-To remove the choices in talkch_choices:
-
-```renpy
-delTalkChoice(ch = "alice", choice_text = _("About the Ann"))
-```
