@@ -51,7 +51,7 @@ actions.pop("id_action")
 
 
 ## Action wich Picture in background
-![image](https://user-images.githubusercontent.com/67595890/178355483-2343eb47-7b5a-4371-a18b-c6ffedf91b1c.png)
+![image](https://user-images.githubusercontent.com/67595890/178355639-21fe3fb0-1e93-4d61-9c5e-1aa8d227f0a6.png)
 
 Other parameters (not mandatory) are:
 
