@@ -16,7 +16,7 @@ label take_product:
 ## Normal Actions (with side button)
 
 Add an Action:
-
+(code-snippets: `DR_ActionAdd`) 
 ```renpy
 $ actions["id_action"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", label_name = "label_be_started", rooms=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24)
 $ actions["deleted after 2 days"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", day_deadline=2)
