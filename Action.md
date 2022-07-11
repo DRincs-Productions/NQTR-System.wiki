@@ -13,7 +13,7 @@ label take_product:
     call screen room_navigation
 ```
 
-## Normal Actions
+## Normal Actions (with side button)
 
 Add an Action:
 
