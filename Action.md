@@ -26,13 +26,7 @@ day_start & day_deadline: day when the event will start. and the day when it wil
 
 is_in_room & xpos & ypos: if is_in_room=True then the action will not be in the buttons at the side, but is an image with xalign yalign position.
 
-Attention: for the icon you have to create the idle image with a name of your choice ("icon myroom"), and for selected_idle & selected_hover with the previous name + " a" ("icon myroom"). if you want to change this condition you have to change it in screens. I recommend the following way:
-
-```renpy
-image icon myroom = "location/myroom-icon.webp"
-
-image icon myroom a = im.MatrixColor("location/myroom-icon.webp", im.matrix.brightness(-0.5))
-```
+Attention: for the icon you have to create the idle image: [Special idle Icon](Special-idle-Icon)
 
 Add an Action:
 
