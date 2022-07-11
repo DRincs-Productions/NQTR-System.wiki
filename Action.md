@@ -2,7 +2,7 @@
 
 ![Action](https://user-images.githubusercontent.com/67595890/178110271-3a5f72ea-b6e9-4c39-9586-02e259d6f937.jpg)
 
-The Action() class is the fundamental element. It is mandatory to define name, icon and label, the unlima is the name of the label that will be called once the button is pressed.
+The [Action()](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action.rpy#L2) class is the fundamental element. It is mandatory to define name, icon and label, the unlima is the name of the label that will be called once the button is pressed.
 
 Label example:
 
