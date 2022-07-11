@@ -2,6 +2,8 @@
 
 The Talk system is related to routines. As explained in [Routine system](Routine-system) the TalkObject() classes are inserted in the following ways:
 
+IMPORTANT: If not specified it will start [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33) (explained later).
+
 ```renpy
 # This will start the default dialog
 Commitment(chs={"alice" : None}, ...)
@@ -12,8 +14,7 @@ Commitment(chs={"alice" : TalkObject(bg_before_after="bg alice roomsleep", label
 
 The TalkObject () class has no required parameters, and has the following parameters:
 
-label_talk: is the label where the dialogue is located. IMPORTANT: If not specified it will start "label talk" (explained later).
-
+label_talk: is the label where the dialogue is located. 
 ch_secondary: for group dialogs, you need to specify other chs besides the primary ch (in process).
 
 bg_talk: is the image shown while speaking.
