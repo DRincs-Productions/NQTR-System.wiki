@@ -11,11 +11,11 @@ TalkObject(bg="bg alice terrace talk")
 
 ```renpy
 define DEFAULT_LABEL_TALK = "talk"
-
 define DEFAULT_TALK_BUTTON_ICON = "/interface/action-talk.webp"
 ```
 
 `DEFAULT_LABEL_TALK`: in case `label_name` is not set this label will be started
+
 `DEFAULT_TALK_BUTTON_ICON`: in case `button_icon` is not use this icon
 
 ## Talk system default
