@@ -4,14 +4,36 @@
 
 The [Action class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action.rpy#L2) is the fundamental element.
 
-Label example:
+**Attention**: for the icon you have to create the idle image: [Special idle Icon](Special-idle-Icon)
 
+**Attention**:always close labels with `call screen room_navigation`.
+
+Example:
 ```renpy
-label order_product:
+label take_product:
     # Costume Code
-    # Important: must always end with "call screen room_navigation"
     call screen room_navigation
 ```
+
+## Normal Actions
+
+Add an Action:
+
+```renpy
+sp_actions["order_product"] = Action(_("Order product"), "/interface/action-pc.webp", label = "order_product", sp_room='my_room')
+```
+
+Remove an Action:
+
+```renpy
+sp_actions.pop('take_product')
+```
+
+
+Remove an Action:
+
+
+
 
 Other parameters (not mandatory) are:
 
@@ -26,28 +48,10 @@ day_start & day_deadline: day when the event will start. and the day when it wil
 
 is_in_room & xpos & ypos: if is_in_room=True then the action will not be in the buttons at the side, but is an image with xalign yalign position.
 
-**Attention**: for the icon you have to create the idle image: [Special idle Icon](Special-idle-Icon)
 
-Add an Action:
 
-```renpy
-sp_actions["order_product"] = Action(_("Order product"), "/interface/action-pc.webp", label = "order_product", sp_room='my_room')
-```
 
-Remove an Action:
 
-```renpy
-sp_actions.pop('take_product')
-```
-
-Remove an Action:
-
-```renpy
-label take_product:
-    # Costume Code
-    $ sp_actions.pop('take_product')
-    call screen room_navigation
-```
 
 ###### Habitual Action
 
