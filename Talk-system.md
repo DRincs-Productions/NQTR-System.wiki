@@ -2,12 +2,10 @@
 
 The Talk system is related to routines. As explained in [Routine system](Routine-system) the [TalkObject()](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk.rpy#L5) classes.
 
-```renpy
-# This will start the default dialog
-Commitment(chs={"alice" : None}, ...)
-Commitment(chs={"alice" : TalkObject(bg_before_after="bg alice roomsleep"}, ...)
-# Doing so will start label_talk of the TalkObject() class (explained later).
-Commitment(chs={"alice" : TalkObject(bg_before_after="bg alice roomsleep", label_talk="talk_sleep")}, ...)
+```python
+TalkObject(label_name="talk_sleep")
+TalkObject(bg=None)
+TalkObject(bg="bg alice terrace talk")
 ```
 
 The TalkObject () class has no required parameters, and has the following parameters:
