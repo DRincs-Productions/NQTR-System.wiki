@@ -1,6 +1,6 @@
 The [Action class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action.rpy#L2) is the fundamental element.
 
-**Attention**: for the icon you have to create the idle image: [Special idle Icon](Special-idle-Icon)
+**Attention**: for the icon you have to create the idle image: [Special idle Icon](Idle-Icon)
 
 **Attention**: always close labels with: `call screen room_navigation`
 
