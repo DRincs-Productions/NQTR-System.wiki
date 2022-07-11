@@ -26,7 +26,7 @@ day_start & day_deadline: day when the event will start. and the day when it wil
 
 is_in_room & xpos & ypos: if is_in_room=True then the action will not be in the buttons at the side, but is an image with xalign yalign position.
 
-Attention: for the icon you have to create the idle image: [Special idle Icon](Special-idle-Icon)
+**Attention**: for the icon you have to create the idle image: [Special idle Icon](Special-idle-Icon)
 
 Add an Action:
 
