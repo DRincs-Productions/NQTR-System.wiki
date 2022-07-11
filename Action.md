@@ -1,5 +1,3 @@
-![Action](https://user-images.githubusercontent.com/67595890/178110271-3a5f72ea-b6e9-4c39-9586-02e259d6f937.jpg)
-
 The [Action class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action.rpy#L2) is the fundamental element.
 
 **Attention**: for the icon you have to create the idle image: [Special idle Icon](Special-idle-Icon)
@@ -16,6 +14,7 @@ label take_product:
 ```
 
 ## Normal Actions (with side button)
+![image](https://user-images.githubusercontent.com/67595890/178352676-426ed046-e5be-4b98-8a23-444513d1c19c.png)
 
 Add an Action:
 
