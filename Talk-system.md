@@ -20,11 +20,12 @@ define DEFAULT_TALK_BUTTON_ICON = "/interface/action-talk.webp"
 
 ## Talk system default
 
-As specified before if you don't specify label_talk in TalkObject() the default dialog will be started: first [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33), after "label talk_menu".
+As specified before if you don't specify `label_name` the `DEFAULT_LABEL_TALK` will be started: first [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33), after "label talk_menu".
 
 ```renpy
 default talkch_choices = {}
 
+# label talk: is a label used to give the possibility to customize the dialog even more.
 label talk:
     if (talk_image != None):
         scene expression (talk_image) as bg
@@ -43,8 +44,6 @@ label talk:
     call talk_menu
     jump talk_end
 ```
-
-label talk: is a label used to give the possibility to customize the dialog even more.
 
 label talk_menu: is a label that shows the choices contained in talkch_choices.
 
