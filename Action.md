@@ -6,6 +6,8 @@ The [Action class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/
 
 **Attention**: always close labels with: `call screen room_navigation`
 
+**Info**: day_deadline & day_start must be >0, if not the value will be ignored
+
 Example:
 ```renpy
 label take_product:
