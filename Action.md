@@ -25,6 +25,21 @@ $ actions["deleted after 2 days"] = Action(name = _("Name"),  button_icon = "/ic
 $ actions["will start after 2 days"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", day_start=3)
 ```
 
+Add an Action in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_value.rpy):
+
+(**code-snippets**: `DR_ActionAdd_in_dict`) 
+
+```renpy
+# dictionary editable at runtime, but it is strongly discouraged to pre-enter elements (dictionary contents are based only on saves)
+default actions = {}
+
+# habitual actions
+# dictionary that cannot be modified at runtime, only by modifying the code. (content is not based on saves, but from the code)
+define df_actions = {
+    "id_action" : Action(name = _("Name"),  button_icon = "/icon_url.webp", label_name = "label_be_started", rooms=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24),
+}
+```
+
 Remove an Action:
 
 ```renpy
