@@ -35,7 +35,7 @@ define DEFAULT_TALK_BUTTON_ICON = "/interface/action-talk.webp"
 
 ## Talk system default
 
-As specified before if you don't specify `label_name` the `DEFAULT_LABEL_TALK` will be started: first [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33), after "label talk_menu".
+As specified before if you don't specify `label_name` the `DEFAULT_LABEL_TALK` will be started: first [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33), after [label talk_menu](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L10).
 
 ```renpy
 default talkch_choices = {}
@@ -60,4 +60,21 @@ label talk:
     jump talk_end
 ```
 
-label talk_menu: is a label that shows the choices contained in talkch_choices.
+```renpy
+# Opens the choice menu, with the various dialogs you can currently do with a ch
+label talk_menu:
+    # check if there is already a list of menu choices for talk_ch
+    # if it does not exist it creates it
+    if (talk_ch in talkch_choices.keys()):
+        $ talk_choices = talkch_choices[talk_ch]
+    else:
+        $ talk_choices = []
+
+    $ talk_choices.append((_("Back"), "talk_back"))
+    $ menu_result = menu(talk_choices)
+    # remove the item because otherwise every time I talk to a character more "Back" will be added (even if I have not understood why)
+    $ talk_choices.remove((_("Back"), "talk_back"))
+    $ del talk_choices
+    jump expression menu_result
+    return
+```
