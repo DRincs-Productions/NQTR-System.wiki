@@ -2,7 +2,7 @@
 
 The Talk system is related to routines. As explained in [Routine system](Routine-system) the TalkObject() classes are inserted in the following ways:
 
-IMPORTANT: If not specified it will start [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33) (explained: [here](#Talk-system-default))
+**IMPORTANT**: If not specified it will start [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33) (explained: [here](#Talk-system-default))
 
 ```renpy
 # This will start the default dialog
