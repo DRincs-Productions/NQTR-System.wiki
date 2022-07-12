@@ -11,8 +11,6 @@ label talk_alice:
     call screen room_navigation
 ```
 
-**IMPORTANT**: always close labels with: `call screen room_navigation` ( **[Undergoing Improvement](https://github.com/DRincs-Productions/NQTR-toolkit/issues/16)** )
-
 **IMPORTANT**: in case no particular value is set, default icon will be set based on `id_choice`, Explained here: [Character icon](Character-icon)
 
 ![image](https://user-images.githubusercontent.com/67595890/178539932-feb4f443-64d8-4b24-a030-9e536c00d1e9.png)
