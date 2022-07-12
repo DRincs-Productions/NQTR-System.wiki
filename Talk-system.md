@@ -6,7 +6,7 @@
 
 Example:
 ```renpy
-label take_product:
+label talk_alice:
     # Costume Code
     call screen room_navigation
 ```
