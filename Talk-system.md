@@ -24,23 +24,6 @@ TalkObject(bg="bg alice terrace talk")
 ```
 
 
-### Add an Talk Choice:
-
-(**code-snippets**: `DR_TalkChoiceAdd`) 
-
-```renpy
-$ addTalkChoice(id_choice = "character_name", choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
-```
-
-### Delete an Action
-
-(**code-snippets**: `DR_TalkChoiceDel`) 
-
-```renpy
-$ delTalkChoice(id_choice = "character_name", choice_text = _("Name"), dict_choices = talkch_choices)
-```
-
-
 ## Constants
 
 ```renpy
@@ -96,4 +79,20 @@ label talk_menu:
     $ del talk_choices
     jump expression menu_result
     return
+```
+
+### Add an Talk Choice in DEFAULT_LABEL_TALK:
+
+(**code-snippets**: `DR_TalkChoiceAdd`) 
+
+```renpy
+$ addTalkChoice(id_choice = "character_name", choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
+```
+
+### Delete an Action in DEFAULT_LABEL_TALK
+
+(**code-snippets**: `DR_TalkChoiceDel`) 
+
+```renpy
+$ delTalkChoice(id_choice = "character_name", choice_text = _("Name"), dict_choices = talkch_choices)
 ```
