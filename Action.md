@@ -18,6 +18,8 @@ label take_product:
 
 ### Add an Action in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_value.rpy):
 
+**Recommended**
+
 (**code-snippets**: `DR_ActionAdd_in_dict`) 
 
 ```renpy
@@ -32,7 +34,9 @@ define df_actions = {
 ```
 
 ### Add an Action:
+
 **Recommended only** if the action is used a few times
+
 (**code-snippets**: `DR_ActionAdd`) 
 
 ```renpy
