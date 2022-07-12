@@ -2,7 +2,7 @@ The [Action class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/
 
 **ATTENTION**: for the icon you have to create the idle image: [Special idle Icon](Idle-Icon)
 
-**IMPORTANT**: always close labels with: `call screen room_navigation`
+**IMPORTANT**: always close labels with: `call screen room_navigation` ( **Undergoing Improvement** )
 
 Example:
 ```renpy
