@@ -19,10 +19,12 @@ TalkObject(bg="bg alice terrace talk")
 $ addTalkChoice(id_choice = "character_name", choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
 ```
 
-To remove the choices in talkch_choices:
+### Delete an Action
+
+(**code-snippets**: `DR_TalkChoiceDel`) 
 
 ```renpy
-delTalkChoice(ch = "alice", choice_text = _("About the Ann"))
+$ delTalkChoice(id_choice = "character_name", choice_text = _("Name"), dict_choices = talkch_choices)
 ```
 
 
