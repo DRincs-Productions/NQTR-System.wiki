@@ -2,6 +2,15 @@
 
 **IMPORTANT**: If not specified it will start [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33) (explained: [here](#Talk-system-default))
 
+**IMPORTANT**: always close labels with: `call screen room_navigation` ( **[Undergoing Improvement](https://github.com/DRincs-Productions/NQTR-toolkit/issues/16)** )
+
+Example:
+```renpy
+label take_product:
+    # Costume Code
+    call screen room_navigation
+```
+
 ![image](https://user-images.githubusercontent.com/67595890/178539932-feb4f443-64d8-4b24-a030-9e536c00d1e9.png)
 
 The Talk system is related to routines. As explained in [Routine system](Routine-system) the [TalkObject()](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk.rpy#L5) classes.
