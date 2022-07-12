@@ -18,7 +18,7 @@ The [Act class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/gam
 ## Normal Actions (with side button)
 ![image](https://user-images.githubusercontent.com/67595890/178352676-426ed046-e5be-4b98-8a23-444513d1c19c.png)
 
-### Add an Action in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_value.rpy):
+### Add an Action in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_value.rpy)
 
 **Recommended**
 
