@@ -81,7 +81,7 @@ label talk_menu:
     return
 ```
 
-### Add an Talk Choice in DEFAULT_LABEL_TALK:
+### Add an Talk Choice in DEFAULT_LABEL_TALK
 
 (**code-snippets**: `DR_TalkChoiceAdd`) 
 
