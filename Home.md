@@ -1,5 +1,5 @@
 - [Action](Action)
-- [Navigation and Map](Navigation)
+- [Navigation and Map](Navigation-and-Map)
 - [Quest system](Quest)
 - [Talk system](Talk-system)
 - [Time system](Time-system)
