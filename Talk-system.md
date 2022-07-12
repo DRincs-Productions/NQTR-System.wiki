@@ -35,7 +35,7 @@ define DEFAULT_TALK_BUTTON_ICON = "/interface/action-talk.webp"
 
 `DEFAULT_TALK_BUTTON_ICON`: in case `button_icon` is not use this icon
 
-## Talk system default
+## Talk system default (Recommended)
 
 As specified before if you don't specify `label_name` the `DEFAULT_LABEL_TALK` will be started: first [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33), after [label talk_menu](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L10).
 
