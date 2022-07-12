@@ -13,6 +13,7 @@ The [Room class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/ga
 
 ```renpy
 define rooms = [
+        Room(id="id_room", id_location="house", name=_("My room"), icon="icon myroom", bg="bg myroom", id_actions = []),
         Room(id="my_room", id_location="house", name=_("MC room"), icon="icon myroom", bg="bg myroom", id_actions = ["sleep","nap",]), 
         Room(id="bathroom", id_location="house", name=_("Bathroom"), icon="icon bathroom", bg="bg bathroom"), 
         Room(id="lounge", id_location="house", name=_("Lounge"), icon="icon lounge", bg="bg lounge"), 
