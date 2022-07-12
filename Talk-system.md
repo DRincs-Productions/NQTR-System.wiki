@@ -11,10 +11,12 @@ TalkObject(bg="bg alice terrace talk")
 ```
 
 
-To add the choices in talkch_choices:
+### Add an Talk Choice:
+
+(**code-snippets**: `DR_TalkChoiceAdd`) 
 
 ```renpy
-addTalkChoice(ch = "alice", choice_text = _("About the Ann"), label = "stage_talkalice")
+$ addTalkChoice(id_choice = "character_name", choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
 ```
 
 To remove the choices in talkch_choices:
