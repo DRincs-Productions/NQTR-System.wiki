@@ -35,7 +35,7 @@ define df_actions = {
 }
 ```
 
-### Add an Action:
+### Add an Action
 
 **Recommended only** if the action is used a few times
 
@@ -47,7 +47,7 @@ $ actions["deleted after 2 days"] = Action(name = _("Name"),  button_icon = "/ic
 $ actions["will start after 2 days"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", day_start=3)
 ```
 
-### Remove an Action:
+### Remove an Action
 
 (**code-snippets**: `DR_ActionRemove`) 
 
@@ -65,7 +65,7 @@ To create one just value the parameter `picture_in_background` and `xpos`, `ypos
 
 **Info**: An Action can have both the side button and the x,y button
 
-### Add an Action wich Picture in background:
+### Add an Action wich Picture in background
 
 (**code-snippets**: `DR_ActionAdd_inBG`) 
 
@@ -73,7 +73,7 @@ To create one just value the parameter `picture_in_background` and `xpos`, `ypos
 $ actions["id_action"] = Action(name = _("Name"),  picture_in_background = "/icon_url.webp", label_name = "label_be_started", rooms=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24)
 ```
 
-### Add an Action wich Picture in background in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_value.rpy):
+### Add an Action wich Picture in background in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_value.rpy)
 
 (**code-snippets**: `DR_ActionAdd_inBG_in_dict`) 
 
