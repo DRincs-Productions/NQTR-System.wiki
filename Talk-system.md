@@ -8,7 +8,7 @@ Example:
 ```renpy
 label talk_alice:
     # Costume Code
-    call screen room_navigation
+    jump talk_end
 ```
 
 **IMPORTANT**: in case no particular value is set, default icon will be set based on `id_choice`, Explained here: [Character icon](Character-icon)
