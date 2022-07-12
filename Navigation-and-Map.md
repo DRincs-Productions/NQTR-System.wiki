@@ -1,6 +1,6 @@
-![Navigation](https://user-images.githubusercontent.com/67595890/178109985-6244ffe0-a7d6-426e-a26b-ac93ad8a300a.jpg)
+**INFO**: Navigation is based on defined dictionaries
 
-To create the navigation you only need to fill in the following variables correctly.
+![Navigation](https://user-images.githubusercontent.com/67595890/178109985-6244ffe0-a7d6-426e-a26b-ac93ad8a300a.jpg)
 
 ## Room
 
