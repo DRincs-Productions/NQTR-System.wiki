@@ -16,16 +16,6 @@ label take_product:
 ## Normal Actions (with side button)
 ![image](https://user-images.githubusercontent.com/67595890/178352676-426ed046-e5be-4b98-8a23-444513d1c19c.png)
 
-### Add an Action:
-
-(**code-snippets**: `DR_ActionAdd`) 
-
-```renpy
-$ actions["id_action"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", label_name = "label_be_started", rooms=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24)
-$ actions["deleted after 2 days"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", day_deadline=2)
-$ actions["will start after 2 days"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", day_start=3)
-```
-
 ### Add an Action in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_value.rpy):
 
 (**code-snippets**: `DR_ActionAdd_in_dict`) 
@@ -39,6 +29,16 @@ default actions = {}
 define df_actions = {
     "id_action" : Action(name = _("Name"),  button_icon = "/icon_url.webp", label_name = "label_be_started", rooms=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24),
 }
+```
+
+### Add an Action:
+**Recommended only** if the action is used a few times
+(**code-snippets**: `DR_ActionAdd`) 
+
+```renpy
+$ actions["id_action"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", label_name = "label_be_started", rooms=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24)
+$ actions["deleted after 2 days"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", day_deadline=2)
+$ actions["will start after 2 days"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", day_start=3)
 ```
 
 ### Remove an Action:
