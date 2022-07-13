@@ -29,7 +29,7 @@ define rooms = [
 
 ```renpy
 label start:
-    $ changeRoom("my_room", rooms, locations)
+    $ changeRoom(room_id = "my_room", rooms = rooms, locations = locations)
 ```
 
 ### Closed Room
