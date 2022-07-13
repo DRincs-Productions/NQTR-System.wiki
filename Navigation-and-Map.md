@@ -70,7 +70,7 @@ The [Location class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/mai
 
 ```renpy
 define locations = [
-        Location(id = "house", key_map="map", external_room_id="terrace", name=_("MC house"), icon="icon map home", xalign=0.3, yalign=0.2),
+        Location(id = "house_id", key_map="map", name=_("My house"), icon="icon map home", external_room_id="house_id_external_room", xalign=0.5, yalign=0.5),
 ]
 ```
 
