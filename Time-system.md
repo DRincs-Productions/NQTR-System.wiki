@@ -8,10 +8,17 @@ image bg annroom = "location/annroom-[tm.image_time].webp"
 
 The class that handles Time is [TimeHandler](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/time_handler.rpy#L22).
 
+## get_hour_name
 
+## get_weekday_name
 
+## new_hour
 
+## update_image_time
 
+## new_day
+
+## now_is_between
 
 now_is_between (self, end, start = 0): check if the current time is between start and end.
 
