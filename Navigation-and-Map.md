@@ -21,13 +21,15 @@ define rooms = [
         Room(id="terrace", location_id="house", name=_("Terrace"), icon="icon terrace", bg="bg terrace"), 
     ]
 ```
+### Change Room
 
-To select the room the player will be in at the beginning:
+**INFO**: changing the info will also change the current location
+
+(**code-snippets**: `DR_ChangeRoom`)
 
 ```renpy
 label start:
-    $ cur_room = rooms[0]
-    $ cur_location = locations[cur_room.location_id]
+    $ changeRoom("my_room", rooms, locations)
 ```
 
 ### Closed Room
