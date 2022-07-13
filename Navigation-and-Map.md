@@ -8,7 +8,7 @@
 
 The [Room class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_class.rpy#L9) is the fundamental element.
 
-### Add an Room in [list](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_value.rpy)
+### Add a Room in [list](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_value.rpy)
 
 (**code-snippets**: `DR_RoomAdd_in_list`)
 
