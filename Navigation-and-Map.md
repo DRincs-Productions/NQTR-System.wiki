@@ -32,7 +32,7 @@ label start:
     $ changeRoom(room_id = "my_room", rooms = rooms, locations = locations)
 ```
 
-## Closed Room
+## Closed Room (in progress)
 
 It is possible to make a room closed: ... is a dictionary of closed rooms (id=room_id : Commitment()), it is used in change_room and in after_wait closed rooms are deleted (every hour). the expiration time is .tm_stop, if you don't want a deadline: .tm_stop = None.
 The room will remain closed from tm_start to tm_stop, only if at least one NPC is present in it, if you want the room always closed: .chs = None.
@@ -62,15 +62,27 @@ Where to change the image of the closed door or customise the event? in closed_r
 
 ## Location
 
-In the Location() class it is mandatory to define id , key_map & external_room_id (id of the room which will be opened when moving from one location to another across the map).
+The [Location class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_class.rpy#L9) is the fundamental element.
 
-xalign yalign is for defining the position of the icon on the map.
+### Add a Location in [list](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_value.rpy)
+
+(**code-snippets**: `DR_LocationAdd_in_list`)
 
 ```renpy
-define locations = {
-        "house"     :   Location(id = "house", key_map="map", external_room_id="terrace", name=_("MC house"), icon="icon map home", xalign=0.3, yalign=0.2), 
-    }
+define locations = [
+        Location(id = "house", key_map="map", external_room_id="terrace", name=_("MC house"), icon="icon map home", xalign=0.3, yalign=0.2),
+]
 ```
+
+### Change Location
+
+( it is **not **recommended to use it, it makes more sense to use [**Change Room**](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Navigation-and-Map#change-room) )
+
+```renpy
+$ changeLocation(room_id = "my_location", locations = locations)
+```
+
+
 
 ## Map
 
