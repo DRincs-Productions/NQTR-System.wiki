@@ -33,8 +33,8 @@ I have also inserted a time block, which is unlocked by default: bl_values.get("
 ```renpy
 define block_spendtime_dialogue = _("You can't do that now")
 ```
-
-###### Time Label
+# label
+## Time Label
 
 To manage time I recommend using the label in [tool/time_label.rpy](/game/tool/time_label.rpy), or the Shares you find in [tool/action_label.rpy](/game/tool/action_label.rpy)
 
