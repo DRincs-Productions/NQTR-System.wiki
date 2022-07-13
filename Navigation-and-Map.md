@@ -62,7 +62,7 @@ Where to change the image of the closed door or customise the event? in closed_r
 
 ## Location
 
-The [Location class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_class.rpy#L9) is the fundamental element.
+The [Location class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_class.rpy#L28) is the fundamental element.
 
 ### Add a Location in [list](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_value.rpy)
 
