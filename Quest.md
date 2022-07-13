@@ -113,7 +113,7 @@ chs={"alice" : TalkObject(bg_before_after="bg alice roomsleep", label_talk="talk
 
 chs = {} (mandatory): list of characters (with whom you can [talk]()) participating in the routine,
 
-id_location & id_room: Id della [Location](#Location) & [Room](#Room)
+location_id & room_id: Id della [Location](#Location) & [Room](#Room)
 
 day_deadline: day on which it is deleted (only for sp_routine)
 
@@ -127,10 +127,10 @@ For character icons you have to compile [ch_icons]().
 
 ```renpy
 define df_routine = {
-        "alice_sleep"       :   Commitment(chs={"alice" : TalkObject(bg_before_after="bg alice roomsleep", label_talk="talk_sleep")}, tm_start=20, tm_stop=10, id_location="house", id_room="alice_room"),
-        "alice_lounge"      :   Commitment(chs={"alice" : TalkObject(bg_before_after=None, bg_talk=None)}, tm_start=10, tm_stop=14, id_location="house", id_room="lounge"),
+        "alice_sleep"       :   Commitment(chs={"alice" : TalkObject(bg_before_after="bg alice roomsleep", label_talk="talk_sleep")}, tm_start=20, tm_stop=10, location_id="house", room_id="alice_room"),
+        "alice_lounge"      :   Commitment(chs={"alice" : TalkObject(bg_before_after=None, bg_talk=None)}, tm_start=10, tm_stop=14, location_id="house", room_id="lounge"),
         "alice_go_school"   :   Commitment(chs={"alice" : TalkObject(bg_before_after=None, bg_talk=None)}, tm_start=10, tm_stop=14, name="school", type="no_week"),
-        "alice_read"        :   Commitment(chs={"alice" : TalkObject(bg_before_after="bg alice terrace", bg_talk="bg alice terrace talk")}, tm_start=14, tm_stop=20, id_location="house", id_room="terrace"),
+        "alice_read"        :   Commitment(chs={"alice" : TalkObject(bg_before_after="bg alice terrace", bg_talk="bg alice terrace talk")}, tm_start=14, tm_stop=20, location_id="house", room_id="terrace"),
     }
 ```
 

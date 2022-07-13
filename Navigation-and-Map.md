@@ -8,29 +8,26 @@
 
 The [Room class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_class.rpy#L9) is the fundamental element.
 
-
 ### Add an Room in [list](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_value.rpy)
 
-(**code-snippets**: `DR_RoomAdd_in_list`) 
+(**code-snippets**: `DR_RoomAdd_in_list`)
 
 ```renpy
 define rooms = [
-        Room(id="id_room", id_location="house", name=_("My room"), icon="icon myroom", bg="bg myroom", id_actions = []),
-        Room(id="my_room", id_location="house", name=_("MC room"), icon="icon myroom", bg="bg myroom", id_actions = ["sleep","nap",]), 
-        Room(id="bathroom", id_location="house", name=_("Bathroom"), icon="icon bathroom", bg="bg bathroom"), 
-        Room(id="lounge", id_location="house", name=_("Lounge"), icon="icon lounge", bg="bg lounge"), 
-        Room(id="terrace", id_location="house", name=_("Terrace"), icon="icon terrace", bg="bg terrace"), 
+        Room(id="room_id", location_id="house", name=_("My room"), icon="icon myroom", bg="bg myroom", action_ids = []),
+        Room(id="my_room", location_id="house", name=_("MC room"), icon="icon myroom", bg="bg myroom", action_ids = ["sleep","nap",]), 
+        Room(id="bathroom", location_id="house", name=_("Bathroom"), icon="icon bathroom", bg="bg bathroom"), 
+        Room(id="lounge", location_id="house", name=_("Lounge"), icon="icon lounge", bg="bg lounge"), 
+        Room(id="terrace", location_id="house", name=_("Terrace"), icon="icon terrace", bg="bg terrace"), 
     ]
 ```
-
-
 
 To select the room the player will be in at the beginning:
 
 ```renpy
 label start:
     $ cur_room = rooms[0]
-    $ cur_location = locations[cur_room.id_location]
+    $ cur_location = locations[cur_room.location_id]
 ```
 
 ### Closed Room
@@ -63,13 +60,13 @@ Where to change the image of the closed door or customise the event? in closed_r
 
 ## Location
 
-In the Location() class it is mandatory to define id , key_map & id_externalroom (id of the room which will be opened when moving from one location to another across the map).
+In the Location() class it is mandatory to define id , key_map & external_room_id (id of the room which will be opened when moving from one location to another across the map).
 
 xalign yalign is for defining the position of the icon on the map.
 
 ```renpy
 define locations = {
-        "house"     :   Location(id = "house", key_map="map", id_externalroom="terrace", name=_("MC house"), icon="icon map home", xalign=0.3, yalign=0.2), 
+        "house"     :   Location(id = "house", key_map="map", external_room_id="terrace", name=_("MC house"), icon="icon map home", xalign=0.3, yalign=0.2), 
     }
 ```
 

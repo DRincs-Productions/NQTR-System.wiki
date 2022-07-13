@@ -5,13 +5,14 @@
 **IMPORTANT**: always close labels with: `jump talk_end` ( **[Undergoing Improvement](https://github.com/DRincs-Productions/NQTR-toolkit/issues/16)** )
 
 Example:
+
 ```renpy
 label talk_alice:
     # Costume Code
     jump talk_end
 ```
 
-**IMPORTANT**: in case no particular value is set, default icon will be set based on `id_choice`, Explained here: [Character icon](Character-icon)
+**IMPORTANT**: in case no particular value is set, default icon will be set based on `choice_id`, Explained here: [Character icon](Character-icon)
 
 ![image](https://user-images.githubusercontent.com/67595890/178539932-feb4f443-64d8-4b24-a030-9e536c00d1e9.png)
 
@@ -22,7 +23,6 @@ TalkObject(label_name="talk_sleep")
 TalkObject(bg=None)
 TalkObject(bg="bg alice terrace talk")
 ```
-
 
 ## Constants
 
@@ -83,16 +83,16 @@ label talk_menu:
 
 ### Add an Talk Choice in DEFAULT_LABEL_TALK
 
-(**code-snippets**: `DR_TalkChoiceAdd`) 
+(**code-snippets**: `DR_TalkChoiceAdd`)
 
 ```renpy
-$ addTalkChoice(id_choice = "character_name", choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
+addTalkChoice(choice_id = "character_name", choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
 ```
 
 ### Delete an Action in DEFAULT_LABEL_TALK
 
-(**code-snippets**: `DR_TalkChoiceDel`) 
+(**code-snippets**: `DR_TalkChoiceDel`)
 
 ```renpy
-$ delTalkChoice(id_choice = "character_name", choice_text = _("Name"), dict_choices = talkch_choices)
+delTalkChoice(choice_id = "character_name", choice_text = _("Name"), dict_choices = talkch_choices)
 ```
