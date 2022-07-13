@@ -76,7 +76,7 @@ define locations = [
 
 ### Change Location
 
-( it is **not** recommended to use it, it makes more sense to use [**Change Room**](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Navigation-and-Map#change-room) )
+( it is **not** recommended to use it, it makes more sense to use [**Change Room**](#change-room) )
 
 ```renpy
 $ changeLocation(room_id = "my_location", locations = locations)
