@@ -28,6 +28,8 @@ define DEFAULT_BLOCK_SPENDTIME_DIALOGUE = _("You can't do that now")
 
 ### New Day
 
+(**code-snippets**: `DR_NewDay`)
+
 ```renpy
 call new_day
 call new_day(time_of_new_day = 9, close = False)
@@ -35,12 +37,17 @@ call new_day(time_of_new_day = 9, close = False)
 
 ### Wait
 
+(**code-snippets**: `DR_Wait`)
+
 ```renpy
 call wait
 call wait(wait_hour = 3, close = False)
 ```
 
 ### After spending time
+
+(**code-snippets**: `DR_ActionAdd_in_dict`)
+
 In case of manual time change use this Label as a closure
 ```renpy
 jump after_spending_time
@@ -52,6 +59,9 @@ The class that handles Time is [TimeHandler](https://github.com/DRincs-Productio
 The class has already been instantiated is to be preset [here](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/time_handler.rpy#L136)
 
 ### Now is between
+
+(**code-snippets**: `DR_NowIsBetween`)
+
 Check if the current time is between start and end
 
 ```renpy
