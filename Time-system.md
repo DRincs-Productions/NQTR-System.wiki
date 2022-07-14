@@ -41,7 +41,10 @@ call wait(wait_hour = 3, close = False)
 ```
 
 ### After spending time
-it is always started after a delay of
+In case of manual time change use this Label as a closure
+```renpy
+jump after_spending_time
+```
 
 ## time_handler
 
