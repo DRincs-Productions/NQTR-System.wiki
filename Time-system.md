@@ -4,6 +4,11 @@
 image bg annroom = "location/annroom-[tm.image_time].webp"
 ```
 
+INFO: To block the possibility of spending time:
+```renpy
+$ flags["not_can_spend_time"]=False
+```
+
 
 The class that handles Time is [TimeHandler](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/time_handler.rpy#L22).
 
