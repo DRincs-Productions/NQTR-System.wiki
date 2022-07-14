@@ -12,7 +12,11 @@ $ flags["not_can_spend_time"] = False
 $ flags["not_can_spend_time"] = True
 ```
 
+![image](https://user-images.githubusercontent.com/67595890/178841887-9a556da2-6e3d-4794-b4ff-cddf4cdb6440.png)
+
 ## Time Label
+
+( **Recommended** )
 
 To manage time I recommend using the label in [tool/time_label.rpy](/game/tool/time_label.rpy), or the Shares you find in [tool/action_label.rpy](/game/tool/action_label.rpy)
 
@@ -44,7 +48,6 @@ label sleep:
 
 The class that handles Time is [TimeHandler](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/time_handler.rpy#L22).
 
-![image](https://user-images.githubusercontent.com/67595890/178841887-9a556da2-6e3d-4794-b4ff-cddf4cdb6440.png)
 
 
 ### get_hour_name
