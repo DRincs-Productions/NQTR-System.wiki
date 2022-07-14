@@ -22,7 +22,8 @@ $ flags["not_can_spend_time"] = True
 
 ```renpy
 define DEFAULT_WAIT_HOUR = 1
-define DEFAULT_HOUR_OF_NEW_DAY = 9
+define DEFAULT_HOUR_OF_NEW_DAY = 5
+define DEFAULT_BLOCK_SPENDTIME_DIALOGUE = _("You can't do that now")
 ```
 
 ### New Day
