@@ -18,6 +18,13 @@ $ flags["not_can_spend_time"] = True
 
 ( **Recommended** )
 
+### Defalut Value
+
+```renpy
+define DEFAULT_WAIT_HOUR = 1
+define DEFAULT_HOUR_OF_NEW_DAY = 9
+```
+
 ### New Day
 
 ```renpy
