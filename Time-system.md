@@ -50,30 +50,30 @@ jump after_spending_time
 
 The class that handles Time is [TimeHandler](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/time_handler.rpy#L22).
 
-
-
-### get_hour_name
-
-### get_weekday_name
-
-### new_hour
-
-### update_image_time
-
-### new_day
-
-### now_is_between
-
-now_is_between (self, end, start = 0): check if the current time is between start and end.
-
-I have set by default that when you wait you wait for 1 hour, if you want to change for example to manage morning, afternoon, evening and night just change wait_hour to [tool/time_label.rpy](/game/tool/time_label.rpy)
+### Now is between
+Check if the current time is between start and end
 
 ```renpy
-define wait_hour = 1
+if (tm.now_is_between(start=routine.tm_start, end=routine.tm_stop)):
+    # ...
 ```
 
-I have also inserted a time block, which is unlocked by default: bl_values.get("block_spendtime") (guarda [bl_values]()). If it is active it displays the following text of the variable "block_spendtime_dialogue" which is in [tool/time_label.rpy](/game/tool/time_label.rpy)
+
+
+### New Day manualy
+Procedure **not recommended**, use appropriate [label](#Time-Label).
+
+**Tip**: use [**after_spending_time**](#After-spending-time) at the end
 
 ```renpy
-define block_spendtime_dialogue = _("You can't do that now")
+$ tm.new_day()
+```
+
+### New Houre manualy
+Procedure **not recommended**, use appropriate [label](#Time-Label).
+
+**Tip**: use [**after_spending_time**](#After-spending-time) at the end.
+
+```renpy
+$ tm.new_hour(3)
 ```
