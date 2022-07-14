@@ -40,6 +40,7 @@ call wait(wait_hour = 3, close = False)
 ```
 
 ### After spending time
+it is always started after a delay of
 
 ## time_handler
 
