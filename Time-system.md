@@ -49,6 +49,7 @@ jump after_spending_time
 ## Time Handler
 
 The class that handles Time is [TimeHandler](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/time_handler.rpy#L22).
+The class has already been instantiated is to be preset [here](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/time_handler.rpy#L136)
 
 ### Now is between
 Check if the current time is between start and end
