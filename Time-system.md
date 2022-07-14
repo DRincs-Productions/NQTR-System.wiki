@@ -18,31 +18,11 @@ $ flags["not_can_spend_time"] = True
 
 ( **Recommended** )
 
-To manage time I recommend using the label in [tool/time_label.rpy](/game/tool/time_label.rpy), or the Shares you find in [tool/action_label.rpy](/game/tool/action_label.rpy)
+### New Day
 
-```renpy
-label new_day:
-    #...
+### Wait
 
-label wait:
-    #...
-
-label after_wait:
-    # Used after an event or a wait, it updates valid values and makes various checks to know if there are any events in the current time
-```
-
-The following advice to customize to your liking:
-
-```renpy
-label wait_onehour:
-    #...
-
-label nap:
-    #...
-
-label sleep:
-    #...
-```
+### After spending time
 
 ## time_handler
 
