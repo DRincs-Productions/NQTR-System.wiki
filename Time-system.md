@@ -46,7 +46,7 @@ In case of manual time change use this Label as a closure
 jump after_spending_time
 ```
 
-## time_handler
+## Time Handler
 
 The class that handles Time is [TimeHandler](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/time_handler.rpy#L22).
 
