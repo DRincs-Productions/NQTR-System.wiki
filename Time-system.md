@@ -22,14 +22,14 @@ $ flags["not_can_spend_time"] = True
 
 ```renpy
 call new_day
-call new_day(time_of_new_day = 9, close=False)
+call new_day(time_of_new_day = 9, close = False)
 ```
 
 ### Wait
 
 ```renpy
 call wait
-call wait(wait_hour=3, close=False)
+call wait(wait_hour = 3, close = False)
 ```
 
 ### After spending time
