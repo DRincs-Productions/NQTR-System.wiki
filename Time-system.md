@@ -6,7 +6,7 @@ image bg annroom = "location/annroom-[tm.image_time].webp"
 
 **INFO**: To block the possibility of spending time:
 ```renpy
-$ flags["not_can_spend_time"]=False
+$ flags["not_can_spend_time"] = False
 ```
 
 
