@@ -84,6 +84,10 @@ $ changeLocation(room_id = "my_location", locations = locations)
 
 ### Go Previous room
 
+## Closed Room
+
+### is Closed Room
+
 ## Map ( **in progress** )
 
 ![Map](https://user-images.githubusercontent.com/67595890/178110045-34cd7b96-5010-48bb-89a0-5598d5848fb0.jpg)
