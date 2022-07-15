@@ -87,6 +87,7 @@ $ changeLocation(room_id = "my_location", locations = locations)
 ## Closed Room
 
 ### is Closed Room
+Check if the room is closed and deletes expired locked rooms. you want to add a room with no expiry date: tm_stop = None
 
 ## Map ( **in progress** )
 
