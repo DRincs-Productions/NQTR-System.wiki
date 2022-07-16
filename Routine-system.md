@@ -34,7 +34,7 @@ define df_routine = {
 (**code-snippets**: `DR_RoutineAdd`)
 
 ```renpy
-$ routine["stagealice1"] = Commitment(ch_talkobj_dict={"alice" : TalkObject()}, tm_start=14, tm_stop=20, location_id="house", room_id="terrace")
+$ routine["stagealice1"] = Commitment(ch_talkobj_dict={"alice" : None}, tm_start=14, tm_stop=20, location_id="house", room_id="terrace")
 ```
 
 ## Events
