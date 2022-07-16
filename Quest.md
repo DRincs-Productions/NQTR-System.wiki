@@ -35,7 +35,7 @@ quests["ann"].start()
 quests["alice"].nextStage()
 ```
 
-### Checks
+### If Quests level
 
 To check which stage number a Quest has arrived at:
 
