@@ -55,3 +55,8 @@ To implement it simply pass it by parameter to a [Commitment](#Commitment) `even
 ### Add an Event
 
 (**code-snippets**: `DR_EventAdd`)
+
+
+## Priority
+
+Returns the commitments of the ch (NCPs) in that Location at that time. Give priority to special commitment, and commitment with a valid tag.
