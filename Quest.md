@@ -4,7 +4,7 @@
 
 ## Quest
 
-The [Quest class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/quest.rpy#L25) is a set of stages, which follow each other in an orderly fashion.
+The [Quest class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/quest.rpy#L210) is a set of stages, which follow each other in an orderly fashion.
 
 ### Add an Quest
 
