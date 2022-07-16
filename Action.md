@@ -1,7 +1,7 @@
 
 **ATTENTION**: for the icon you have to create the idle image: [Special idle Icon](Idle-Icon)
 
-**IMPORTANT**: always close labels with: `call screen room_navigation` ( **[Undergoing Improvement](https://github.com/DRincs-Productions/NQTR-toolkit/issues/16)** )
+**IMPORTANT**: always close labels with: [Methods for closing a label](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Methods-for-closing-a-label)
 
 Example:
 
