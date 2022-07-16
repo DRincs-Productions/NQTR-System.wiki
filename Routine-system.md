@@ -1,5 +1,7 @@
 **INFO**: with `tag` you can customize some checks: [Tag](Tag)
 
+**INFO**: with `ch_talkobj_dict={"character_id" : TalkObject(bg="bg character_id location_id talk")` you can customize some checks: [Talk System](Talk-system)
+
 ![Routine](https://user-images.githubusercontent.com/67595890/178110207-3b0d2932-dd08-4937-8897-47b65c70b33d.jpg)
 
 ## Commitment
