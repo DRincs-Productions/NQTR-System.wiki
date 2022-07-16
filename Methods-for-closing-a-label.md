@@ -34,3 +34,6 @@ Use this in case of manual time change.
 jump after_spending_time
 ```
 
+## change_room(after_exit=True)
+
+## talk_end
