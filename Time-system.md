@@ -44,15 +44,6 @@ call wait
 call wait(wait_hour = 3, close = False)
 ```
 
-### After spending time
-
-(**code-snippets**: `DR_ActionAdd_in_dict`)
-
-In case of manual time change use this Label as a closure
-```renpy
-jump after_spending_time
-```
-
 ## Time Handler
 
 The class that handles Time is [TimeHandler](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/time_handler.rpy#L22).
