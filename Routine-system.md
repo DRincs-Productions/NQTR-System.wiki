@@ -43,4 +43,6 @@ $ routine["stagealice1"] = Commitment(ch_talkobj_dict={"alice" : None}, tm_start
 
 ## Events
 
-By Events we mean: a label that is automatically started as soon as the player is in a certain position and/or at a certain time and/or based on the tag check
+By Events we mean: a label that is automatically started as soon as the player is in a certain position and/or at a certain time and/or based on the tag check.
+
+To implement it simply pass it by parameter to a [Commitment](#Commitment) `event_label_name`
