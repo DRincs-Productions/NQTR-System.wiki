@@ -65,7 +65,7 @@ if (tm.now_is_between(start=routine.tm_start, end=routine.tm_stop)):
 ### New Day manualy
 Procedure **not recommended**, use appropriate [label](#Time-Label).
 
-**Tip**: use [**after_spending_time**](#After-spending-time) at the end
+**Tip**: use [**after_spending_time**](Methods-for-closing-a-label#jump-after_spending_time) at the end
 
 ```renpy
 $ tm.new_day()
@@ -74,7 +74,7 @@ $ tm.new_day()
 ### New Houre manualy
 Procedure **not recommended**, use appropriate [label](#Time-Label).
 
-**Tip**: use [**after_spending_time**](#After-spending-time) at the end.
+**Tip**: use [**after_spending_time**](Methods-for-closing-a-label#jump-after_spending_time) at the end.
 
 ```renpy
 $ tm.new_hour(3)
