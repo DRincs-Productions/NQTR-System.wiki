@@ -95,7 +95,8 @@ bl_values["goout"] = True
 ```
 
 
-## Closed Room ( **in progress** )
+## Closed Room
+( **[in progress](https://github.com/DRincs-Productions/NQTR-toolkit/issues/18)** )
 
 It is possible to make a room closed: ... is a dictionary of closed rooms (id=room_id : Commitment()), it is used in change_room and in after_wait closed rooms are deleted (every hour). the expiration time is .tm_stop, if you don't want a deadline: .tm_stop = None.
 The room will remain closed from tm_start to tm_stop, only if at least one NPC is present in it, if you want the room always closed: .chs = None.
