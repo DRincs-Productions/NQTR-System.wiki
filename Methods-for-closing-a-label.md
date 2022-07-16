@@ -37,3 +37,9 @@ jump after_spending_time
 ## call change_room(after_exit=True)
 
 ## talk_end
+
+```renpy
+label talk_alice:
+    # Costume Code
+    jump talk_end
+```
