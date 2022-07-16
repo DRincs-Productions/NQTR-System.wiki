@@ -2,15 +2,7 @@
 
 **IMPORTANT**: If not specified it will start [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33) (explained: [here](#Talk-system-default))
 
-**IMPORTANT**: always close labels with: `jump talk_end` ( **[Undergoing Improvement](https://github.com/DRincs-Productions/NQTR-toolkit/issues/16)** )
-
-Example:
-
-```renpy
-label talk_alice:
-    # Costume Code
-    jump talk_end
-```
+**IMPORTANT**: always close labels with: [talk_end](Methods-for-closing-a-label#jump-talk_end)
 
 **IMPORTANT**: in case no particular value is set, default icon will be set based on `choice_id`, Explained here: [Character icon](Character-icon)
 
