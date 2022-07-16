@@ -10,7 +10,7 @@ The [Commitment class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/m
 
 **Recommended**
 
-(**code-snippets**: `DR_CommitmentAdd_in_dictRoutine`)
+(**code-snippets**: `DR_RoutineAdd_in_dict`)
 
 ```renpy
 # dictionary editable at runtime, but it is strongly discouraged to pre-enter elements (dictionary contents are based only on saves)
@@ -26,19 +26,13 @@ define df_routine = {
 }
 ```
 
-These are the fixed routines in case there are no sp_routines for NCP at the current time, then the NCP will have to perform df_routines.
-Do not have a deadline.
 
-ATTENTION cannot be an event (a scene that starts as soon as the MC is in that room at that time), only sp_routines can be events.
+### Add an Commitment
 
-###### Special routine
+(**code-snippets**: `DR_RoutineAdd`)
 
 ```renpy
-default sp_routine = {}
+$ routine["stagealice1"] = Commitment(ch_talkobj_dict={"alice" : TalkObject()}, tm_start=14, tm_stop=20, location_id="house", room_id="terrace")
 ```
 
-Initially it will be voting and during the game routines will be added to change the position of the characters.
-
-They are added after completing missions or for some other reason.
-
-If there is another commitment in the default routine at the same time, it will be "overwritten"
+## Events
