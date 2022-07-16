@@ -27,16 +27,12 @@ The [Act class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/gam
 
 ```renpy
 # dictionary editable at runtime, but it is strongly discouraged to pre-enter elements (dictionary contents are based only on saves)
-default routine = {}
+default actions = {}
 
-# habitual routine
+# habitual actions
 # dictionary that cannot be modified at runtime, only by modifying the code. (content is not based on saves, but from the code)
-define df_routine = {
-        "alice_sleep"       :   Commitment(ch_talkobj_dict={"alice" : TalkObject(label_name="talk_sleep")}, tm_start=20, tm_stop=10, location_id="house", room_id="alice_room", bg="bg alice roomsleep"),
-        "alice_lounge"      :   Commitment(tm_start=10, tm_stop=14, location_id="house", room_id="lounge", bg=None),
-        "alice_go_school"   :   Commitment(tm_start=10, tm_stop=14, location_id="school", type="no_week", bg=None),
-        "alice_read"        :   Commitment(ch_talkobj_dict={"alice" : TalkObject(bg="bg alice terrace talk")}, tm_start=14, tm_stop=20, location_id="house", room_id="terrace", bg="bg alice terrace"),
-}
+define df_actions = {
+    "action_id" : Action(name = _("Name"),  button_icon = "/icon_url.webp", label_name = "label_be_started", rooms=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24),
 }
 ```
 
