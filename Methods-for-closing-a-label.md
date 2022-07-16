@@ -5,4 +5,10 @@ It is important to pay attention to the way you close a label. The reason is tha
 Closing the label with `return` is **REALLY RISKY**.
 
 
-In general use `call screen room_navigation`, this will make sure to bring the user to the navigation skim. But it will not do any search to see if anything has been changed in the meantime and will not start any [Event](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Routine-system#events).
+In general use `call screen room_navigation`, this will make sure to bring the user to the navigation skim. 
+
+**Pros**:
+* Really light
+
+**Cons**:
+* **Not do any search to see if anything has been changed** in the meantime and will not start any [Event](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Routine-system#events).
