@@ -66,7 +66,7 @@ $ changeLocation(room_id = "my_location", locations = locations)
 
 
 ## Map 
-( **in progress** )
+( [**in progress**](https://github.com/DRincs-Productions/NQTR-toolkit/issues/4) )
 
 ![Map](https://user-images.githubusercontent.com/67595890/178110045-34cd7b96-5010-48bb-89a0-5598d5848fb0.jpg)
 
@@ -97,7 +97,7 @@ bl_values["goout"] = True
 
 
 ## Closed Room
-( **[in progress](https://github.com/DRincs-Productions/NQTR-toolkit/issues/18)** )
+( [**in progress**](https://github.com/DRincs-Productions/NQTR-toolkit/issues/18) )
 
 It is possible to make a room closed: ... is a dictionary of closed rooms (id=room_id : Commitment()), it is used in change_room and in after_wait closed rooms are deleted (every hour). the expiration time is .tm_stop, if you don't want a deadline: .tm_stop = None.
 The room will remain closed from tm_start to tm_stop, only if at least one NPC is present in it, if you want the room always closed: .chs = None.
