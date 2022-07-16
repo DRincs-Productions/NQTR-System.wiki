@@ -4,6 +4,8 @@
 
 **IMPORTANT**: To get the list of character icons, the tool relies on ch_talkobj_dict, in case a you want to vacation the chance to arlare with the character a stratagem is: `ch_talkobj_dict={"alice" : None}`
 
+**IMPORTANT**: in case no particular value is set, default icon will be set based on dictionary key of ch_talkobj_dict, Explained here: [Character icon](Character-icon)
+
 ![Routine](https://user-images.githubusercontent.com/67595890/178110207-3b0d2932-dd08-4937-8897-47b65c70b33d.jpg)
 
 ## Commitment
