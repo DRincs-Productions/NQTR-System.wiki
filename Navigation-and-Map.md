@@ -123,3 +123,5 @@ jump after_wait
 ```
 
 Where to change the image of the closed door or customise the event? in closed_room_event.
+
+### is closed room
