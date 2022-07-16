@@ -3,26 +3,15 @@
 
 ## Commitment
 
-To skim the routines, simply compile df_routine and correctly add Commitment to sp_routine (the difference is explained later).
-The Commitment() class has the following parameters:
+The [Commitment class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/routine.rpy) is the fundamental element.
 
-tm_start & tm_stop (required): start time & end time
+![image](https://user-images.githubusercontent.com/67595890/178352676-426ed046-e5be-4b98-8a23-444513d1c19c.png)
 
-chs={"alice" : TalkObject(bg_before_after="bg alice roomsleep", label_talk="talk_sleep")
+### Add an Commitment in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/routine_value.rpy)
 
-chs = {} (mandatory): list of characters (with whom you can [talk]()) participating in the routine,
+**Recommended**
 
-location_id & room_id: Id della [Location](#Location) & [Room](#Room)
-
-day_deadline: day on which it is deleted (only for sp_routine)
-
-label_event: a scene that starts as soon as the MC is in that room at that time (only for sp_routine)
-
-name & type: have not been implemented
-
-For character icons you have to compile [ch_icons]().
-
-###### Default routine
+(**code-snippets**: `DR_CommitmentAdd_in_dictRoutine`)
 
 ```renpy
 define df_routine = {
