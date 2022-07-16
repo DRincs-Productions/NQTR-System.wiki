@@ -1,22 +1,14 @@
-### Quest system
-
-  ( [**in progress**](https://github.com/DRincs-Productions/NQTR-toolkit/issues/11) )
+( [**in progress**](https://github.com/DRincs-Productions/NQTR-toolkit/issues/11) )
 
 ![Quest](https://user-images.githubusercontent.com/67595890/178110166-5712ff8e-7b89-4caf-b3df-d8411e6bd575.jpg)
 
-The system of quests is a bit more complicated, it consists of Quests containing one or more Stages which in turn may contain one or more Goals. The stage can belong to the Quest or Stage dictionary.
-To create Quests you just have to enter the right values in Quests and Quest_stages.
+## Quest
 
-###### Quest
+The [Quest class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/quest.rpy#L25) is a set of stages, which follow each other in an orderly fashion.
 
-The Quest() class is a set of stages, which follow each other in an orderly fashion. It is mandatory to define id and title.
-In addition as description and stages_id the other parameters:
+### Add an Quest
 
-bg: in the information you can see the image inserted in bg, in case it is not defined in Stage
-
-development = True: when the quest is completed a text will be displayed explaining that this is the temporary end of the quest.
-
-icon & category: have not been implemented yet.
+(**code-snippets**: `DR_QuestAdd`)
 
 ```renpy
 define quests = {
@@ -28,18 +20,22 @@ define quests = {
 }
 ```
 
-To start a Quest:
+### Start a Quest
 
 ```renpy
 quests["alice"].start()
 quests["ann"].start()
 ```
 
-Move on to the next Stage, only if the Stage has been completed
+### Next Stage
+
+(only if the Stage has been completed)
 
 ```renpy
 quests["alice"].next_stage()
 ```
+
+### Checks
 
 To check which stage number a Quest has arrived at:
 
@@ -48,7 +44,7 @@ if (quests_levels["alice"] == 2):
     # ...
 ```
 
-###### Stage
+## Stage
 
 The Stage() class is the necle of the Quest system. It is mandatory to define idQuestOrTask: it is the id of the quest it belongs to, or it is the id of the [Task](#Task) (explained later).
 In addition as title, description, description_request and advice the other parameters:
