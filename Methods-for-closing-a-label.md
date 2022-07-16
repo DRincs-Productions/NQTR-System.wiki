@@ -8,6 +8,11 @@ Closing the label with `return` is **REALLY RISKY**.
 
 In general use `call screen room_navigation`, this will make sure to bring the user to the navigation skim. 
 
+```renpy
+call screen room_navigation
+```
+
+
 **Pros**:
 * Really light
 
