@@ -36,7 +36,7 @@ jump after_spending_time
 
 ## call change_room(after_exit=True)
 
-## talk_end
+## jump talk_end
 
 ```renpy
 label talk_alice:
