@@ -21,6 +21,7 @@ define rooms = [
         Room(id="terrace", location_id="house", name=_("Terrace"), icon="icon terrace", bg="bg terrace"), 
     ]
 ```
+
 ### Change Room
 
 **INFO**: changing the info will also change the current location
@@ -32,7 +33,6 @@ label start:
     $ changeRoom(room_id = "my_room", rooms = rooms, locations = locations)
 ```
 
-
 ### Go Previous room
 
 **IMPORTANT**: the chronology of rooms is only one, so be careful in using it
@@ -40,7 +40,6 @@ label start:
 ```renpy
 call go_previous_room
 ```
-
 
 ## Location
 
@@ -61,11 +60,11 @@ define locations = [
 ( it is **not** recommended to use it, it makes more sense to use [**Change Room**](#change-room) )
 
 ```renpy
-$ changeLocation(room_id = "my_location", locations = locations)
+changeLocation(room_id = "my_location", locations = locations)
 ```
 
+## Map
 
-## Map 
 ( [**in progress**](https://github.com/DRincs-Productions/NQTR-toolkit/issues/4) )
 
 ![Map](https://user-images.githubusercontent.com/67595890/178110045-34cd7b96-5010-48bb-89a0-5598d5848fb0.jpg)
@@ -95,8 +94,8 @@ Unlock the map:
 bl_values["goout"] = True
 ```
 
-
 ## Closed Room
+
 ( [**in progress**](https://github.com/DRincs-Productions/NQTR-toolkit/issues/18) )
 
 It is possible to make a room closed: ... is a dictionary of closed rooms (id=room_id : Commitment()), it is used in change_room and in after_wait closed rooms are deleted (every hour). the expiration time is .tm_stop, if you don't want a deadline: .tm_stop = None.

@@ -32,13 +32,12 @@ define df_routine = {
 }
 ```
 
-
 ### Add an Commitment
 
 (**code-snippets**: `DR_RoutineAdd`)
 
 ```renpy
-$ routine["stagealice1"] = Commitment(ch_talkobj_dict={"alice" : None}, tm_start=14, tm_stop=20, location_id="house", room_id="terrace")
+routine["stagealice1"] = Commitment(ch_talkobj_dict={"alice" : None}, tm_start=14, tm_stop=20, location_id="house", room_id="terrace")
 ```
 
 ## Events
@@ -53,10 +52,6 @@ To implement it simply pass it by parameter to a [Commitment](#Commitment) `even
 
 (**code-snippets**: `DR_EventAdd_in_dict`)
 
-
-
-
 ### Add an Event
 
 (**code-snippets**: `DR_EventAdd`)
-
