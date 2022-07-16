@@ -42,7 +42,7 @@ routine["stagealice1"] = Commitment(ch_talkobj_dict={"alice" : None}, tm_start=1
 
 ## Events
 
-**IMPORTANT**: in case at the end of the event the same event occurs again the event will be deleted (to avoid loops). to not delete it you can use some stratagems with these functions: 
+**IMPORTANT**: in case at the end of the event the same event occurs again the event will be deleted (to avoid loops). to not delete it you can use some stratagems with these functions: [Methods for closing a label](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Methods-for-closing-a-label)
 
 By Events we mean: a label that is automatically started as soon as the player is in a certain position and/or at a certain time and/or based on the tag check.
 
