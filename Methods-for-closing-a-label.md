@@ -34,7 +34,18 @@ Use this in case of manual time change.
 jump after_spending_time
 ```
 
+**Pros**:
+
+**Cons**:
+
 ## call change_room(after_exit=True)
+
+```renpy
+```
+
+**Pros**:
+
+**Cons**:
 
 ## jump talk_end
 
@@ -43,3 +54,7 @@ label talk_alice:
     # Costume Code
     jump talk_end
 ```
+
+**Pros**:
+
+**Cons**:
