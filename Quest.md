@@ -32,7 +32,7 @@ quests["ann"].start()
 (only if the Stage has been completed)
 
 ```renpy
-quests["alice"].next_stage()
+quests["alice"].nextStage()
 ```
 
 ### Checks
