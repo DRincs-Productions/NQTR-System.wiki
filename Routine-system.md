@@ -1,4 +1,4 @@
-**INFO**: with type you can customize some checks: [Tag]
+**INFO**: with type you can customize some checks: [Tag](Tag)
 
 ![Routine](https://user-images.githubusercontent.com/67595890/178110207-3b0d2932-dd08-4937-8897-47b65c70b33d.jpg)
 
