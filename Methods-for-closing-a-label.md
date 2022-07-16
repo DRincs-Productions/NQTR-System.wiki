@@ -15,3 +15,17 @@ In general use `call screen room_navigation`, this will make sure to bring the u
 * **Not do any search to see if anything has been changed** in the meantime
 * Will not start any [Event](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Routine-system#events)
 * Will not start any [Closed Room](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Navigation-and-Map#closed-room)
+
+## jump after_spending_time
+
+**IMPORTANT**: don't need it if you use [Time Label](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Time-system#time-label)
+
+Use this in case of manual time change.
+
+
+(**code-snippets**: `DR_ActionAdd_in_dict`)
+
+```renpy
+jump after_spending_time
+```
+
