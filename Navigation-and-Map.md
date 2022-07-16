@@ -35,7 +35,11 @@ label start:
 
 ### Go Previous room
 
+**IMPORTANT**: the chronology of rooms is only one, so be careful in using it
 
+```renpy
+call go_previous_room
+```
 
 
 ## Location
