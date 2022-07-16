@@ -32,7 +32,7 @@ define DEFAULT_BLOCK_SPENDTIME_DIALOGUE = _("You can't do that now")
 
 ```renpy
 call new_day
-call new_day(time_of_new_day = 9, close = False)
+call new_day(time_of_new_day = 9, after_exit = False)
 ```
 
 ### Wait
@@ -41,7 +41,7 @@ call new_day(time_of_new_day = 9, close = False)
 
 ```renpy
 call wait
-call wait(wait_hour = 3, close = False)
+call wait(wait_hour = 3, after_exit = False)
 ```
 
 ### After spending time
