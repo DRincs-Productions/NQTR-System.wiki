@@ -69,7 +69,7 @@ Is a class necessary for the proper functioning of a quest. (Quests are a list o
 
 ### Add a Stage
 
-(**code-snippets**: `DR_QuestAddStage`)
+(**code-snippets**: `DR_QuestStageAdd`)
 
 ```renpy
 define quest_stages = {
