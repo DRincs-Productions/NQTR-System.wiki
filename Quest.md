@@ -28,6 +28,20 @@ define quests = {
 quests["quest_id"].start()
 ```
 
+### Next Stage
+
+```renpy
+quests["quest_id"].nextStage()
+```
+
+### Next Stage Only it is completed
+
+(in process)
+
+```renpy
+quests["quest_id"].nextStageOnlyIsCompleted()
+```
+
 ### If Quests level
 
 To check which stage number a Quest has arrived at:
@@ -40,7 +54,6 @@ if (quests_levels["alice"] == 2):
 ## Stage
 
 Is a class necessary for the proper functioning of a quest. (Quests are a list of Stages).
-
 
 ### Add a Stage
 
@@ -61,18 +74,6 @@ define quest_stages = {
     "visit ann"             :   Stage(idQuestOrTask = "ann", title = _("Visit [an]"), 
     description = _("Go to the house of [an].")),
 }
-```
-
-### Next Stage
-
-```renpy
-current_quest_stages["quest_id"].nextStage()
-```
-
-### Next Stage Only it is completed
-
-```renpy
-current_quest_stages["quest_id"].nextStageOnlyIsCompleted()
 ```
 
 ## Task
@@ -96,6 +97,7 @@ To complete the goals use find()
 quests["quest_id"].start():
     quest_stages["stage_id"].addInCurrentQuestStages()
     current_quest_stages["quest_id"].start():
+        # self = current_quest_stages["quest_id"]
         self.request_check():
             self.active = True
 ```
@@ -103,10 +105,12 @@ quests["quest_id"].start():
 ### Checking whether it is completed
 
 ```python
-current_quest_stages["quest_id"].nextStageOnlyIsCompleted():
-  if self.isCompleted():
-      self.nextStage():
-          if: #if it's not the last quest:
-              quests["quest_id"].nextStage():
-                self.start(number_stages_completed_in_quest[self.id] + 1) # Start the cycle again
+quests["quest_id"].nextStageOnlyIsCompleted():
+    if current_quest_stages["quest_id"].isCompleted():
+        # self = quests["quest_id"]
+        self.nextStage():
+            self.afterNextStage():
+                # here look for any errors by reporting them
+                if: #if it's not the last quest:
+                    self.start(number_stages_completed_in_quest[self.id] + 1) # Start the cycle again
 ```
