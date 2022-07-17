@@ -60,12 +60,10 @@ if (number_stages_completed_in_quest["alice"] == 2):
     # ...
 ```
 
-### Add Days waiting before start
-
-Add days of waiting before it starts
+### Set Days required to start
 
 ```renpy
-$ quests["quest_id"].addDaysWaitingBeforeStart(day = 2)
+$ quests["quest_id"].SetDayNumberRequiredToStart(day = 2)
 ```
 
 ## Stage
