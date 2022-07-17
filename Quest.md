@@ -23,7 +23,7 @@ define quests = {
 (**code-snippets**: `DR_QuestStart`)
 
 ```renpy
-quests["quest_id"].start()
+$ quests["quest_id"].start()
 ```
 
 ### Next Stage
@@ -31,7 +31,7 @@ quests["quest_id"].start()
 (**code-snippets**: `DR_QuestNextStage`)
 
 ```renpy
-quests["quest_id"].nextStage()
+$ quests["quest_id"].nextStage()
 ```
 
 ### Next Stage Only it is completed
@@ -41,7 +41,7 @@ quests["quest_id"].nextStage()
 (in process)
 
 ```renpy
-quests["quest_id"].nextStageOnlyIsCompleted()
+$ quests["quest_id"].nextStageOnlyIsCompleted()
 ```
 
 ### If Number of Stages completed in Quest
@@ -60,7 +60,7 @@ if (number_stages_completed_in_quest["alice"] == 2):
 Add days of waiting before it starts
 
 ```renpy
-quests["quest_id"].addDaysWaitingBeforeStart(day = 2)
+$ quests["quest_id"].addDaysWaitingBeforeStart(day = 2)
 ```
 
 ## Stage
