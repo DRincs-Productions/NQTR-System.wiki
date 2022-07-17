@@ -108,5 +108,5 @@ current_quest_stages["quest_id"].nextStageOnlyIsCompleted():
       self.nextStage():
           if: #if it's not the last quest:
               quests["quest_id"].nextStage():
-                self.start(number_stages_completed_in_quest[self.id] + 1): # Start the cycle again
+                self.start(number_stages_completed_in_quest[self.id] + 1) # Start the cycle again
 ```
