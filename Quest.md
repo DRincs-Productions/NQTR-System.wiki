@@ -30,11 +30,15 @@ quests["quest_id"].start()
 
 ### Next Stage
 
+(**code-snippets**: `DR_QuestNextStage`)
+
 ```renpy
 quests["quest_id"].nextStage()
 ```
 
 ### Next Stage Only it is completed
+
+(**code-snippets**: `DR_QuestNextStageIfIsCompleted`)
 
 (in process)
 
@@ -42,12 +46,14 @@ quests["quest_id"].nextStage()
 quests["quest_id"].nextStageOnlyIsCompleted()
 ```
 
-### If Quests level
+### If Number of Stages completed in Quest
+
+(**code-snippets**: `DR_QuestIfNumberOfStagesCompleted`)
 
 To check which stage number a Quest has arrived at:
 
 ```renpy
-if (quests_levels["alice"] == 2):
+if (number_stages_completed_in_quest["alice"] == 2):
     # ...
 ```
 
