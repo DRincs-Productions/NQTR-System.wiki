@@ -10,9 +10,16 @@ The [Quest class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/g
 
 ```renpy
 define quests = {
+    "quest_id"  : Quest(id = "quest_id", title = _("Help [a]"), bg="quest quest_id",
+        stages_id = ["stages_id_1", "stages_id_2"],
+        description = _("Long Description"),
+        development = True
+    ),
+
     "alice"     :   Quest(id = "alice", title = _("Help [a]"), bg="bg alice terrace talk", 
-    stages_id = ["talk alice1", "order products", "take products", "talk alice2"], 
-    description = _("To learn more about how the repo works, Talk to [a]. \nGoing when she is there will automatically start an \"Event\" (see routine*.rpy to learn more). \nAfter that an action (action*.rpy) will be added to open the pc, in MC room. \n\n(during the quest you can talk to [a] and you will see her talking during the quests of the same Quest)")),
+        stages_id = ["talk alice1", "order products", "take products", "talk alice2"], 
+        description = _("To learn more about how the repo works, Talk to [a]. \nGoing when she is there will automatically start an \"Event\" (see routine*.rpy to learn more). \nAfter that an action (action*.rpy) will be added to open the pc, in MC room. \n\n(during the quest you can talk to [a] and you will see her talking during the quests of the same Quest)")
+    ),
 
     "ann"       :   Quest(id = "ann", title = _("Help [an]"), stages_id = ["talk al about ann"], development = True),
 }
