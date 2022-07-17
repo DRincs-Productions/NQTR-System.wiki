@@ -6,7 +6,7 @@
 
 The [Quest class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/quest.rpy#L210) is a set of stages, which follow each other in an orderly fashion.
 
-### Add an Quest
+### Add a Quest
 
 (**code-snippets**: `DR_QuestAdd`)
 
@@ -22,17 +22,10 @@ define quests = {
 
 ### Start a Quest
 
-```renpy
-quests["alice"].start()
-quests["ann"].start()
-```
-
-### Next Stage
-
-(only if the Stage has been completed)
+(**code-snippets**: `DR_QuestStart`)
 
 ```renpy
-quests["alice"].nextStage()
+quests["quest_id"].start()
 ```
 
 ### If Quests level
@@ -46,30 +39,10 @@ if (quests_levels["alice"] == 2):
 
 ## Stage
 
-The Stage() class is the necle of the Quest system. It is mandatory to define idQuestOrTask: it is the id of the quest it belongs to, or it is the id of the [Task](#Task) (explained later).
-In addition as title, description, description_request and advice the other parameters:
+Is a class necessary for the proper functioning of a quest. (Quests are a list of Stages).
 
-bg: in the information you can see the image inserted in bg
 
-goals = []: the [Goals](#Goal) to be passed (explained later)
-
-days_late: days_late must pass since we "reached" the stage to start it
-
-bl_requests = []: the [bl_values]() (explained later) must be set to True to start the quest
-
-```renpy
-quests_levels_requests = {
-    "quest id"  :   level,
-}
-```
-
-quests_levels_requests: to start the stage: quests_levels[quest] < level
-
-label_start: label which will be started at the beginning of the quest
-
-label_end: label which will be started at the end of the stage
-
-label_check: (has not been implemented yet)
+### Add a Stage
 
 ```renpy
 define quest_stages = {
@@ -90,10 +63,50 @@ define quest_stages = {
 }
 ```
 
+### Next Stage
+
+```renpy
+current_quest_stages["quest_id"].nextStage()
+```
+
+### Next Stage Only it is completed
+
+```renpy
+current_quest_stages["quest_id"].nextStageOnlyIsCompleted()
+```
+
 ## Task
+
+They are identical to the Quests, except that after completion they are not replaced by the next one, but eliminated.
 
 (in process)
 
 ## Goal
 
+Goal class, it has been designed to be included in the Stage class.
+To complete the goals use find()
+
 (in process)
+
+## Life cycle of a Quest
+
+### First phase (Initialize a Stage)
+
+```python
+quests["quest_id"].start():
+    quest_stages["stage_id"].addInCurrentQuestStages()
+    current_quest_stages["quest_id"].start():
+        self.request_check():
+            self.active = True
+```
+
+### Checking whether it is completed
+
+```python
+current_quest_stages["quest_id"].nextStageOnlyIsCompleted():
+  if self.isCompleted():
+      self.nextStage():
+          if: #if it's not the last quest:
+              quests["quest_id"].nextStage():
+                self.start(number_stages_completed_in_quest[self.id] + 1): # Start the cycle again
+```
