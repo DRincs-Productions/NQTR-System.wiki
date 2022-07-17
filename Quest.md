@@ -51,6 +51,14 @@ if (quests_levels["alice"] == 2):
     # ...
 ```
 
+### Add Days waiting before start
+
+Add days of waiting before it starts
+
+```renpy
+quests["quest_id"].addDaysWaitingBeforeStart(day = 2)
+```
+
 ## Stage
 
 Is a class necessary for the proper functioning of a quest. (Quests are a list of Stages).
@@ -75,6 +83,10 @@ define quest_stages = {
     description = _("Go to the house of [an].")),
 }
 ```
+
+### find
+
+(in process Goal)
 
 ## Task
 
