@@ -90,10 +90,10 @@ define quest_stages = {
 }
 ```
 
-###### Task
+## Task
 
 (in process)
 
-###### Goal
+## Goal
 
 (in process)
