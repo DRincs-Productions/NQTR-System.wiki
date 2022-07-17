@@ -1,5 +1,3 @@
-( [**in progress**](https://github.com/DRincs-Productions/NQTR-toolkit/issues/11) )
-
 ![Quest](https://user-images.githubusercontent.com/67595890/178110166-5712ff8e-7b89-4caf-b3df-d8411e6bd575.jpg)
 
 ## Quest
