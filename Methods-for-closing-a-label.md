@@ -46,15 +46,3 @@ jump after_spending_time
 **Pros**:
 
 **Cons**:
-
-## jump talk_end
-
-```renpy
-label talk_alice:
-    # Costume Code
-    jump talk_end
-```
-
-**Pros**:
-
-**Cons**:
