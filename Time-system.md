@@ -56,7 +56,7 @@ The class has already been instantiated is to be preset [here](https://github.co
 Check if the current time is between start and end
 
 ```renpy
-if (tm.now_is_between(start=routine.tm_start, end=routine.tm_stop)):
+if (now_is_between(start=routine.tm_start, end=routine.tm_stop)):
     # ...
 ```
 
