@@ -91,7 +91,7 @@ label check_goout:
 Unlock the map:
 
 ```renpy
-$ getFlags("goout") = True
+$ flags["goout"] = True
 ```
 
 ## Closed Room
