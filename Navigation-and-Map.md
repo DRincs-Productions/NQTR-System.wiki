@@ -60,7 +60,7 @@ define locations = [
 ( it is **not** recommended to use it, it makes more sense to use [**Change Room**](#change-room) )
 
 ```renpy
-changeLocation(room_id = "my_location", locations = locations)
+$ changeLocation(room_id = "my_location", locations = locations)
 ```
 
 ## Map
@@ -82,7 +82,7 @@ Please note that to check whether the map can be used I used check_goout in open
 ```renpy
 define block_goout_dialogue = _("Now is not the time to go outside")
 label check_goout:
-    if(bl_values.get("goout") == False):
+    if(not getFlags("goout")):
         "[block_goout_dialogue]"
         call screen room_navigation
     return
@@ -91,7 +91,7 @@ label check_goout:
 Unlock the map:
 
 ```renpy
-bl_values["goout"] = True
+$ getFlags("goout") = True
 ```
 
 ## Closed Room
