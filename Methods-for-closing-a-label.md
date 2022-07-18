@@ -7,15 +7,16 @@ Return is the **recommended method in basic cases**.
 
 **IMPORTANT**: it should not be used after a Jump otherwise it will cause the **game to end**.
 
-Pros:
+**Pros**:
 - Performance
-Cons:
+
+**Cons**:
 - Cannot be used after Jump
 - Does are the basic controls
 
 ## call screen room_navigation
 
-In general use `call screen room_navigation`, this will make sure to bring the user to the navigation skim.
+Use it in case you don't want to use the selected background later and don't know want any kind of event.
 
 ```renpy
 call screen room_navigation
@@ -23,13 +24,15 @@ call screen room_navigation
 
 **Pros**:
 
-* Really light
+- Performance
+- Can be used after Jump
 
 **Cons**:
 
-* **Not do any search to see if anything has been changed** in the meantime
-* Will not start any [Event](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Routine-system#events)
-* Will not start any [Closed Room](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Navigation-and-Map#closed-room)
+- Does not change the last background used
+- **Not do any search to see if anything has been changed** in the meantime
+- Will not start any [Event](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Routine-system#events)
+- Will not start any [Closed Room](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Navigation-and-Map#closed-room)
 
 ## jump after_spending_time
 
