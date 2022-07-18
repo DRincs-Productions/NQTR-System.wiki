@@ -3,16 +3,21 @@
 It is very important to understand how to close labels: to avoid ending the game prematurely, apply the most suitable backgrounds, controls on events...
 
 ## return
+
 Return is the **recommended method in basic cases**.
 
 **IMPORTANT**: it should not be used after a Jump otherwise it will cause the **game to end**.
 
 **Pros**:
+
 - Performance
+- Will not start any [Closed Room](Navigation-and-Map#closed-room)
+- Does are the basic controls: custom here `after_return_from_room_navigation`
 
 **Cons**:
+
 - Cannot be used after Jump
-- Does are the basic controls
+- Will not start any [Event](Routine-system#events)
 
 ## call screen room_navigation
 
@@ -31,32 +36,19 @@ call screen room_navigation
 
 - Does not change the last background used
 - **Not do any search to see if anything has been changed** in the meantime
-- Will not start any [Event](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Routine-system#events)
-- Will not start any [Closed Room](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Navigation-and-Map#closed-room)
+- Will not start any [Event](Routine-system#events)
+- Will not start any [Closed Room](Navigation-and-Map#closed-room)
 
-## jump after_spending_time
+## Add more controls
 
-**IMPORTANT**: don't need it if you use [Time Label](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Time-system#time-label)
-
-Use this in case of manual time change.
-
-(**code-snippets**: `DR_ActionAdd_in_dict`)
+to add more controls you can use:
 
 ```renpy
-jump after_spending_time
+call after_spending_time
 ```
-
-**Pros**:
-
-**Cons**:
-
-## call change_room(after_exit=True)
 
 ```renpy
+call change_room
 ```
 
-**Pros**:
-
-**Cons**:
-
-## scene expression (cur_room.bg) as bg
+in addition to the previous methods
