@@ -1,4 +1,3 @@
-( **[Undergoing Improvement](https://github.com/DRincs-Productions/NQTR-toolkit/issues/16)** )
 
 It is very important to understand how to close labels: to avoid ending the game prematurely, apply the most suitable backgrounds, controls on events...
 
