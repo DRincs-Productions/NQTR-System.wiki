@@ -5,6 +5,7 @@ image bg annroom = "location/annroom-[tm.image_time].webp"
 ```
 
 **INFO**: To block the possibility of spending time:
+
 ```renpy
 # to lock
 $ flags["not_can_spend_time"] = False
@@ -32,7 +33,7 @@ define DEFAULT_BLOCK_SPENDTIME_DIALOGUE = _("You can't do that now")
 
 ```renpy
 call new_day
-call new_day(time_of_new_day = 9, after_exit = False)
+call new_day(time_of_new_day = 9)
 ```
 
 ### Wait
@@ -41,7 +42,7 @@ call new_day(time_of_new_day = 9, after_exit = False)
 
 ```renpy
 call wait
-call wait(wait_hour = 3, after_exit = False)
+call wait(wait_hour = 3)
 ```
 
 ## Time Handler
@@ -60,9 +61,8 @@ if (now_is_between(start=routine.tm_start, end=routine.tm_stop)):
     # ...
 ```
 
-
-
 ### New Day manualy
+
 Procedure **not recommended**, use appropriate [label](#Time-Label).
 
 **Tip**: use [**after_spending_time**](Methods-for-closing-a-label#jump-after_spending_time) at the end
@@ -72,6 +72,7 @@ $ tm.new_day()
 ```
 
 ### New Houre manualy
+
 Procedure **not recommended**, use appropriate [label](#Time-Label).
 
 **Tip**: use [**after_spending_time**](Methods-for-closing-a-label#jump-after_spending_time) at the end.
