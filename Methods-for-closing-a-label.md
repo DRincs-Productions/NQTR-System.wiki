@@ -1,8 +1,17 @@
 ( **[Undergoing Improvement](https://github.com/DRincs-Productions/NQTR-toolkit/issues/16)** )
 
-It is important to pay attention to the way you close a label. The reason is that closing it incorrectly could cause the **game to end**, or not immediately seeing changes made using ill-advised methods (e.g., the wrong background or seeing a character icon in the wrong room).
+It is very important to understand how to close labels: to avoid ending the game prematurely, apply the most suitable backgrounds, controls on events...
 
-Closing the label with `return` is **REALLY RISKY**.
+## return
+Return is the **recommended method in basic cases**.
+
+**IMPORTANT**: it should not be used after a Jump otherwise it will cause the **game to end**.
+
+Pros:
+- Performance
+Cons:
+- Cannot be used after Jump
+- Does are the basic controls
 
 ## call screen room_navigation
 
