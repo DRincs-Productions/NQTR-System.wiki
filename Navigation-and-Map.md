@@ -14,11 +14,11 @@ The [Room class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/ga
 
 ```renpy
 define rooms = [
-        Room(id="room_id", location_id="house", name=_("My room"), icon="icon myroom", bg="bg myroom", action_ids = []),
-        Room(id="my_room", location_id="house", name=_("MC room"), icon="icon myroom", bg="bg myroom", action_ids = ["sleep","nap",]), 
-        Room(id="bathroom", location_id="house", name=_("Bathroom"), icon="icon bathroom", bg="bg bathroom"), 
-        Room(id="lounge", location_id="house", name=_("Lounge"), icon="icon lounge", bg="bg lounge"), 
-        Room(id="terrace", location_id="house", name=_("Terrace"), icon="icon terrace", bg="bg terrace"), 
+        Room(id="room_id", location_id="house", name=_("My room"), button_icon="icon myroom", bg="bg myroom", action_ids = []),
+        Room(id="my_room", location_id="house", name=_("MC room"), button_icon="icon myroom", bg="bg myroom", action_ids = ["sleep","nap",]), 
+        Room(id="bathroom", location_id="house", name=_("Bathroom"), button_icon="icon bathroom", bg="bg bathroom"), 
+        Room(id="lounge", location_id="house", name=_("Lounge"), button_icon="icon lounge", bg="bg lounge"), 
+        Room(id="terrace", location_id="house", name=_("Terrace"), button_icon="icon terrace", bg="bg terrace"), 
     ]
 ```
 
@@ -51,7 +51,7 @@ The [Location class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/mai
 
 ```renpy
 define locations = [
-        Location(id = "house_id", key_map="map", name=_("My house"), icon="icon map home", external_room_id="house_id_external_room", xalign=0.5, yalign=0.5),
+        Location(id = "house_id", key_map="map", name=_("My house"), picture_in_background="icon map home", external_room_id="house_id_external_room", xalign=0.5, yalign=0.5),
 ]
 ```
 
