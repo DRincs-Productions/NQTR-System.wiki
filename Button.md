@@ -6,6 +6,7 @@ Button is a component that is extended by other clessi (the classes that extend 
 * `hidden = False` (bool | str):
 * `button_icon: str`:
 * `button_icon_selected: str`:
+## Picture in Background
 * `picture_in_background: str`:
 * `picture_in_background_selected: str`:
 * `xalign: int`:
