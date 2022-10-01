@@ -1,7 +1,7 @@
 ## Implementation steps
-1. [Navigation and Map](Navigation-and-Map) there are a [Button](Button)
-2. [Time system](Time-system) this is a [Button](Button)
-3. [Action](Action) & read [Methods for closing a label](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Methods-for-closing-a-label) there are a [Button](Button)
+1. [Navigation and Map](Navigation-and-Map) there extend [Button](Button)
+2. [Time system](Time-system) this extend  [Button](Button)
+3. [Action](Action) & read [Methods for closing a label](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Methods-for-closing-a-label) there extend  [Button](Button)
 4. [Routine](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Routine-system) & Read [Talk system](Talk-system) & [Events](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Routine-system#events)
 5. [Quest system](Quest)
 
