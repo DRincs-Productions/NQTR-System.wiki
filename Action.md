@@ -13,7 +13,7 @@ label take_product:
 
 **INFO**: day_deadline & day_start must be >0, if not the value will be ignored
 
-The [Act class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action.rpy#L2) is the fundamental element.
+The [Act class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action.rpy#L2) is a [Button](Button).
 
 ## Normal Actions (with side button)
 
