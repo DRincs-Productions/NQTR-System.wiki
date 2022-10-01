@@ -6,7 +6,7 @@
 
 ## Room
 
-The [Room class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_class.rpy#L9) is the fundamental element.
+The [Room class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_class.rpy#L9) is a [Button](Button).
 
 ### Add a Room in [list](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_value.rpy)
 
@@ -43,7 +43,7 @@ call go_previous_room
 
 ## Location
 
-The [Location class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_class.rpy#L28) is the fundamental element.
+The [Location class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_class.rpy#L28) is a [Button](Button).
 
 ### Add a Location in [list](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_value.rpy)
 
