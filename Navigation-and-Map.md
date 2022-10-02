@@ -69,13 +69,30 @@ $ changeLocation(room_id = "my_location", locations = locations)
 
 ![Map](https://user-images.githubusercontent.com/67595890/178110045-34cd7b96-5010-48bb-89a0-5598d5848fb0.jpg)
 
-I preferred not to create a map class. the reason why I preferred to create a list of maps is to give the possibility to create more maps to travel in.
+### Add a Location in dict
+
+(**code-snippets**: `DR_MapAdd_in_dict`)
+
 
 ```renpy
-define map_images = {
-        "map"       :   "bg map",
-    }
+define maps = {
+    "map": Map(
+        name = _("Map"), bg = "bg map",
+        map_id_north = "nightcity",
+        map_id_south = None,
+        map_id_west = None,
+        map_id_east = None,
+    ),
+    "nightcity": Map(
+        name = _("Night City"), bg = "bg nightcity",
+        map_id_north = None,
+        map_id_south = "map",
+        map_id_west = None,
+        map_id_east = None,
+    ),
+}
 ```
+### Check Go Out
 
 Please note that to check whether the map can be used I used check_goout in open_map:
 
