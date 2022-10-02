@@ -65,6 +65,8 @@ $ changeLocation(room_id = "my_location", locations = locations)
 
 ## Map
 
+The Map class is a [Button](Button).
+
 ![image](https://user-images.githubusercontent.com/67595890/193451517-10110d6f-ffb2-4742-806a-980383658f81.png)
 
 
