@@ -65,8 +65,6 @@ $ changeLocation(room_id = "my_location", locations = locations)
 
 ## Map
 
-( [**in progress**](https://github.com/DRincs-Productions/NQTR-toolkit/issues/4) )
-
 ![Map](https://user-images.githubusercontent.com/67595890/178110045-34cd7b96-5010-48bb-89a0-5598d5848fb0.jpg)
 
 ### Add a Location in dict
