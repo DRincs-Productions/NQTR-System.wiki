@@ -93,6 +93,9 @@ Unlock the map:
 ```renpy
 $ flags["goout"] = True
 ```
+### Best sites for creating map images
+
+* [cyberpunk map](https://maps.piggyback.com/cyberpunk-2077/maps/night-city)
 
 ## Closed Room
 
