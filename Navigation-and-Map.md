@@ -65,7 +65,8 @@ $ changeLocation(room_id = "my_location", locations = locations)
 
 ## Map
 
-![Map](https://user-images.githubusercontent.com/67595890/178110045-34cd7b96-5010-48bb-89a0-5598d5848fb0.jpg)
+![image](https://user-images.githubusercontent.com/67595890/193451517-10110d6f-ffb2-4742-806a-980383658f81.png)
+
 
 ### Add a Location in dict
 
