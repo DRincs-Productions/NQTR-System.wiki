@@ -60,7 +60,7 @@ define locations = [
 ( it is **not** recommended to use it, it makes more sense to use [**Change Room**](#change-room) )
 
 ```renpy
-call change_location(room_id = "my_location")
+call change_location(location_id = "my_location")
 ```
 
 ## Map
