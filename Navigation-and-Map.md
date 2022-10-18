@@ -30,7 +30,7 @@ define rooms = [
 
 ```renpy
 label start:
-    $ changeRoom(room_id = "my_room", rooms = rooms, locations = locations)
+    call change_room(room_id = "my_room")
 ```
 
 ### Go Previous room
@@ -60,7 +60,7 @@ define locations = [
 ( it is **not** recommended to use it, it makes more sense to use [**Change Room**](#change-room) )
 
 ```renpy
-$ changeLocation(room_id = "my_location", locations = locations)
+call change_location(room_id = "my_location")
 ```
 
 ## Map
