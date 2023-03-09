@@ -6,8 +6,12 @@ Button is a component that is extended by other clessi (the classes that extend 
 * `hidden = False` (bool | str):
 * `button_icon: str`:
 * `button_icon_selected: str`:
-## Picture in Background
-**INFO**: Not all buttons have this option.    
+
+## Picture in Background  
+
+This option allows you to add an image with the button function to a specific location.
+this is very useful for adding elements in the room that you want to interact with. such as TV, character, or doors
+
 The following properties allow an image button to be attached to the position xalign yalign.    
 in case there is both `button_icon` and `picture_in_background` the system will show both where it makes sense to do so.    
 
