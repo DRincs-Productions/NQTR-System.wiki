@@ -16,8 +16,8 @@ $ flags["not_can_spend_time"] = True
 ![image](https://user-images.githubusercontent.com/67595890/178841887-9a556da2-6e3d-4794-b4ff-cddf4cdb6440.png)
 
 You can manage time through 
-* [renpy labels](Time-Label) ( **Recommended** )
-* [functions](Time-Handler)
+* [renpy labels](#Time-Label) ( **Recommended** )
+* [functions](#Time-Handler)
 
 ## Time Label
 
