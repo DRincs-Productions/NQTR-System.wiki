@@ -61,4 +61,4 @@ To implement it simply pass it by parameter to a [Commitment](#Commitment) `even
 
 ## Priority
 
-Returns the commitments of the ch (NCPs) in that Location at that time. Give priority to ActiveByTag after special commitment.
+Returns the commitments of the ch (NCPs) in that Location at that time. Prioritize the special commitment and then the first commitment found.
