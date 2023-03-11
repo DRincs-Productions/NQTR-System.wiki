@@ -109,7 +109,7 @@ label check_goout:
 Unlock the map:
 
 ```renpy
-$ flags["goout"] = True
+$ setFlags("goout", True)
 ```
 ### Best sites for creating map images
 

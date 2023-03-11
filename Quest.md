@@ -28,7 +28,7 @@ define quests = {
 (**code-snippets**: `DR_QuestStart`)
 
 ```renpy
-$ quests["quest_id"].start()
+$ quest_start(id = "quest_id")
 ```
 
 ### Next Stage
@@ -36,7 +36,7 @@ $ quests["quest_id"].start()
 (**code-snippets**: `DR_QuestNextStage`)
 
 ```renpy
-$ quests["quest_id"].nextStage()
+$ quest_nextStage(id = "quest_id")
 ```
 
 ### Next Stage Only it is completed
@@ -46,7 +46,7 @@ $ quests["quest_id"].nextStage()
 (in process)
 
 ```renpy
-$ quests["quest_id"].nextStageOnlyIsCompleted()
+$ quest_nextStageOnlyIsCompleted(id = "quest_id")
 ```
 
 ### If Number of Stages completed in Quest
@@ -63,7 +63,7 @@ if (number_stages_completed_in_quest["alice"] == 2):
 ### Set Days required to start
 
 ```renpy
-$ quests["quest_id"].SetDayNumberRequiredToStart(day = 2)
+$ quest_setDayNumberRequiredToStart(id = "quest_id", day = 2)
 ```
 
 ## Stage
@@ -115,7 +115,7 @@ To complete the goals use find()
 ### First phase (Initialize a Stage)
 
 ```python
-quests["quest_id"].start():
+quest_start(id = "quest_id"):
     quest_stages["stage_id"].addInCurrentQuestStages()
     current_quest_stages["quest_id"].start():
         # self = current_quest_stages["quest_id"]
@@ -126,7 +126,7 @@ quests["quest_id"].start():
 ### Checking whether it is completed
 
 ```python
-quests["quest_id"].nextStageOnlyIsCompleted():
+quest_nextStageOnlyIsCompleted(id = "quest_id"):
     if current_quest_stages["quest_id"].isCompleted():
         # self = quests["quest_id"]
         self.nextStage():

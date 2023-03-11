@@ -8,9 +8,9 @@ image bg annroom = "location/annroom-[tm.image_time].webp"
 
 ```renpy
 # to lock
-$ flags["not_can_spend_time"] = False
+$ setFlags("not_can_spend_time", False)
 # to unlock
-$ flags["not_can_spend_time"] = True
+$ setFlags("not_can_spend_time", True)
 ```
 
 ![image](https://user-images.githubusercontent.com/67595890/178841887-9a556da2-6e3d-4794-b4ff-cddf4cdb6440.png)
@@ -72,7 +72,7 @@ Procedure **not recommended**, use appropriate [label](#Time-Label).
 **Tip**: use [**after_spending_time**](Methods-for-closing-a-label#jump-after_spending_time) at the end
 
 ```renpy
-$ tm.new_day()
+$ new_day()
 ```
 
 ### New Houre manualy
@@ -82,5 +82,5 @@ Procedure **not recommended**, use appropriate [label](#Time-Label).
 **Tip**: use [**after_spending_time**](Methods-for-closing-a-label#jump-after_spending_time) at the end.
 
 ```renpy
-$ tm.new_hour(3)
+$ new_hour(3)
 ```
