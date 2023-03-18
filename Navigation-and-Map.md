@@ -43,7 +43,7 @@ call go_previous_room
 
 ## Location
 
-The [Location class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_class.rpy#L28) is a [Button](Button).
+The [Location class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/navigation.py#L53) is a [Button](Button).
 
 ### Add a Location in [list](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_value.rpy)
 
