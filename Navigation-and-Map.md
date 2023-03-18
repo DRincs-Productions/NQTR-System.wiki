@@ -6,7 +6,7 @@
 
 ## Room
 
-The [Room class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_class.rpy#L9) is a [Button](Button).
+The [Room class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/navigation.py#L10) is a [Button](Button).
 
 ### Add a Room in [list](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/nav_value.rpy)
 
