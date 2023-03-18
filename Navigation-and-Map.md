@@ -65,7 +65,7 @@ call change_location(location_id = "my_location")
 
 ## Map
 
-The Map class is a [Button](Button).
+The [Map class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/navigation.py#L92) is a [Button](Button).
 
 ![image](https://user-images.githubusercontent.com/67595890/193451517-10110d6f-ffb2-4742-806a-980383658f81.png)
 
