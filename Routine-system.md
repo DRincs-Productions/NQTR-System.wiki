@@ -10,7 +10,7 @@
 
 ## Commitment
 
-The [Commitment class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/routine.rpy) is the fundamental element.
+The [Commitment class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/quest.py#L56) is the fundamental element.
 
 ### Add an Commitment in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/routine_value.rpy)
 
