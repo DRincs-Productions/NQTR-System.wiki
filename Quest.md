@@ -2,7 +2,7 @@
 
 ## Quest
 
-The [Quest class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/quest.rpy#L210) is a set of stages, which follow each other in an orderly fashion.
+The [Quest class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/quest.py#L187) is a set of stages, which follow each other in an orderly fashion.
 
 ### Add a Quest
 
@@ -68,7 +68,7 @@ $ quest_setDayNumberRequiredToStart(id = "quest_id", day = 2)
 
 ## Stage
 
-Is a class necessary for the proper functioning of a quest. (Quests are a list of Stages).
+The [Stage class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/quest.py#L56) is a class necessary for the proper functioning of a quest. (Quests are a list of Stages).
 
 ### Add a Stage
 
