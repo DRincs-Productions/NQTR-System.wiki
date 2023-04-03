@@ -5,3 +5,8 @@
 4. [Routine](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Routine-system) & Read [Talk system](Talk-system) & [Events](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Routine-system#events)
 5. [Quest system](Quest)
 
+## Install & Migrations
+
+Insert Toolkit in your project: https://github.com/DRincs-Productions/NQTR-System#insert-toolkit-in-your-project
+
+Challog & Migrations
