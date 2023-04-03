@@ -9,4 +9,4 @@
 
 Insert Toolkit in your project: https://github.com/DRincs-Productions/NQTR-System#insert-toolkit-in-your-project
 
-Challog & Migrations
+Challog & Migrations: https://github.com/DRincs-Productions/NQTR-System/blob/main/CHANGELOG.md
