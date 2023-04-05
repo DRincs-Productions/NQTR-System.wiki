@@ -10,12 +10,12 @@ The [Quest class](https://github.com/DRincs-Productions/NQTR-System/blob/main/py
 
 ```renpy
 define quests = {
-    "quest_id"  : Quest(id = "quest_id", title = _("Help [a]"), bg="quest quest_id",
+    "quest_id"  : Quest(id = "quest_id", title = _("Help [a]"), background ="quest quest_id",
         stages_id = ["stages_id_1", "stages_id_2"],
         description = _("Long Description"),
         development = True
     ),
-    "alice"     :   Quest(id = "alice", title = _("Help [a]"), bg="bg alice terrace talk", 
+    "alice"     :   Quest(id = "alice", title = _("Help [a]"), background ="bg alice terrace talk", 
         stages_id = ["talk alice1", "order products", "take products", "talk alice2"], 
         description = _("To learn more about how the repo works, Talk to [a]. \nGoing when she is there will automatically start an \"Event\" (see routine*.rpy to learn more). \nAfter that an action (action*.rpy) will be added to open the pc, in MC room. \n\n(during the quest you can talk to [a] and you will see her talking during the quests of the same Quest)")
     ),
@@ -28,7 +28,7 @@ define quests = {
 (**code-snippets**: `DR_QuestStart`)
 
 ```renpy
-$ quest_start(id = "quest_id")
+quest_start(id = "quest_id")
 ```
 
 ### Next Stage
@@ -36,7 +36,7 @@ $ quest_start(id = "quest_id")
 (**code-snippets**: `DR_QuestNextStage`)
 
 ```renpy
-$ quest_nextStage(id = "quest_id")
+quest_nextStage(id = "quest_id")
 ```
 
 ### Next Stage Only it is completed
@@ -46,7 +46,7 @@ $ quest_nextStage(id = "quest_id")
 (in process)
 
 ```renpy
-$ quest_nextStageOnlyIsCompleted(id = "quest_id")
+quest_nextStageOnlyIsCompleted(id = "quest_id")
 ```
 
 ### If Number of Stages completed in Quest
@@ -63,7 +63,7 @@ if (number_stages_completed_in_quest["alice"] == 2):
 ### Set Days required to start
 
 ```renpy
-$ quest_setDayNumberRequiredToStart(id = "quest_id", day = 2)
+quest_setDayNumberRequiredToStart(id = "quest_id", day = 2)
 ```
 
 ## Stage

@@ -14,11 +14,11 @@ The [Room class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pyt
 
 ```renpy
 define rooms = [
-        Room(id="room_id", location_id="house", name=_("My room"), button_icon="icon myroom", bg="bg myroom", action_ids = []),
-        Room(id="my_room", location_id="house", name=_("MC room"), button_icon="icon myroom", bg="bg myroom", action_ids = ["sleep","nap",]), 
-        Room(id="bathroom", location_id="house", name=_("Bathroom"), button_icon="icon bathroom", bg="bg bathroom"), 
-        Room(id="lounge", location_id="house", name=_("Lounge"), button_icon="icon lounge", bg="bg lounge"), 
-        Room(id="terrace", location_id="house", name=_("Terrace"), button_icon="icon terrace", bg="bg terrace"), 
+        Room(id="room_id", location_id="house", name=_("My room"), button_icon="icon myroom", background ="bg myroom", action_ids = []),
+        Room(id="my_room", location_id="house", name=_("MC room"), button_icon="icon myroom", background ="bg myroom", action_ids = ["sleep","nap",]), 
+        Room(id="bathroom", location_id="house", name=_("Bathroom"), button_icon="icon bathroom", background ="bg bathroom"), 
+        Room(id="lounge", location_id="house", name=_("Lounge"), button_icon="icon lounge", background ="bg lounge"), 
+        Room(id="terrace", location_id="house", name=_("Terrace"), button_icon="icon terrace", background ="bg terrace"), 
     ]
 ```
 
@@ -69,23 +69,21 @@ The [Map class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pyth
 
 ![image](https://user-images.githubusercontent.com/67595890/193451517-10110d6f-ffb2-4742-806a-980383658f81.png)
 
-
 ### Add a Location in dict
 
 (**code-snippets**: `DR_MapAdd_in_dict`)
 
-
 ```renpy
 define maps = {
     "map": Map(
-        name = _("Map"), bg = "bg map",
+        name = _("Map"), background = "bg map",
         map_id_north = "nightcity",
         map_id_south = None,
         map_id_west = None,
         map_id_east = None,
     ),
     "nightcity": Map(
-        name = _("Night City"), bg = "bg nightcity",
+        name = _("Night City"), background = "bg nightcity",
         map_id_north = None,
         map_id_south = "map",
         map_id_west = None,
@@ -93,6 +91,7 @@ define maps = {
     ),
 }
 ```
+
 ### Check Go Out
 
 Please note that to check whether the map can be used I used check_goout in open_map:
@@ -109,8 +108,9 @@ label check_goout:
 Unlock the map:
 
 ```renpy
-$ setFlags("goout", True)
+setFlags("goout", True)
 ```
+
 ### Best sites for creating map images
 
 * [cyberpunk map](https://maps.piggyback.com/cyberpunk-2077/maps/night-city)

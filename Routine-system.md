@@ -1,6 +1,6 @@
 **INFO**: with `tag` you can customize some checks: [Tag](Tag)
 
-**INFO**: with `ch_talkobj_dict={"character_id" : TalkObject(bg="bg character_id location_id talk")` you can customize some checks: [Talk System](Talk-system)
+**INFO**: with `ch_talkobj_dict={"character_id" : TalkObject(background ="bg character_id location_id talk")` you can customize some checks: [Talk System](Talk-system)
 
 **IMPORTANT**: To get the list of character icons, the tool relies on ch_talkobj_dict, in case a you want to vacation the chance to arlare with the character a stratagem is: `ch_talkobj_dict={"alice" : None}`
 
@@ -25,10 +25,10 @@ default routine = {}
 # habitual routine
 # dictionary that cannot be modified at runtime, only by modifying the code. (content is not based on saves, but from the code)
 define df_routine = {
-        "alice_sleep"       :   Commitment(ch_talkobj_dict={"alice" : TalkObject(label_name="talk_sleep")}, tm_start=20, tm_stop=10, location_id="house", room_id="alice_room", bg="bg alice roomsleep"),
-        "alice_lounge"      :   Commitment(ch_talkobj_dict={"alice" : None}, tm_start=10, tm_stop=14, location_id="house", room_id="lounge", bg=None),
-        "alice_go_school"   :   Commitment(tm_start=10, tm_stop=14, location_id="school", type="no_week", bg=None),
-        "alice_read"        :   Commitment(ch_talkobj_dict={"alice" : TalkObject(bg="bg alice terrace talk")}, tm_start=14, tm_stop=20, location_id="house", room_id="terrace", bg="bg alice terrace"),
+        "alice_sleep"       :   Commitment(ch_talkobj_dict={"alice" : TalkObject(label_name="talk_sleep")}, tm_start=20, tm_stop=10, location_id="house", room_id="alice_room", background ="bg alice roomsleep"),
+        "alice_lounge"      :   Commitment(ch_talkobj_dict={"alice" : None}, tm_start=10, tm_stop=14, location_id="house", room_id="lounge", background =None),
+        "alice_go_school"   :   Commitment(tm_start=10, tm_stop=14, location_id="school", type="no_week", background =None),
+        "alice_read"        :   Commitment(ch_talkobj_dict={"alice" : TalkObject(background ="bg alice terrace talk")}, tm_start=14, tm_stop=20, location_id="house", room_id="terrace", bg="bg alice terrace"),
 }
 ```
 
@@ -46,7 +46,7 @@ routine["stagealice1"] = Commitment(ch_talkobj_dict={"alice" : None}, tm_start=1
 
 By Events we mean: a label that is automatically started as soon as the player is in a certain position and/or at a certain time and/or based on the tag check.
 
-To implement it simply pass it by parameter to a [Commitment](#Commitment) `event_label_name`
+To implement it simply pass it by parameter to a [Commitment](#commitment) `event_label_name`
 
 ### Add an Event in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/routine_value.rpy)
 
@@ -57,7 +57,6 @@ To implement it simply pass it by parameter to a [Commitment](#Commitment) `even
 ### Add an Event
 
 (**code-snippets**: `DR_EventAdd`)
-
 
 ## Priority
 
