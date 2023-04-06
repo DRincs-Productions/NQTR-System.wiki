@@ -32,7 +32,7 @@ default actions = {}
 # habitual actions
 # dictionary that cannot be modified at runtime, only by modifying the code. (content is not based on saves, but from the code)
 define df_actions = {
-    "action_id" : Action(name = _("Name"),  button_icon = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24),
+    "action_id" : Action(name = _("Name"),  button_icon = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], hour_start=0, hour_stop=24),
 }
 ```
 
@@ -43,7 +43,7 @@ define df_actions = {
 (**code-snippets**: `DR_ActionAdd`)
 
 ```renpy
-actions["action_id"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24)
+actions["action_id"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], hour_start=0, hour_stop=24)
 actions["deleted after 2 days"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", day_deadline=2)
 actions["will start after 2 days"] = Action(name = _("Name"),  button_icon = "/icon_url.webp", day_start=3)
 ```
@@ -71,7 +71,7 @@ To create one just value the parameter `picture_in_background` and `xpos`, `ypos
 (**code-snippets**: `DR_ActionAdd_inBG`)
 
 ```renpy
-actions["action_id"] = Action(name = _("Name"),  picture_in_background = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24)
+actions["action_id"] = Action(name = _("Name"),  picture_in_background = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], hour_start=0, hour_stop=24)
 ```
 
 ### Add an Action wich Picture in background in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_value.rpy)
@@ -85,6 +85,6 @@ default actions = {}
 # habitual actions
 # dictionary that cannot be modified at runtime, only by modifying the code. (content is not based on saves, but from the code)
 define df_actions = {
-    "action_id" : Action(name = _("Name"),  picture_in_background = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], tm_start=0, tm_stop=24),
+    "action_id" : Action(name = _("Name"),  picture_in_background = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], hour_start=0, hour_stop=24),
 }
 ```
