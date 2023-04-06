@@ -1,7 +1,7 @@
 **INFO**: To insert images that change over time:
 
 ```renpy
-image bg annroom = "location/annroom-[tm.image_time].webp"
+image bg annroom = "location/annroom-[tm.timeslot_number].webp"
 ```
 
 **INFO**: To block the possibility of spending time:
