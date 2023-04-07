@@ -9,8 +9,8 @@ The Talk system is related to routines. As explained in [Routine system](Routine
 
 ```python
 TalkObject(label_name="talk_sleep")
-TalkObject(background =None)
-TalkObject(background ="bg alice terrace talk")
+TalkObject(conversation_background = None)
+TalkObject(conversation_background = "bg alice terrace talk")
 ```
 
 ## Constants
