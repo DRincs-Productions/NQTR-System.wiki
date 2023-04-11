@@ -8,9 +8,9 @@
 The Talk system is related to routines. As explained in [Routine system](Routine-system) the [TalkObject()](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk.rpy#L5) classes extend [Button](Button).
 
 ```python
-TalkObject(name="talk_sleep")
-TalkObject(conversation_background = None)
-TalkObject(conversation_background = "bg alice terrace talk")
+TalkObject(name = "talk_sleep", label_name = "talk_sleep")
+TalkObject(name = "talk", conversation_background = None)
+TalkObject(name = "talk_alice_terrace", conversation_background = "bg alice terrace talk")
 ```
 
 ## Constants
