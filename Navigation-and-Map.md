@@ -99,7 +99,7 @@ Please note that to check whether the map can be used I used check_goout in open
 ```renpy
 define block_goout_dialogue = _("Now is not the time to go outside")
 label check_goout:
-    if(not getFlags("goout")):
+    if(not get_flags("goout")):
         "[block_goout_dialogue]"
         call screen room_navigation
     return
@@ -108,7 +108,7 @@ label check_goout:
 Unlock the map:
 
 ```renpy
-setFlags("goout", True)
+set_flags("goout", True)
 ```
 
 ### Best sites for creating map images

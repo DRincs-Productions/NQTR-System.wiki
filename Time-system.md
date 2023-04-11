@@ -8,9 +8,9 @@ image bg annroom = "location/annroom-[tm.timeslot_number].webp"
 
 ```renpy
 # to lock
-$ setFlags("not_can_spend_time", False)
+$ set_flags("not_can_spend_time", False)
 # to unlock
-$ setFlags("not_can_spend_time", True)
+$ set_flags("not_can_spend_time", True)
 ```
 
 ![image](https://user-images.githubusercontent.com/67595890/178841887-9a556da2-6e3d-4794-b4ff-cddf4cdb6440.png)
