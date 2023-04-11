@@ -116,7 +116,7 @@ To complete the goals use find()
 
 ```python
 quest_start(id = "quest_id"):
-    quest_stages["stage_id"].addInCurrentQuestStages()
+    quest_stages["stage_id"].add_in_current_stages()
     current_quest_stages["quest_id"].start():
         # self = current_quest_stages["quest_id"]
         self.request_check():
@@ -127,10 +127,10 @@ quest_start(id = "quest_id"):
 
 ```python
 quest_nextStageOnlyIsCompleted(id = "quest_id"):
-    if current_quest_stages["quest_id"].isCompleted():
+    if current_quest_stages["quest_id"].is_completed():
         # self = quests["quest_id"]
-        self.nextStage():
-            self.afterNextStage():
+        self.next_stage():
+            self.after_next_stage():
                 # here look for any errors by reporting them
                 if: #if it's not the last quest:
                     self.start(number_stages_completed_in_quest[self.id] + 1) # Start the cycle again
