@@ -36,7 +36,7 @@ quest_start(id = "quest_id")
 (**code-snippets**: `DR_QuestNextStage`)
 
 ```renpy
-quest_nextStage(id = "quest_id")
+quest_next_stage(id = "quest_id")
 ```
 
 ### Next Stage Only it is completed
@@ -46,7 +46,7 @@ quest_nextStage(id = "quest_id")
 (in process)
 
 ```renpy
-quest_nextStageOnlyIsCompleted(id = "quest_id")
+quest_next_stage_only_is_completed(id = "quest_id")
 ```
 
 ### If Number of Stages completed in Quest
@@ -63,7 +63,7 @@ if (number_stages_completed_in_quest["alice"] == 2):
 ### Set Days required to start
 
 ```renpy
-quest_setDayNumberRequiredToStart(id = "quest_id", day = 2)
+quest_add_required_days_to_start(id = "quest_id", day = 2)
 ```
 
 ## Stage
@@ -126,7 +126,7 @@ quest_start(id = "quest_id"):
 ### Checking whether it is completed
 
 ```python
-quest_nextStageOnlyIsCompleted(id = "quest_id"):
+quest_next_stage_only_is_completed(id = "quest_id"):
     if current_quest_stages["quest_id"].is_completed():
         # self = quests["quest_id"]
         self.next_stage():
