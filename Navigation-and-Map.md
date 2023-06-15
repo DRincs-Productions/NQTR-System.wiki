@@ -1,6 +1,6 @@
 **INFO**: Navigation is based on `Defined Dictionaries`: 
 * What this means is that it cannot be changed while the game is running. 
-* To change booleans at runtime use Flags.
+* To change booleans at runtime use [Flags](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags).
 * The benefit is not having to worry about rescues coming from different versions.
 
 **ATTENTION**: for the icon you have to create the idle image: [Special idle Icon](Idle-Icon)
