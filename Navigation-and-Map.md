@@ -11,7 +11,7 @@
 
 The [Room class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/navigation.py#L10) is a [Button](Button).
 
-### Add a Room in [list](//game/tool/nav_value.rpy)
+### Add a Room in [list](game/tool/nav_value.rpy)
 
 (**code-snippets**: `DR_RoomAdd_in_list`)
 
