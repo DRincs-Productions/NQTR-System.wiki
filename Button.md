@@ -11,7 +11,7 @@
 ### Picture in Background Properties
 
 This option allows you to add an image with the button function to a specific location.
-This is very useful for adding elements in the room that you want to interact with. for example: TV, character, doors...
+This is very useful for adding elements in the room that you want to interact with. (For example: TV, character, doors...)
 
 The following properties allow an image button to be attached to the position xalign yalign.    
 In case there is both `button_icon` and `picture_in_background` the system will show both where it makes sense to do so.    
