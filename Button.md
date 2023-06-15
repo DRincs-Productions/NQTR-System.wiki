@@ -1,11 +1,12 @@
 [Button](/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/button.py) is a component that is extended by other clessi (the classes that extend it year its functions and properties)
 ## Properties
-* `name: str` (requirement):
-* `label_name: str`: onClick label
-* `disabled = False` (bool | str):
-* `hidden = False` (bool | str):
-* `button_icon: str`:
-* `button_icon_selected: str`:
+* `name: Optional[str] = None`
+* `label_name: Optional[str] = None`
+* `button_icon: Optional[str] = None`
+* `button_icon_selected: Optional[str] = None`
+* `disabled: Union[bool, str] = False`
+* `hidden: Union[bool, str] = False`
+* `default_label_name: Optional[str] = None`
 
 ## Picture in Background  
 
@@ -15,7 +16,7 @@ This is very useful for adding elements in the room that you want to interact wi
 The following properties allow an image button to be attached to the position xalign yalign.    
 In case there is both `button_icon` and `picture_in_background` the system will show both where it makes sense to do so.    
 
-* `picture_in_background: str`:
-* `picture_in_background_selected: str`:
-* `xalign: int`:
-* `yalign: int`:
+* `picture_in_background: Optional[str] = None`
+* `picture_in_background_selected: Optional[str] = None`
+* `xalign: Optional[Union[int, float]] = None`
+* `yalign: Optional[Union[int, float]] = None`
