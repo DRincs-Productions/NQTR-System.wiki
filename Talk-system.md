@@ -1,7 +1,9 @@
 
-**IMPORTANT**: If not specified it will start [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33) (explained: [here](#Talk-system-default))
+***IMPORTANT***: If not specified it will start [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33) (explained: [here](#Talk-system-default))
 
-**IMPORTANT**: in case no particular value is set, default icon will be set based on `choice_id`, Explained here: [Character icon](Character-icon)
+***IMPORTANT***: in case no particular value is set, default icon will be set based on `choice_id`, Explained here: [Character icon](Character-icon)
+
+---
 
 ![image](https://user-images.githubusercontent.com/67595890/178539932-feb4f443-64d8-4b24-a030-9e536c00d1e9.png)
 
