@@ -5,7 +5,7 @@ image bg annroom = "location/annroom-[tm.timeslot_number].webp"
 ```
 
 
-#### Block the spending time:
+## Block the spending time:
 
 ```renpy
 # to lock
