@@ -8,7 +8,9 @@
 * `hidden: Union[bool, str] = False`
 * `default_label_name: Optional[str] = None`
 
-### Picture in Background Properties
+### Picture in Background
+
+Most classes that extend [Button](Button) have the ability to be used as a [Picture in Background](#Picture-in-Background)
 
 This option allows you to add an image with the button function to a specific location.
 This is very useful for adding elements in the room that you want to interact with. (For example: TV, character, doors...)
