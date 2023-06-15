@@ -2,6 +2,8 @@
 
 **ATTENTION**: for the icon you have to create the idle image: [Special idle Icon](Idle-Icon)
 
+---
+
 ![Navigation](https://user-images.githubusercontent.com/67595890/178109985-6244ffe0-a7d6-426e-a26b-ac93ad8a300a.jpg)
 
 ## Room
