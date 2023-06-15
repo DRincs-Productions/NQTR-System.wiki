@@ -1,4 +1,4 @@
-[Button](/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/button.py) is a component that is extended by other classes
+[Button](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/button.py) is a component that is extended by other classes
 ## Properties
 * `name: Optional[str] = None`
 * `label_name: Optional[str] = None`
