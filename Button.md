@@ -6,7 +6,7 @@
 * `button_icon_selected: Optional[str] = None`
 * `disabled: Union[bool, str] = False`
 * `hidden: Union[bool, str] = False`
-* `default_label_name: Optional[str] = None`
+* `default_label_name: Optional[str] = None`: used only by the system
 
 ### Picture in Background
 
