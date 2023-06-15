@@ -8,7 +8,7 @@
 * `hidden: Union[bool, str] = False`
 * `default_label_name: Optional[str] = None`
 
-## Picture in Background  
+### Picture in Background Properties
 
 This option allows you to add an image with the button function to a specific location.
 This is very useful for adding elements in the room that you want to interact with. such as TV, character, or doors
