@@ -1,7 +1,7 @@
 ***INFO***: Navigation is based on `Constants`: 
-* What this means is that it cannot be changed while the game is running. 
-* To change booleans at runtime use [Flags](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags).
-* The benefit is not having to worry about rescues coming from different versions.
+* What this means is that it cannot be changed while the game is running
+* This element exploits: [Flags - Ability to edit flags in constants](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags#ability-to-edit-flags-in-constants)
+* The benefit is not having to worry about rescues coming from different versions
 
 **ATTENTION**: for the icon you have to create the idle image: [Special idle Icon](Idle-Icon)
 
