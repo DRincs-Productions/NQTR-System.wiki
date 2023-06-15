@@ -1,4 +1,4 @@
-Button is a component that is extended by other clessi (the classes that extend it year its functions and properties)
+[Button](/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/button.py) is a component that is extended by other clessi (the classes that extend it year its functions and properties)
 ## Properties
 * `name: str` (requirement):
 * `label_name: str`: onClick label
