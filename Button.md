@@ -15,8 +15,8 @@ Most classes that extend [Button](Button) have the ability to be used as a [Pict
 This option allows you to add an image with the button function to a specific location.
 This is very useful for adding elements in the room that you want to interact with. (For example: TV, character, doors...)
 
-The following properties allow an image button to be attached to the position xalign yalign.    
-In case there is both `button_icon` and `picture_in_background` the system will show both where it makes sense to do so.    
+To use this option just give a value to picture_in_background instead of button_icon.  
+In case both are valued you will see 2 pictures the [Button](Button) and [Picture in Background](#Picture-in-Background)
 
 * `picture_in_background: Optional[str] = None`
 * `picture_in_background_selected: Optional[str] = None`
