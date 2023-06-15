@@ -18,7 +18,7 @@ This is very useful for adding elements in the room that you want to interact wi
 To use this option just give a value to picture_in_background instead of button_icon.  
 In case both are valued you will see 2 pictures the [Button](Button) and [Picture in Background](#Picture-in-Background)
 
-The following properties serve only to [Picture in Background](#Picture-in-Background):
+The following properties are used only for  [Picture in Background](#Picture-in-Background):
 
 * `picture_in_background: Optional[str] = None`
 * `picture_in_background_selected: Optional[str] = None`
