@@ -1,4 +1,9 @@
-[Button](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/button.py) is a component that is extended by other classes
+[Button](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/button.py) is a component that is extended by other classes.
+
+***INFO***: This element exploits: [Flags - Ability to edit flags in constants](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags#ability-to-edit-flags-in-constants)
+
+
+
 ## Properties
 * `name: Optional[str] = None`
 * `label_name: Optional[str] = None`
