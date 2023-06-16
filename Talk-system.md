@@ -77,7 +77,8 @@ label talk_menu:
 (**code-snippets**: `DR_TalkChoiceAdd`)
 
 ```renpy
-add_talk_choice(choice_id = "character_name", choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
+python:
+    add_talk_choice(choice_id = "character_name", choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
 ```
 
 ### Delete an Action in DEFAULT_LABEL_TALK
@@ -85,5 +86,6 @@ add_talk_choice(choice_id = "character_name", choice_text = _("Name"), label_nam
 (**code-snippets**: `DR_TalkChoiceDel`)
 
 ```renpy
-del_talk_choice(choice_id = "character_name", choice_text = _("Name"), dict_choices = talkch_choices)
+python:
+    del_talk_choice(choice_id = "character_name", choice_text = _("Name"), dict_choices = talkch_choices)
 ```

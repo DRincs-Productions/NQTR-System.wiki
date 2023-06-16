@@ -1,4 +1,5 @@
 ## Implementation steps
+
 1. [Navigation and Map](Navigation-and-Map) there extend [Button](Button)
 2. [Time system](Time-system) this extend  [Button](Button)
 3. [Action](Action) & read [Methods for closing a label](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Methods-for-closing-a-label) there extend  [Button](Button)
@@ -7,6 +8,6 @@
 
 ## Install & Migrations
 
-Insert Toolkit in your project: https://github.com/DRincs-Productions/NQTR-System#insert-toolkit-in-your-project
+Insert Toolkit in your project: <https://github.com/DRincs-Productions/NQTR-System#insert-toolkit-in-your-project>
 
-Challog & Migrations: https://github.com/DRincs-Productions/NQTR-System/blob/main/CHANGELOG.md
+Challog & Migrations: <https://github.com/DRincs-Productions/NQTR-System/blob/main/CHANGELOG.md>

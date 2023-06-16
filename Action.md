@@ -52,7 +52,8 @@ actions["will start after 2 days"] = Action(name = _("Name"),  button_icon = "/i
 (**code-snippets**: `DR_ActionRemove`)
 
 ```renpy
-$ actions.pop("action_id")
+python:
+    actions.pop("action_id")
 ```
 
 ## Action wich Picture in background

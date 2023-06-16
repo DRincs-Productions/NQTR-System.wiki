@@ -2,9 +2,8 @@
 
 ***INFO***: This element exploits: [Flags - Ability to edit flags in constants](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags#ability-to-edit-flags-in-constants)
 
-
-
 ## Properties
+
 * `name: Optional[str] = None`
 * `label_name: Optional[str] = None`
 * `button_icon: Optional[str] = None`
@@ -15,15 +14,15 @@
 
 ### Picture in Background
 
-Most classes that extend [Button](Button) have the ability to be used as a [Picture in Background](#Picture-in-Background)
+Most classes that extend [Button](Button) have the ability to be used as a [Picture in Background](#picture-in-background)
 
 This option allows you to add an image with the button function to a specific location.
 This is very useful for adding elements in the room that you want to interact with. (For example: TV, character, doors...)
 
 To use this option just give a value to picture_in_background instead of button_icon.  
-In case both are valued you will see 2 pictures the [Button](Button) and [Picture in Background](#Picture-in-Background)
+In case both are valued you will see 2 pictures the [Button](Button) and [Picture in Background](#picture-in-background)
 
-The following properties are used only for  [Picture in Background](#Picture-in-Background):
+The following properties are used only for  [Picture in Background](#picture-in-background):
 
 * `picture_in_background: Optional[str] = None`
 * `picture_in_background_selected: Optional[str] = None`

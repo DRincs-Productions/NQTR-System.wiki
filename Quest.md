@@ -28,7 +28,8 @@ define quests = {
 (**code-snippets**: `DR_QuestStart`)
 
 ```renpy
-quest_start(id = "quest_id")
+python:
+    quest_start(id = "quest_id")
 ```
 
 ### Next Stage
@@ -36,7 +37,8 @@ quest_start(id = "quest_id")
 (**code-snippets**: `DR_QuestNextStage`)
 
 ```renpy
-quest_next_stage(id = "quest_id")
+python:
+    quest_next_stage(id = "quest_id")
 ```
 
 ### Next Stage Only it is completed
@@ -46,7 +48,8 @@ quest_next_stage(id = "quest_id")
 (in process)
 
 ```renpy
-quest_next_stage_only_is_completed(id = "quest_id")
+python:
+    quest_next_stage_only_is_completed(id = "quest_id")
 ```
 
 ### If Number of Stages completed in Quest
@@ -63,7 +66,8 @@ if (number_stages_completed_in_quest["alice"] == 2):
 ### Set Days required to start
 
 ```renpy
-quest_add_required_days_to_start(id = "quest_id", day = 2)
+python:
+    quest_add_required_days_to_start(id = "quest_id", day = 2)
 ```
 
 ## Stage

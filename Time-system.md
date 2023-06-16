@@ -4,8 +4,7 @@
 image bg annroom = "location/annroom-[tm.timeslot_number].webp"
 ```
 
-
-## Block the spending time:
+## Block the spending time
 
 ```renpy
 # to lock
@@ -18,9 +17,10 @@ $ set_flags("not_can_spend_time", True)
 
 ![image](https://user-images.githubusercontent.com/67595890/178841887-9a556da2-6e3d-4794-b4ff-cddf4cdb6440.png)
 
-You can manage time through 
-* [Renpy labels: Time Label](#Time-Label) ( **Recommended** )
-* [Class functions: Time Handler](#Time-Handler)
+You can manage time through
+
+* [Renpy labels: Time Label](#time-label) ( **Recommended** )
+* [Class functions: Time Handler](#time-handler)
 
 ## Time Label
 
@@ -70,20 +70,22 @@ if (now_is_between(start=routine.hour_start, end=routine.hour_stop)):
 
 ### New Day manualy
 
-Procedure **not recommended**, use appropriate [label](#Time-Label).
+Procedure **not recommended**, use appropriate [label](#time-label).
 
 **Tip**: use [**after_spending_time**](Methods-for-closing-a-label#jump-after_spending_time) at the end
 
 ```renpy
-$ new_day()
+python:
+    new_day()
 ```
 
 ### New Houre manualy
 
-Procedure **not recommended**, use appropriate [label](#Time-Label).
+Procedure **not recommended**, use appropriate [label](#time-label).
 
 **Tip**: use [**after_spending_time**](Methods-for-closing-a-label#jump-after_spending_time) at the end.
 
 ```renpy
-$ new_hour(3)
+python:
+    new_hour(3)
 ```
