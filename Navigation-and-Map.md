@@ -8,6 +8,31 @@
 
 ![Navigation](https://user-images.githubusercontent.com/67595890/178109985-6244ffe0-a7d6-426e-a26b-ac93ad8a300a.jpg)
 
+## Usage
+
+**INFO**: For don't create problems if you not implement this in your project, the `rooms`, `locations` and `maps` are not defined by default empty. BUT not save the changes.
+
+For implement this you need to add this in your project:
+
+```renpy
+init python:
+    from pythonpackages.nqtr.navigation import Room
+    from pythonpackages.nqtr.navigation import Location
+    from pythonpackages.nqtr.navigation import Map
+
+# Wiki: https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Navigation-and-Map#room
+define rooms = [
+]
+
+# Wiki: https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Navigation-and-Map#location
+define locations = [
+]
+
+# Wiki: https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Navigation-and-Map#map
+define maps = {
+}
+```
+
 ## Room
 
 The [Room class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/navigation.py#L10) is a [Button](Button).
@@ -96,6 +121,22 @@ define maps = {
 }
 ```
 
+### Block Map
+
+For block the map you need to add the flag `goout`.
+
+Read more about [Flags](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags)
+
+For Example:
+
+```renpy
+# https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags
+define flag_keys = [
+    # Map Block
+    "goout",
+]
+```
+
 ### Check Go Out
 
 Please note that to check whether the map can be used I used check_goout in open_map:
@@ -151,3 +192,15 @@ jump after_wait
 Where to change the image of the closed door or customise the event? in closed_room_event.
 
 ### is closed room
+
+### Add event when room is closed
+
+For add an event when the room is closed you need to add the label `closed_room_event_custom` in your project:
+
+```renpy
+label closed_room_event_custom:
+    # Custom code
+    # if (cur_room == ...):
+        # ...
+    return
+```
