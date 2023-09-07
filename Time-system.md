@@ -4,7 +4,55 @@
 image bg annroom = "location/annroom-[tm.timeslot_number].webp"
 ```
 
+## Usage
+
+**INFO**: For don't create problems if you not implement this in your project, the `tm` are not defined by default empty. BUT not save the changes.
+
+For implement this you need to add this in your project:
+
+```renpy
+define timeslot_names = [
+    (2, _("Night")),
+    (8, _("Morning")),
+    (14, _("Afternoon")),
+    (20, _("Evening")),
+]
+define weekday_names = [
+    _("{#weekday}Monday"),
+    _("{#weekday}Tuesday"),
+    _("{#weekday}Wednesday"),
+    _("{#weekday}Thursday"),
+    _("{#weekday}Friday"),
+    _("{#weekday}Saturday"),
+    _("{#weekday}Sunday")
+]
+# ATTENTION here it is initialized
+# when a save is loaded it is created with the updateTimeHandler() function
+default tm = TimeHandler(
+    hour_of_new_day = 5,
+    hour = 8,
+    weekday_weekend_begins = 6,
+    day = 0,
+    timeslot_names = timeslot_names,
+    weekday_names = weekday_names
+)
+```
+
 ## Block the spending time
+
+For block the spending time you can use the flag `not_can_spend_time`:
+
+You need to add the flag in the list of flags:
+
+```renpy
+# https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags
+define flag_keys = [
+    # Block all spend_time
+    "not_can_spend_time",
+]
+```
+
+For example:
 
 ```renpy
 # to lock
