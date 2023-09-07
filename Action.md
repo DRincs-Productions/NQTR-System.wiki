@@ -14,6 +14,22 @@ label take_product:
 
 The [Act class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action.rpy#L2) is a [Button](Button).
 
+## Usage
+**INFO**: For don't create problems if you not implement this in your project, the `actions` are not defined by default empty. BUT not save the changes.
+
+For implement this you need to add this in your project:
+
+```renpy
+init python:
+    from pythonpackages.nqtr.action import Act
+
+# habitual actions
+# dictionary that cannot be modified at runtime, only by modifying the code. (content is not based on saves, but from the code)
+# Wiki: https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Action#add-an-action-in-dictionary
+define df_actions = {
+}
+```
+
 ## Normal Actions (with side button)
 
 ![image](https://user-images.githubusercontent.com/67595890/178352676-426ed046-e5be-4b98-8a23-444513d1c19c.png)
