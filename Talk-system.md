@@ -89,3 +89,33 @@ python:
 python:
     del_talk_choice(choice_id = "character_name", choice_text = _("Name"), dict_choices = talkch_choices)
 ```
+
+## Add phrase when the conversation ends
+
+If you want to add phrase when the conversation ends, you can use the label `talk_back_custom`.
+
+For example:
+
+```renpy 
+# Display a random phrase and then end the conversation
+label talk_back_custom:
+    $ num = renpy.random.randint(1, 7)
+    if num == 1:
+        mc "OK, I'm off. See you."
+    elif num == 2:
+        mc "It's getting late. See you."
+    elif num == 3:
+        mc "Sorry, but I have to go now. Bye."
+    elif num == 4:
+        mc "Good talk. We should do this more often."
+    elif num == 5:
+        mc "I just remembered something. Gotta go! Bye."
+    elif num == 6:
+        mc "I won't keep you any longer. Bye."
+    elif num == 7:
+        mc "I was supposed to tell you something else.... But I can't remember."
+        mc "When it comes back to me I'll let you know, bye."
+
+    $ del num
+    return
+```
