@@ -1,5 +1,22 @@
 ![Quest](https://user-images.githubusercontent.com/67595890/178110166-5712ff8e-7b89-4caf-b3df-d8411e6bd575.jpg)
 
+## Usage
+
+**INFO**: For don't create problems if you not implement this in your project, the `quests` and `quest_stages` are not defined by default empty. BUT not save the changes.
+
+For implement this you need to add this in your project:
+
+```renpy
+init python:
+    from pythonpackages.nqtr.quest import Stage
+    from pythonpackages.nqtr.quest import Quest
+
+define quests = {
+}
+define quest_stages = {
+}
+```
+
 ## Quest
 
 The [Quest class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/quest.py#L187) is a set of stages, which follow each other in an orderly fashion.
@@ -68,6 +85,15 @@ if (number_stages_completed_in_quest["alice"] == 2):
 ```renpy
 python:
     quest_add_required_days_to_start(id = "quest_id", day = 2)
+```
+
+### Quest description
+
+If you need a description of the quest that true over time, you need to add this in your project:
+```renpy
+default quests_descriptions = {
+    # "quest_id"  : "description",
+}
 ```
 
 ## Stage
