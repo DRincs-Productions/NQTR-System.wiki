@@ -14,6 +14,25 @@
 
 The [Commitment class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/quest.py#L56) is the fundamental element.
 
+
+## Usage
+
+**INFO**: For don't create problems if you not implement this in your project, the `df_routine` are not defined by default empty. BUT not save the changes.
+
+For implement this you need to add this in your project:
+
+
+```renpy
+init python:
+    from pythonpackages.nqtr.routine import Commitment
+    from pythonpackages.nqtr.action_talk import TalkObject
+
+# habitual routine
+# dictionary that cannot be modified at runtime, only by modifying the code. (content is not based on saves, but from the code)
+define df_routine = {
+}
+```
+
 ### Add an Commitment in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/routine_value.rpy)
 
 **Recommended**
@@ -59,6 +78,20 @@ To implement it simply pass it by parameter to a [Commitment](#commitment) `even
 ### Add an Event
 
 (**code-snippets**: `DR_EventAdd`)
+
+## Add event by if
+
+If you want to add an event based on a condition, you can use the label `check_event_custom`.
+
+For example:
+
+```renpy
+label check_event_custom:
+    # Custom code
+    # if (cur_room == ...):
+        # ...
+    return
+```
 
 ## Priority
 
