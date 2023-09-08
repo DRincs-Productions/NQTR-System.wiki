@@ -19,7 +19,7 @@ TalkObject(name = "talk_alice_terrace", conversation_background = "bg alice terr
 
 ```renpy
 define DEFAULT_LABEL_TALK = "talk"
-define DEFAULT_TALK_BUTTON_ICON = "/interface/action-talk.webp"
+define DEFAULT_TALK_BUTTON_ICON = "/nqtr_interface/action-talk.webp"
 ```
 
 `DEFAULT_LABEL_TALK`: in case `label_name` is not set this label will be started
