@@ -1,3 +1,5 @@
+# Navigation and Map
+
 ***INFO***: Navigation is based on `Constants`:
 
 * What this means is that it cannot be changed while the game is running
@@ -165,7 +167,7 @@ python:
 
 ( [**in progress**](https://github.com/DRincs-Productions/NQTR-toolkit/issues/18) )
 
-It is possible to make a room closed: ... is a dictionary of closed rooms (id=room_id : Commitment()), it is used in change_room and in after_wait closed rooms are deleted (every hour). the expiration time is .hour_stop, if you don't want a deadline: .hour_stop = None.
+<!-- It is possible to make a room closed: ... is a dictionary of closed rooms (id=room_id : Commitment()), it is used in change_room and in after_wait closed rooms are deleted (every hour). the expiration time is .hour_stop, if you don't want a deadline: .hour_stop = None.
 The room will remain closed from hour_start to hour_stop, only if at least one NPC is present in it, if you want the room always closed: .chs = None.
 
 Examples of how to add them:
@@ -189,13 +191,17 @@ $ closed_rooms[cur_room.id] = Commitment(chs={"alice" : None}, hour_start=14, ho
 jump after_wait
 ```
 
-Where to change the image of the closed door or customise the event? in closed_room_event.
+Where to change the image of the closed door or customise the event? in closed_room_event. -->
 
 ### is closed room
 
+( [**in progress**](https://github.com/DRincs-Productions/NQTR-toolkit/issues/18) )
+
 ### Add event when room is closed
 
-For add an event when the room is closed you need to add the label `closed_room_event_custom` in your project:
+( [**in progress**](https://github.com/DRincs-Productions/NQTR-toolkit/issues/18) )
+
+<!-- For add an event when the room is closed you need to add the label `closed_room_event_custom` in your project:
 
 ```renpy
 label closed_room_event_custom:
@@ -203,4 +209,4 @@ label closed_room_event_custom:
     # if (cur_room == ...):
         # ...
     return
-```
+``` -->
