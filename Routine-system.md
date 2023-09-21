@@ -1,6 +1,6 @@
 ***INFO***: with `ch_talkobj_dict={"character_id" : TalkObject(conversation_background ="bg character_id location_id talk")` you can customize some checks: [Talk System](Talk-system)
 
-***IMPORTANT***: To get the list of character icons, the tool relies on ch_talkobj_dict, in case a you want to vacation the chance to arlare with the character a stratagem is: `ch_talkobj_dict={"alice" : None}`
+***IMPORTANT***: To get the list of character icons, the tool relies on ch_talkobj_dict, in case a you want to vacation the chance to talk with the character a stratagem is: `ch_talkobj_dict={"alice" : None}`
 
 ***IMPORTANT***: in case no particular value is set, default icon will be set based on dictionary key of `ch_talkobj_dict`, Explained here: [Character icon](Character-icon)
 
@@ -44,7 +44,7 @@ default routine = {}
 define df_routine = {
         "alice_sleep"       :   Commitment(ch_talkobj_dict={"alice" : TalkObject(name="talk_alice_sleep", label_name="talk_sleep")}, hour_start=20, hour_stop=10, location_id="house", room_id="alice_room", background ="bg alice roomsleep"),
         "alice_lounge"      :   Commitment(ch_talkobj_dict={"alice" : None}, hour_start=10, hour_stop=14, location_id="house", room_id="lounge", background =None),
-        "alice_go_school"   :   Commitment(hour_start=10, hour_stop=14, location_id="school", type="no_week", background =None),
+        "alice_go_school"   :   Commitment(ch_talkobj_dict={"alice" : None}, hour_start=10, hour_stop=14, location_id="school", type="no_week", background =None),
         "alice_read"        :   Commitment(ch_talkobj_dict={"alice" : TalkObject(name="talk_alice_read", conversation_background ="bg alice terrace talk")}, hour_start=14, hour_stop=20, location_id="house", room_id="terrace", bg="bg alice terrace"),
 }
 ```
@@ -57,7 +57,7 @@ define df_routine = {
 routine["stagealice1"] = Commitment(ch_talkobj_dict={"alice" : None}, hour_start=14, hour_stop=20, location_id="house", room_id="terrace")
 ```
 
-### Disabled
+## Disabled
 
 For disable a commitment you can use the property `disabled`. This property can be set to bool or a string.
 
@@ -68,11 +68,17 @@ Exemple:
 ```renpy
 define df_routine = {
     "alice_lounge" : Commitment(
+        ch_talkobj_dict={
+            "alice" : None,
+        },
         hour_start=10, hour_stop=14,
         location_id="house", room_id="lounge",
         disabled="not_weekend",
     ),
     "alice_go_school" : Commitment(
+        ch_talkobj_dict={
+            "alice" : None,
+        },
         hour_start=10, hour_stop=14,
         location_id="school",
         disabled="weekend",
