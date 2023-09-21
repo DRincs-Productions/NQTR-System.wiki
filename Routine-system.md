@@ -56,12 +56,10 @@ define df_routine = {
     ),
     # alice_go_school have more priority than alice_read, because it is before in the dictionary
     "alice_go_school" : Commitment(
-        ch_talkobj_dict={
-            "alice" : None,
-        },
+        characters="alice", # characters can be a string or a list of strings
         hour_start=10, hour_stop=14,
         location_id="school",
-        disabled="not_weekend",
+        disabled="weekend",
     ),
     "alice_read" : Commitment(
         ch_talkobj_dict={
@@ -82,7 +80,8 @@ define df_routine = {
 (**code-snippets**: `DR_RoutineAdd`)
 
 ```renpy
-routine["stagealice1"] = Commitment(ch_talkobj_dict={"alice" : None}, hour_start=14, hour_stop=20, location_id="house", room_id="terrace")
+python:
+    routine["stagealice1"] = Commitment(characters="alice", hour_start=14, hour_stop=20, location_id="house", room_id="terrace")
 ```
 
 ## Disabled
@@ -97,12 +96,10 @@ Exemple:
 define df_routine = {
     # alice_go_school have more priority than alice_read, because it is before in the dictionary
     "alice_go_school" : Commitment(
-        ch_talkobj_dict={
-            "alice" : None,
-        },
+        characters="alice", # characters can be a string or a list of strings
         hour_start=10, hour_stop=14,
         location_id="school",
-        disabled="not_weekend",
+        disabled="weekend",
     ),
     "alice_read" : Commitment(
         ch_talkobj_dict={
