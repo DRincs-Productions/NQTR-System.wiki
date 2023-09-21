@@ -37,7 +37,8 @@ define maps = {
 
 ## Room
 
-The [Room class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/navigation.py#L10) is a [Button](Button).
+The [Room class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/navigation.py#L10) is a class for create a room.
+This class extend ( have all properties and methods of ) Button class, is very important read the [NQTR Button wiki](Button).
 
 ### Add a Room in list
 
@@ -74,7 +75,9 @@ call go_previous_room
 
 ## Location
 
-The [Location class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/navigation.py#L87) is a [Button](Button).
+The [Location class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/navigation.py#L87) is a class for create a location.
+
+This class extend ( have all properties and methods of ) Button class, is very important read the [NQTR Button wiki](Button).
 
 ### Add a Location in list
 
@@ -96,7 +99,9 @@ call change_location(location_id = "my_location")
 
 ## Map
 
-The [Map class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/navigation.py#L153) is a [Button](Button).
+The [Map class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/navigation.py#L153) is a class for create a map.
+
+This class extend ( have all properties and methods of ) Button class, is very important read the [NQTR Button wiki](Button).
 
 ![image](https://user-images.githubusercontent.com/67595890/193451517-10110d6f-ffb2-4742-806a-980383658f81.png)
 

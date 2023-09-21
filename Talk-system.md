@@ -7,7 +7,9 @@
 
 ![image](https://user-images.githubusercontent.com/67595890/178539932-feb4f443-64d8-4b24-a030-9e536c00d1e9.png)
 
-The Talk system is related to routines. As explained in [Routine system](Routine-system) the [TalkObject()](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk.rpy#L5) classes extend [Button](Button).
+The Talk system is related to routines. As explained in [Routine system](Routine-system) the [TalkObject()](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk.rpy#L5) classes are used to customize the dialogues.
+
+This class extend ( have all properties and methods of ) Button class, is very important read the [NQTR Button wiki](Button).
 
 ```python
 TalkObject(name = "talk_sleep", label_name = "talk_sleep")
@@ -96,7 +98,7 @@ If you want to add phrase when the conversation ends, you can use the label `tal
 
 For example:
 
-```renpy 
+```renpy
 # Display a random phrase and then end the conversation
 label talk_back_custom:
     $ num = renpy.random.randint(1, 7)
