@@ -2,16 +2,14 @@
 
 [Button](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/button.py) is a component that is extended by other classes.
 
-***INFO***: This element exploits: [Flags - Ability to edit flags in constants](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags#ability-to-edit-flags-in-constants)
-
 ## Properties
 
 * `name: Optional[str] = None`
 * `label_name: Optional[str] = None`
 * `button_icon: Optional[str] = None`
 * `button_icon_selected: Optional[str] = None`
-* `disabled: Union[bool, str] = False`
-* `hidden: Union[bool, str] = False`
+* `disabled: Union[bool, str] = False`: ***If is string***: you can put a key of flags ( the sistem get the value of flag). Explained here: [Flags - Ability to edit flags in constants](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags#ability-to-edit-flags-in-constants)
+* `hidden: Union[bool, str] = False`: ***If is string***: you can put a key of flags ( the sistem get the value of flag). Explained here: [Flags - Ability to edit flags in constants](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags#ability-to-edit-flags-in-constants)
 * `default_label_name: Optional[str] = None`: used only by the system
 
 ### Picture in Background

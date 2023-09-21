@@ -1,5 +1,3 @@
-***INFO***: with `tag` you can customize some checks: [Tag](Tag)
-
 ***INFO***: with `ch_talkobj_dict={"character_id" : TalkObject(conversation_background ="bg character_id location_id talk")` you can customize some checks: [Talk System](Talk-system)
 
 ***IMPORTANT***: To get the list of character icons, the tool relies on ch_talkobj_dict, in case a you want to vacation the chance to arlare with the character a stratagem is: `ch_talkobj_dict={"alice" : None}`
@@ -14,13 +12,11 @@
 
 The [Commitment class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/quest.py#L56) is the fundamental element.
 
-
 ## Usage
 
 **INFO**: For don't create problems if you not implement this in your project, the `df_routine` are not defined by default empty. BUT not save the changes.
 
 For implement this you need to add this in your project:
-
 
 ```renpy
 init python:
@@ -61,11 +57,34 @@ define df_routine = {
 routine["stagealice1"] = Commitment(ch_talkobj_dict={"alice" : None}, hour_start=14, hour_stop=20, location_id="house", room_id="terrace")
 ```
 
+### Disabled
+
+For disable a commitment you can use the property `disabled`. This property can be set to bool or a string.
+
+***If is string***: you can put a key of flags ( the sistem get the value of flag). Explained here: [Flags - Ability to edit flags in constants](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags#ability-to-edit-flags-in-constants)
+
+Exemple:
+
+```renpy
+define df_routine = {
+    "alice_lounge" : Commitment(
+        hour_start=10, hour_stop=14,
+        location_id="house", room_id="lounge",
+        disabled="not_week_end",
+    ),
+    "alice_go_school" : Commitment(
+        hour_start=10, hour_stop=14,
+        location_id="school",
+        disabled="week_end",
+    ),
+}
+```
+
 ## Events
 
 **IMPORTANT**: in case at the end of the event the same event occurs again the event will be deleted (to avoid loops). to not delete it you can use some stratagems with these functions: [Methods for closing a label](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Methods-for-closing-a-label)
 
-By Events we mean: a label that is automatically started as soon as the player is in a certain position and/or at a certain time and/or based on the tag check.
+By Events we mean: a label that is automatically started as soon as the player is in a certain position and/or at a certain time and/or based on the disabled check.
 
 To implement it simply pass it by parameter to a [Commitment](#commitment) `event_label_name`
 
