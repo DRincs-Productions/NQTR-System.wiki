@@ -89,7 +89,8 @@ To create one just value the parameter `picture_in_background` and `xpos`, `ypos
 (**code-snippets**: `DR_ActionAdd_inBG`)
 
 ```renpy
-actions["action_id"] = Action(name = _("Name"),  picture_in_background = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], hour_start=0, hour_stop=24)
+python:
+    actions["action_id"] = Action(name = _("Name"),  picture_in_background = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], hour_start=0, hour_stop=24)
 ```
 
 ### Add an Action wich Picture in background in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_value.rpy)
