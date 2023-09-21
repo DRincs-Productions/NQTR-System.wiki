@@ -1,10 +1,4 @@
-***INFO***: with `ch_talkobj_dict={"character_id" : TalkObject(conversation_background ="bg character_id location_id talk")` you can customize some checks: [Talk System](Talk-system)
-
-***IMPORTANT***: To get the list of character icons, the tool relies on ch_talkobj_dict, in case a you want to vacation the chance to talk with the character a stratagem is: `ch_talkobj_dict={"alice" : None}`
-
-***IMPORTANT***: in case no particular value is set, default icon will be set based on dictionary key of `ch_talkobj_dict`, Explained here: [Character icon](Character-icon)
-
----
+# Routine system
 
 ![Routine](https://user-images.githubusercontent.com/67595890/178110207-3b0d2932-dd08-4937-8897-47b65c70b33d.jpg)
 
@@ -83,6 +77,53 @@ define df_routine = {
 python:
     routine["stagealice1"] = Commitment(characters="alice", hour_start=14, hour_stop=20, location_id="house", room_id="terrace")
 ```
+
+## Characters and TalkObject
+
+How show up, into the Commitment class, you can set the `characters` and `ch_talkobj_dict` properties.
+
+Into the creation of Commitment class, the `characters` and `ch_talkobj_dict` properties are unified.
+
+### characters
+
+```python
+Commitment(
+    ch_talkobj_dict={
+        characters="alice", # characters can be a string or a list of strings
+        hour_start=20, hour_stop=10,
+        location_id="house", room_id="alice_room",
+        background ="bg alice roomsleep",
+    },
+),
+```
+
+The `characters` property can be a string or a list of strings. You can use this property for set the characters into the your Commitment.
+
+This is very important for the know where the character is.
+
+If there are more Commitments with the same character, the System will prioritize the Commitment with the highest [priority](#priority).
+
+For add the ***icon of character*** you must use the [Character Disct](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Disct) Method.
+
+### ch_talkobj_dict
+
+```python
+Commitment(
+    ch_talkobj_dict={
+        "alice" : TalkObject(
+            name="talk_alice_read",
+            conversation_background ="bg alice terrace talk"
+        ),
+        hour_start=20, hour_stop=10,
+        location_id="house", room_id="alice_room",
+        background ="bg alice roomsleep",
+    },
+),
+```
+
+The `ch_talkobj_dict` property have the same function of [`characters` property], but is a dictionary and you can use this property for set the add [Conversation Action](Talk-system) into the your Commitment.
+
+For add the ***icon of character*** you must use the [Character Disct](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Disct) Method.
 
 ## Disabled
 
