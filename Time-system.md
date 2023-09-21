@@ -136,3 +136,9 @@ Procedure **not recommended**, use appropriate [label](#time-label).
 python:
     new_hour(3)
 ```
+
+### Is Weekend
+```renpy
+if tm.is_weekend:
+    # ...
+```
