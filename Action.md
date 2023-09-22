@@ -13,6 +13,7 @@ label take_product:
 ---
 
 The [Act class](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action.rpy#L2) is a class for create an action.
+
 This class extend ( have all properties and methods of ) Button class, is very important read the [NQTR Button wiki](Button).
 
 ## Usage
