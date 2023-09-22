@@ -1,3 +1,4 @@
+# Methods for closing a label
 
 It is very important to understand how to close labels: to avoid ending the game prematurely, apply the most suitable backgrounds, controls on events...
 

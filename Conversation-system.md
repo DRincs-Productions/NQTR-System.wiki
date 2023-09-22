@@ -1,9 +1,4 @@
-
-***IMPORTANT***: If not specified it will start [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33) (explained: [here](#Conversation-system-default))
-
-***IMPORTANT***: in case no particular value is set, default icon will be set based on `choice_character`, Explained here: [Character icon](Character-icon)
-
----
+# Conversation system
 
 ![image](https://user-images.githubusercontent.com/67595890/178539932-feb4f443-64d8-4b24-a030-9e536c00d1e9.png)
 
@@ -12,69 +7,49 @@ The Talk system is related to routines. As explained in [Routine system](Routine
 This class extend ( have all properties and methods of ) Button class, is very important read the [NQTR Button wiki](Button).
 
 ```python
-Conversation(name = "talk_sleep", label_name = "talk_sleep")
-Conversation(name = "talk", conversation_background = None)
-Conversation(name = "talk_alice_terrace", conversation_background = "bg alice terrace talk")
+Conversation(name = "talk_sleep", characters=a, label_name = "talk_sleep")
+Conversation(name = "talk", characters=[a, mc], conversation_background = None)
+Conversation(name = "talk_alice_terrace", characters=a, conversation_background = "bg alice terrace talk")
 ```
 
-## Constants
+The property `characters` can be a [Ren'Py Character](https://www.renpy.org/doc/html/dialogue.html#Character) or a list of [Ren'Py Character](https://www.renpy.org/doc/html/dialogue.html#Character).
 
-```renpy
-define DEFAULT_LABEL_TALK = "talk"
-define DEFAULT_TALK_BUTTON_ICON = "/nqtr_interface/action-talk.webp"
-```
+`characters` is most important property of Conversation class, because it is used to know where the character is. So set a correct icon of character and in case of you use a [Default conversation label](#default-conversation-label) is used to know the character to talk to.
 
-`DEFAULT_LABEL_TALK`: in case `label_name` is not set this label will be started
+For add the ***icon of character*** you must use the [Character Properties Method](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Disct).
 
-`DEFAULT_TALK_BUTTON_ICON`: in case `button_icon` is not use this icon
+---
 
-## Talk system default (Recommended)
+**[The group conversations or group routines is in development](https://github.com/DRincs-Productions/NQTR-System/issues/30)**
 
-As specified before if you don't specify `label_name` the `DEFAULT_LABEL_TALK` will be started: first [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33), after [label talk_menu](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L10).
+---
 
-```renpy
-default conversations = {}
+## Your conversation label
 
-# label talk: is a label used to give the possibility to customize the dialog even more.
-label talk:
-    if (conversation_image != None):
-        scene expression (conversation_image) as bg
+Is a easy solution for create a conversation label. For use it you must set `label_name` = `your_label_name`.
 
-    if(current_conversation_character == None):
-        call error_label
-        call screen room_navigation
+Read this for know how to close a label: [Methods for closing a label](Methods-for-closing-a-label)
 
-    # Costume Code
-    if(current_conversation_character == "alice"):
-        mc "Hi [a]"
-        a "Hi, can you tell me something?"
-    else:
-        "Now is busy test later."
+## Default conversation label
 
-    call talk_menu
-    jump talk_end
-```
+---
 
-```renpy
-# Opens the choice menu, with the various dialogs you can currently do with a ch
-label talk_menu:
-    # check if there is already a list of menu choices for current_conversation_character
-    # if it does not exist it creates it
-    if (current_conversation_character in conversations.keys()):
-        $ talk_choices = conversations[current_conversation_character]
-    else:
-        $ talk_choices = []
+If you want to use a similar system to the default conversation label, I recommend read the [My recommendation method](#my-recommendation-method) section
 
-    $ talk_choices.append((_("Back"), "talk_back"))
-    $ menu_result = menu(talk_choices)
-    # remove the item because otherwise every time I talk to a character more "Back" will be added (even if I have not understood why)
-    $ talk_choices.remove((_("Back"), "talk_back"))
-    $ del talk_choices
-    jump expression menu_result
-    return
-```
+---
 
-### Add an Talk Choice in DEFAULT_LABEL_TALK
+Default conversation label is a NQTR label.
+
+For use it you must set `label_name` to `None` or not set it, so the `nqtr_talk` label will be started.
+
+This label works in following way:
+
+* get a first character of `characters` property
+* set `current_conversation_character` to this character
+* check if in the `conversations` dictionary there is a key == character
+* and add all choices of this character and the choice `Back`
+
+### Add an Talk Choice
 
 (**code-snippets**: `DR_TalkChoiceAdd`)
 
@@ -83,7 +58,7 @@ python:
     add_conversation_choice(choice_character = character_name, choice_text = _("Name"), label_name = "label_be_started")
 ```
 
-### Delete an Action in DEFAULT_LABEL_TALK
+### Delete an Action
 
 (**code-snippets**: `DR_TalkChoiceDel`)
 
@@ -92,9 +67,9 @@ python:
     del_conversation_choice(choice_character = character_name, choice_text = _("Name"))
 ```
 
-## Add phrase when the conversation ends
+### Custom conversation end
 
-If you want to add phrase when the conversation ends, you can use the label `talk_back_custom`.
+If you want to add phrase when the conversation ends or run a code, you can use the label `talk_back_custom`.
 
 For example:
 
@@ -121,3 +96,19 @@ label talk_back_custom:
     $ del num
     return
 ```
+
+### My recommendation method
+
+## Constants
+
+```python
+DEFAULT_LABEL_TALK = "nqtr_talk"
+```
+
+```renpy
+define gui.default_talk_button_icon = "/nqtr_interface/action-talk.webp"
+```
+
+`DEFAULT_LABEL_TALK`: in case `label_name` is not set this label will be started
+
+`gui.default_talk_button_icon`: in case `button_icon` is not use this icon
