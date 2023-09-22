@@ -36,7 +36,7 @@ define df_actions = {
 
 ![image](https://user-images.githubusercontent.com/67595890/178352676-426ed046-e5be-4b98-8a23-444513d1c19c.png)
 
-### Add an Action in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_value.rpy)
+### Add an Action in dictionary
 
 **Recommended**
 
@@ -93,7 +93,7 @@ python:
     actions["action_id"] = Action(name = _("Name"),  picture_in_background = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], hour_start=0, hour_stop=24)
 ```
 
-### Add an Action wich Picture in background in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_value.rpy)
+### Add an Action wich Picture in background in dictionary
 
 (**code-snippets**: `DR_ActionAdd_inBG_in_dict`)
 
