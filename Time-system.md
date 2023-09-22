@@ -101,8 +101,7 @@ call wait(wait_hour = 3)
 
 ## Time Handler
 
-The class that handles Time is [TimeHandler](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/time_handler.rpy#L22).
-The class has already been instantiated is to be preset [here](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/time_handler.rpy#L136)
+The class that handles Time is [TimeHandler](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/time.py#L9).
 
 ### Now is between
 
