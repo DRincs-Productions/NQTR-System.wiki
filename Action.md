@@ -1,4 +1,5 @@
 ***IMPORTANT***: always close labels with: [Methods for closing a label](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Methods-for-closing-a-label)
+
 ***INFO***: day_deadline & day_start must be >0, if not the value will be ignored
 
 ---
