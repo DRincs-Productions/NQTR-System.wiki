@@ -30,38 +30,41 @@ define df_routine = {
 (**code-snippets**: `DR_RoutineAdd_in_dict`)
 
 ```renpy
-# dictionary editable at runtime, but it is strongly discouraged to pre-enter elements (dictionary contents are based only on saves)
-default routine = {}
+init python:
+    from pythonpackages.nqtr.routine import Commitment
+    from pythonpackages.nqtr.conversation import Conversation
 
 # habitual routine
 # dictionary that cannot be modified at runtime, only by modifying the code. (content is not based on saves, but from the code)
 define df_routine = {
     "alice_sleep" : Commitment(
-        ch_talkobj_dict={
-            "alice" : Conversation(
+        conversations = [
+            Conversation(
                 name="talk_alice_sleep",
                 label_name="talk_sleep",
+                characters=a,
                 conversation_background = None,
             ),
-        },
+        ],
         hour_start=20, hour_stop=10,
         location_id="house", room_id="alice_room",
         background ="bg alice roomsleep",
     ),
     # alice_go_school have more priority than alice_read, because it is before in the dictionary
     "alice_go_school" : Commitment(
-        characters="alice", # characters can be a string or a list of strings
+        characters=a, # characters can be a string or a list of strings
         hour_start=10, hour_stop=14,
         location_id="school",
         disabled="weekend",
     ),
     "alice_read" : Commitment(
-        ch_talkobj_dict={
-            "alice" : Conversation(
+        conversations = [
+            Conversation(
                 name="talk_alice_read",
+                characters=a,
                 conversation_background ="bg alice terrace talk"
             ),
-        },
+        ],
         hour_start=10, hour_stop=20,
         location_id="house", room_id="terrace",
         background ="bg alice terrace",
@@ -75,55 +78,67 @@ define df_routine = {
 
 ```renpy
 python:
-    routine["stagealice1"] = Commitment(characters="alice", hour_start=14, hour_stop=20, location_id="house", room_id="terrace")
+    routine["stagealice1"] = Commitment(characters=a, hour_start=14, hour_stop=20, location_id="house", room_id="terrace")
 ```
 
 ## Characters and Conversation
 
-How show up, into the Commitment class, you can set the `characters` and `ch_talkobj_dict` properties.
+How show up, into the Commitment class, you can set the `characters` and `conversations` properties.
 
-Into the creation of Commitment class, the `characters` and `ch_talkobj_dict` properties are unified.
+Into the creation of Commitment class, the `characters` and `conversations` properties are unified.
 
 ### characters
 
 ```python
 Commitment(
-    ch_talkobj_dict={
-        characters="alice", # characters can be a string or a list of strings
-        hour_start=20, hour_stop=10,
-        location_id="house", room_id="alice_room",
-        background ="bg alice roomsleep",
-    },
+    characters = a, # characters can be a Ren'Py Character or a list
+    hour_start = 20, hour_stop = 10,
+    location_id = "house", room_id = "alice_room",
+    background ="bg alice roomsleep",
 ),
 ```
 
-The `characters` property can be a string or a list of strings. You can use this property for set the characters into the your Commitment.
+The `characters` property can be a [Ren'Py Character](https://www.renpy.org/doc/html/dialogue.html#Character) or a list of [Ren'Py Character](https://www.renpy.org/doc/html/dialogue.html#Character). You can use this property for set the characters into the your Commitment.
+
+---
+
+**[The group conversations or group routines is in development](https://github.com/DRincs-Productions/NQTR-System/issues/30)**
+
+---
 
 This is very important for the know where the character is.
 
 If there are more Commitments with the same character, the System will prioritize the Commitment with the highest [priority](#priority).
 
-For add the ***icon of character*** you must use the [Character Disct](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Disct) Method.
+For add the ***icon of character*** you must use the [Character Properties Method](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Disct).
 
-### ch_talkobj_dict
+### conversations
 
 ```python
 Commitment(
-    ch_talkobj_dict={
-        "alice" : Conversation(
-            name="talk_alice_read",
-            conversation_background ="bg alice terrace talk"
+    conversations = [
+        Conversation(
+            name="talk_alice_sleep",
+            label_name="talk_sleep",
+            characters=a,
+            conversation_background = None,
         ),
-        hour_start=20, hour_stop=10,
-        location_id="house", room_id="alice_room",
-        background ="bg alice roomsleep",
-    },
+    ],
+    hour_start=20, hour_stop=10,
+    location_id="house", room_id="alice_room",
+    background ="bg alice roomsleep",
 ),
 ```
 
-The `ch_talkobj_dict` property have the same function of [`characters` property], but is a dictionary and you can use this property for set the add [Conversation Action](Conversation-system) into the your Commitment.
+---
 
-For add the ***icon of character*** you must use the [Character Disct](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Disct) Method.
+**[The group conversations or group routines is in development](https://github.com/DRincs-Productions/NQTR-System/issues/30)**
+
+---
+
+The `conversations` property have the same function of [`characters` property], but is a dictionary and you can use this property for set the add [Conversation Action](Conversation-system) into the your Commitment.
+
+For add the ***icon of character*** you must use the [Character Properties Method](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Disct).
 
 ## Disabled
 
@@ -137,18 +152,19 @@ Exemple:
 define df_routine = {
     # alice_go_school have more priority than alice_read, because it is before in the dictionary
     "alice_go_school" : Commitment(
-        characters="alice", # characters can be a string or a list of strings
+        characters=a, # characters can be a string or a list of strings
         hour_start=10, hour_stop=14,
         location_id="school",
         disabled="weekend",
     ),
     "alice_read" : Commitment(
-        ch_talkobj_dict={
-            "alice" : Conversation(
+        conversations = [
+            Conversation(
                 name="talk_alice_read",
+                characters=a,
                 conversation_background ="bg alice terrace talk"
             ),
-        },
+        ],
         hour_start=10, hour_stop=20,
         location_id="house", room_id="terrace",
         background ="bg alice terrace",
@@ -166,13 +182,40 @@ To implement it simply pass it by parameter to a [Commitment](#commitment) `even
 
 ### Add an Event in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/routine_value.rpy)
 
-**Recommended**
+( **Recommended** )
 
 (**code-snippets**: `DR_EventAdd_in_dict`)
+
+```renpy
+init python:
+    from pythonpackages.nqtr.routine import Commitment
+    from pythonpackages.nqtr.conversation import Conversation
+
+# habitual routine
+# dictionary that cannot be modified at runtime, only by modifying the code. (content is not based on saves, but from the code)
+define df_routine = {
+    "routine_id" : Commitment(
+        characters=[],
+        event_label_name = "routine_id_event_label"
+        hour_start=0, hour_stop=24,
+        room_id="room_id", location_id="home",
+    ),
+}
+```
 
 ### Add an Event
 
 (**code-snippets**: `DR_EventAdd`)
+
+```renpy
+python:
+    routine["routine_id"] = Commitment(
+        characters=[],
+        event_label_name = "routine_id_event_label"
+        hour_start=0, hour_stop=24,
+        room_id="room_id", location_id="home",
+    )
+```
 
 ## Add event by if
 
