@@ -1,7 +1,7 @@
 
 ***IMPORTANT***: If not specified it will start [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33) (explained: [here](#Talk-system-default))
 
-***IMPORTANT***: in case no particular value is set, default icon will be set based on `choice_id`, Explained here: [Character icon](Character-icon)
+***IMPORTANT***: in case no particular value is set, default icon will be set based on `choice_character`, Explained here: [Character icon](Character-icon)
 
 ---
 
@@ -80,7 +80,7 @@ label talk_menu:
 
 ```renpy
 python:
-    add_talk_choice(choice_id = character_name, choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
+    add_talk_choice(choice_character = character_name, choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
 ```
 
 ### Delete an Action in DEFAULT_LABEL_TALK
@@ -89,7 +89,7 @@ python:
 
 ```renpy
 python:
-    del_talk_choice(choice_id = character_name, choice_text = _("Name"), dict_choices = talkch_choices)
+    del_talk_choice(choice_character = character_name, choice_text = _("Name"), dict_choices = talkch_choices)
 ```
 
 ## Add phrase when the conversation ends
