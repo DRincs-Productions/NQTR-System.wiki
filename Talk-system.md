@@ -89,7 +89,7 @@ python:
 
 ```renpy
 python:
-    del_talk_choice(choice_character = character_name, choice_text = _("Name"), dict_choices = talkch_choices)
+    del_conversation_choice(choice_character = character_name, choice_text = _("Name"), dict_choices = talkch_choices)
 ```
 
 ## Add phrase when the conversation ends
