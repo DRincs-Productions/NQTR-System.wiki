@@ -40,12 +40,12 @@ label talk:
     if (talk_image != None):
         scene expression (talk_image) as bg
 
-    if(talk_ch == None):
+    if(current_conversation_character == None):
         call error_label
         call screen room_navigation
 
     # Costume Code
-    if(talk_ch == "alice"):
+    if(current_conversation_character == "alice"):
         mc "Hi [a]"
         a "Hi, can you tell me something?"
     else:
@@ -58,10 +58,10 @@ label talk:
 ```renpy
 # Opens the choice menu, with the various dialogs you can currently do with a ch
 label talk_menu:
-    # check if there is already a list of menu choices for talk_ch
+    # check if there is already a list of menu choices for current_conversation_character
     # if it does not exist it creates it
-    if (talk_ch in talkch_choices.keys()):
-        $ talk_choices = talkch_choices[talk_ch]
+    if (current_conversation_character in talkch_choices.keys()):
+        $ talk_choices = talkch_choices[current_conversation_character]
     else:
         $ talk_choices = []
 
