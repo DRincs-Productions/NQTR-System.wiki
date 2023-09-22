@@ -1,13 +1,4 @@
 ***IMPORTANT***: always close labels with: [Methods for closing a label](https://github.com/DRincs-Productions/NQTR-toolkit/wiki/Methods-for-closing-a-label)
-
-Example:
-
-```renpy
-label take_product:
-    # Costume Code
-    call screen room_navigation
-```
-
 ***INFO***: day_deadline & day_start must be >0, if not the value will be ignored
 
 ---
