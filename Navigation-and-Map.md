@@ -37,6 +37,7 @@ define maps = {
 ## Room
 
 The [Room class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/navigation.py#L10) is a class for create a room.
+
 This class extend ( have all properties and methods of ) Button class, is very important read the [NQTR Button wiki](Button).
 
 ### Add a Room in list
