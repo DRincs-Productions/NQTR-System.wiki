@@ -99,6 +99,44 @@ label talk_back_custom:
 
 ### My recommendation method
 
+My recommendation method is to join the two methods: [Your conversation label](#your-conversation-label) and [Default conversation label](#default-conversation-label).
+
+For do this you can use the `label_name` property = `your_label_name`
+
+exemple:
+
+```renpy
+Conversation(name = "talk_alice", characters=alice, conversation_background = None, label_name = "your_label_name")
+```
+
+In `your_label_name` you can use the `current_conversation_character` variable for know the character to talk to. And you can use [Add an Talk Choice](#add-an-talk-choice) and [Delete an Action](#delete-an-action) methods for add or delete choices.
+
+And in label end call the `nqtr_talk` label.
+
+exemple:
+
+```renpy
+label your_label_name:
+    if current_conversation_character == alice:
+        # you can add a if for check location or time
+        # Add an Talk Choice
+        $ add_conversation_choice(choice_character = alice, choice_text = _("Name"), label_name = "label_be_started")
+    call nqtr_talk
+    return
+```
+
+nqtr_talk make the rest of work. And if [Custom conversation end](#custom-conversation-end) is set, it will be called.
+
+So for clean the chioce in the end of conversation you must create a label [Custom conversation end](#custom-conversation-end) were you delete the choice.
+
+exemple:
+
+```renpy
+label talk_back_custom:
+    $ del_conversation_choice(choice_character = alice, choice_text = _("Name"))
+    return
+```
+
 ## Constants
 
 ```python
