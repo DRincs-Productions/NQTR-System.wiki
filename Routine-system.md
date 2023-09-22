@@ -110,7 +110,7 @@ This is very important for the know where the character is.
 
 If there are more Commitments with the same character, the System will prioritize the Commitment with the highest [priority](#priority).
 
-For add the ***icon of character*** you must use the [Character Properties Method](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Disct).
+For add the ***icon of character*** you must use the [Character Properties Method](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Properties-Method).
 
 ### conversations
 
@@ -138,7 +138,7 @@ Commitment(
 
 The `conversations` property have the same function of [`characters` property], but is a dictionary and you can use this property for set the add [Conversation Action](Conversation-system) into the your Commitment.
 
-For add the ***icon of character*** you must use the [Character Properties Method](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Disct).
+For add the ***icon of character*** you must use the [Character Properties Method](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Properties-Method).
 
 ## Disabled
 

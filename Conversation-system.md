@@ -16,7 +16,7 @@ The property `characters` can be a [Ren'Py Character](https://www.renpy.org/doc/
 
 `characters` is most important property of Conversation class, because it is used to know where the character is. So set a correct icon of character and in case of you use a [Default conversation label](#default-conversation-label) is used to know the character to talk to.
 
-For add the ***icon of character*** you must use the [Character Properties Method](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Disct).
+For add the ***icon of character*** you must use the [Character Properties Method](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Properties-Method).
 
 ---
 
