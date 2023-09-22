@@ -37,8 +37,8 @@ default conversations = {}
 
 # label talk: is a label used to give the possibility to customize the dialog even more.
 label talk:
-    if (talk_image != None):
-        scene expression (talk_image) as bg
+    if (conversation_image != None):
+        scene expression (conversation_image) as bg
 
     if(current_conversation_character == None):
         call error_label
