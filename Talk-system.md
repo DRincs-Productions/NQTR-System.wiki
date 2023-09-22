@@ -33,7 +33,7 @@ define DEFAULT_TALK_BUTTON_ICON = "/nqtr_interface/action-talk.webp"
 As specified before if you don't specify `label_name` the `DEFAULT_LABEL_TALK` will be started: first [label talk](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L33), after [label talk_menu](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk_label.rpy#L10).
 
 ```renpy
-default talkch_choices = {}
+default conversations = {}
 
 # label talk: is a label used to give the possibility to customize the dialog even more.
 label talk:
@@ -60,8 +60,8 @@ label talk:
 label talk_menu:
     # check if there is already a list of menu choices for current_conversation_character
     # if it does not exist it creates it
-    if (current_conversation_character in talkch_choices.keys()):
-        $ talk_choices = talkch_choices[current_conversation_character]
+    if (current_conversation_character in conversations.keys()):
+        $ talk_choices = conversations[current_conversation_character]
     else:
         $ talk_choices = []
 
@@ -80,7 +80,7 @@ label talk_menu:
 
 ```renpy
 python:
-    add_conversation_choice(choice_character = character_name, choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
+    add_conversation_choice(choice_character = character_name, choice_text = _("Name"), label_name = "label_be_started", dict_choices = conversations)
 ```
 
 ### Delete an Action in DEFAULT_LABEL_TALK
@@ -89,7 +89,7 @@ python:
 
 ```renpy
 python:
-    del_conversation_choice(choice_character = character_name, choice_text = _("Name"), dict_choices = talkch_choices)
+    del_conversation_choice(choice_character = character_name, choice_text = _("Name"), dict_choices = conversations)
 ```
 
 ## Add phrase when the conversation ends
