@@ -1,3 +1,5 @@
+# Time system
+
 ***INFO***: To insert images that change over time:
 
 ```renpy
