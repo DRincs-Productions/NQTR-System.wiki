@@ -30,6 +30,6 @@ label start:
 
 ## Install & Migrations
 
-Insert Toolkit in your project: <https://github.com/DRincs-Productions/NQTR-System#install>
+Insert Toolkit in your project: <https://github.com/DRincs-Productions/NQTR-System#install-lts-version>
 
 Challog & Migrations: <https://github.com/DRincs-Productions/NQTR-System/blob/main/CHANGELOG.md>
