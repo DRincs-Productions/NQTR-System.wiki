@@ -121,7 +121,7 @@ Commitment(
 ),
 ```
 
-The `ch_talkobj_dict` property have the same function of [`characters` property], but is a dictionary and you can use this property for set the add [Conversation Action](Talk-system) into the your Commitment.
+The `ch_talkobj_dict` property have the same function of [`characters` property], but is a dictionary and you can use this property for set the add [Conversation Action](Conversation-system) into the your Commitment.
 
 For add the ***icon of character*** you must use the [Character Disct](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Character-Disct) Method.
 
