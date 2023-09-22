@@ -6,7 +6,7 @@
 
 The [Commitment class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/quest.py#L56) is the fundamental element.
 
-## Usage
+### Usage
 
 **INFO**: For don't create problems if you not implement this in your project, the `df_routine` are not defined by default empty. BUT not save the changes.
 
@@ -217,7 +217,7 @@ python:
     )
 ```
 
-## Add event by if
+### Add event by if
 
 If you want to add an event based on a condition, you can use the label `check_event_custom`.
 
