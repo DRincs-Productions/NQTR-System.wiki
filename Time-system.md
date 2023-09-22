@@ -120,7 +120,9 @@ if tm.is_weekend:
     # ...
 ```
 
-### New Day manualy
+### Not recommended functions
+
+#### New Day manualy
 
 Procedure **not recommended**, use appropriate [label](#time-label).
 
@@ -131,7 +133,7 @@ python:
     new_day()
 ```
 
-### New Houre manualy
+#### New Houre manualy
 
 Procedure **not recommended**, use appropriate [label](#time-label).
 
