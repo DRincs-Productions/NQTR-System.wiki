@@ -67,7 +67,7 @@ $ set_flags("not_can_spend_time", True)
 
 You can manage time through
 
-* [Renpy labels: Time Label](#time-label) ( **Recommended** )
+* [Renpy labels: Time Label](#time-label)
 * [Class functions: Time Handler](#time-handler)
 
 ## Time Label
@@ -114,6 +114,12 @@ if (now_is_between(start=routine.hour_start, end=routine.hour_stop)):
     # ...
 ```
 
+### Is Weekend
+```renpy
+if tm.is_weekend:
+    # ...
+```
+
 ### New Day manualy
 
 Procedure **not recommended**, use appropriate [label](#time-label).
@@ -134,10 +140,4 @@ Procedure **not recommended**, use appropriate [label](#time-label).
 ```renpy
 python:
     new_hour(3)
-```
-
-### Is Weekend
-```renpy
-if tm.is_weekend:
-    # ...
 ```
