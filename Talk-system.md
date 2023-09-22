@@ -80,7 +80,7 @@ label talk_menu:
 
 ```renpy
 python:
-    add_talk_choice(choice_character = character_name, choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
+    add_conversation_choice(choice_character = character_name, choice_text = _("Name"), label_name = "label_be_started", dict_choices = talkch_choices)
 ```
 
 ### Delete an Action in DEFAULT_LABEL_TALK
