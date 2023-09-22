@@ -7,14 +7,14 @@
 
 ![image](https://user-images.githubusercontent.com/67595890/178539932-feb4f443-64d8-4b24-a030-9e536c00d1e9.png)
 
-The Talk system is related to routines. As explained in [Routine system](Routine-system) the [TalkObject()](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk.rpy#L5) classes are used to customize the dialogues.
+The Talk system is related to routines. As explained in [Routine system](Routine-system) the [Conversation()](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk.rpy#L5) classes are used to customize the dialogues.
 
 This class extend ( have all properties and methods of ) Button class, is very important read the [NQTR Button wiki](Button).
 
 ```python
-TalkObject(name = "talk_sleep", label_name = "talk_sleep")
-TalkObject(name = "talk", conversation_background = None)
-TalkObject(name = "talk_alice_terrace", conversation_background = "bg alice terrace talk")
+Conversation(name = "talk_sleep", label_name = "talk_sleep")
+Conversation(name = "talk", conversation_background = None)
+Conversation(name = "talk_alice_terrace", conversation_background = "bg alice terrace talk")
 ```
 
 ## Constants

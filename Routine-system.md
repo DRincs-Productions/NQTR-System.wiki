@@ -15,7 +15,7 @@ For implement this you need to add this in your project:
 ```renpy
 init python:
     from pythonpackages.nqtr.routine import Commitment
-    from pythonpackages.nqtr.action_talk import TalkObject
+    from pythonpackages.nqtr.conversation import Conversation
 
 # habitual routine
 # dictionary that cannot be modified at runtime, only by modifying the code. (content is not based on saves, but from the code)
@@ -38,7 +38,7 @@ default routine = {}
 define df_routine = {
     "alice_sleep" : Commitment(
         ch_talkobj_dict={
-            "alice" : TalkObject(
+            "alice" : Conversation(
                 name="talk_alice_sleep",
                 label_name="talk_sleep",
                 conversation_background = None,
@@ -57,7 +57,7 @@ define df_routine = {
     ),
     "alice_read" : Commitment(
         ch_talkobj_dict={
-            "alice" : TalkObject(
+            "alice" : Conversation(
                 name="talk_alice_read",
                 conversation_background ="bg alice terrace talk"
             ),
@@ -78,7 +78,7 @@ python:
     routine["stagealice1"] = Commitment(characters="alice", hour_start=14, hour_stop=20, location_id="house", room_id="terrace")
 ```
 
-## Characters and TalkObject
+## Characters and Conversation
 
 How show up, into the Commitment class, you can set the `characters` and `ch_talkobj_dict` properties.
 
@@ -110,7 +110,7 @@ For add the ***icon of character*** you must use the [Character Disct](https://g
 ```python
 Commitment(
     ch_talkobj_dict={
-        "alice" : TalkObject(
+        "alice" : Conversation(
             name="talk_alice_read",
             conversation_background ="bg alice terrace talk"
         ),
@@ -144,7 +144,7 @@ define df_routine = {
     ),
     "alice_read" : Commitment(
         ch_talkobj_dict={
-            "alice" : TalkObject(
+            "alice" : Conversation(
                 name="talk_alice_read",
                 conversation_background ="bg alice terrace talk"
             ),
