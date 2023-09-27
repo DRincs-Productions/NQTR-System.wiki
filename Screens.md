@@ -1,4 +1,4 @@
-### Screens
+# Screens
 
 NQTR gives the recommended screens, but you can use your own screens.
 
