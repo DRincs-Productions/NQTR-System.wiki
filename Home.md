@@ -2,7 +2,7 @@
 
 ## Implementation steps
 
-I Important: Read all [Renpy Utility Lib Wiki](https://github.com/DRincs-Productions/renpy-utility-lib/wiki) before start. This is a dependency of NQTR Toolkit.
+Important: Read all [Renpy Utility Lib Wiki](https://github.com/DRincs-Productions/renpy-utility-lib/wiki) before start. This is a dependency of NQTR Toolkit.
 
 For show the room_navigation in your `game/script.rpy` file, add this line:
 
