@@ -19,3 +19,18 @@ exemple to connect the button to the DS screen:
 label open_characters_info:
     call screen menu_userinfo
 ```
+
+## Inventory button
+
+You can see an Inventory button in a test project, but it is not implemented in NQTR.
+This button call the label `open_inventory` if exist.
+
+So you can create your own screen.
+
+## Smartphone button
+
+You can see a Smartphone button in a test project, but it is not implemented in NQTR.
+This button call the label `open_smartphone` if exist.
+
+So you can create your own screen.
+
