@@ -5,6 +5,13 @@ NQTR gives the recommended screens, but you can use your own screens.
 ## Character Info button
 
 You can se a Character Info button in a test project, but it is not implemented in NQTR.
-This button call the label `menu_userinfo_character_info` if exist. 
+This button call the label `open_characters_info` if exist.
 
-So you can create your own screen or I recommend to use [DS-toolkit](https://github.com/DRincs-Productions/DS-toolkit).
+So you can create your own screen or I reccomand to use .
+
+exemple to connect the button to the DS screen:
+
+```renpy
+label open_characters_info:
+    call screen menu_userinfo
+```
