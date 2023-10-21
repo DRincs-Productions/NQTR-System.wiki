@@ -7,7 +7,7 @@
 
 ---
 
-![Navigation](https://user-images.githubusercontent.com/67595890/178109985-6244ffe0-a7d6-426e-a26b-ac93ad8a300a.jpg)
+![Navigation](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/6b493f40-d809-46f1-80ee-b2a905f1951d)
 
 ## Usage
 
@@ -103,7 +103,7 @@ The [Map class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pyth
 
 This class extend ( have all properties and methods of ) Button class, is very important read the [NQTR Button wiki](Button).
 
-![image](https://user-images.githubusercontent.com/67595890/193451517-10110d6f-ffb2-4742-806a-980383658f81.png)
+![Screenshot 2023-10-21 120422](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/3b5f36fe-3f37-4a26-9f51-ac2fe9a13938)
 
 ### Add a Location in dict
 
