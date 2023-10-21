@@ -27,7 +27,7 @@ define df_actions = {
 
 ## Normal Actions (with side button)
 
-![image](https://user-images.githubusercontent.com/67595890/178352676-426ed046-e5be-4b98-8a23-444513d1c19c.png)
+![Screenshot 2023-10-21 115849](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/a91021c4-3e08-4979-9b2b-262f1f95fd23)
 
 ### Add an Action in dictionary
 
@@ -69,7 +69,7 @@ python:
 
 ## Action wich Picture in background
 
-![image](https://user-images.githubusercontent.com/67595890/178355639-21fe3fb0-1e93-4d61-9c5e-1aa8d227f0a6.png)
+![Screenshot 2023-10-21 115715](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/923e986a-775e-4f32-9871-c6221985b4a2)
 
 These Actions have insert a button at the x,y position.
 
