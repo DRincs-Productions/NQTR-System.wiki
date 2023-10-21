@@ -1,4 +1,4 @@
-![Quest](https://user-images.githubusercontent.com/67595890/178110166-5712ff8e-7b89-4caf-b3df-d8411e6bd575.jpg)
+![Quest](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/3d50034e-d2f4-46c5-9b56-bed00e17787f)
 
 ## Usage
 
