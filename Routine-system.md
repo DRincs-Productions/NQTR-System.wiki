@@ -1,6 +1,6 @@
 # Routine system
 
-![Routine](https://user-images.githubusercontent.com/67595890/178110207-3b0d2932-dd08-4937-8897-47b65c70b33d.jpg)
+![Routine](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/b285da01-960b-4a0c-b05b-44c31e34a409)
 
 ## Commitment
 
