@@ -1,6 +1,6 @@
 # Conversation system
 
-![image](https://user-images.githubusercontent.com/67595890/178539932-feb4f443-64d8-4b24-a030-9e536c00d1e9.png)
+![Screenshot 2023-10-21 120118](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/b285da01-960b-4a0c-b05b-44c31e34a409)
 
 The Talk system is related to routines. As explained in [Routine system](Routine-system) the [Conversation()](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk.rpy#L5) classes are used to customize the dialogues.
 
