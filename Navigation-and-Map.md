@@ -167,6 +167,9 @@ python:
 ### Best sites for creating map images
 
 * [cyberpunk map](https://maps.piggyback.com/cyberpunk-2077/maps/night-city)
+* [Hex Kit](https://cone.itch.io/hex-kit)
+* [Village Generator](https://watabou.itch.io/village-generator)
+* [Medieval Fantasy City Generator](https://watabou.itch.io/medieval-fantasy-city-generator)
 
 ## Closed Room
 
