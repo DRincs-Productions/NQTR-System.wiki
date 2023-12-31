@@ -124,6 +124,32 @@ if tm.is_weekend:
     # ...
 ```
 
+### Check of the day of the week
+you can use tm.weekday_number to determine what day of the week you are on.
+
+example:
+```renpy
+
+if tm.weekday_number == 0
+    # Monday
+if tm.weekday_number == 1
+    # Tuesday
+if tm.weekday_number == 2
+    # Wednesday
+# ...
+
+define weekday_names = [
+    _("{#weekday}Monday"),
+    _("{#weekday}Tuesday"),
+    _("{#weekday}Wednesday"),
+    _("{#weekday}Thursday"),
+    _("{#weekday}Friday"),
+    _("{#weekday}Saturday"),
+    _("{#weekday}Sunday")
+]
+```
+
+
 ### Not recommended functions
 
 #### New Day manualy
