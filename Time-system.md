@@ -130,11 +130,11 @@ you can use tm.weekday_number to determine what day of the week you are on.
 example:
 ```renpy
 
-if tm.weekday_number == 0
+if tm.weekday_number == 0:
     # Monday
-if tm.weekday_number == 1
+if tm.weekday_number == 1:
     # Tuesday
-if tm.weekday_number == 2
+if tm.weekday_number == 2:
     # Wednesday
 # ...
 
