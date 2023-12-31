@@ -171,7 +171,7 @@ define df_routine = {
     ),
 }
 
-# https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags#ability-to-edit-flags-in-constants
+# Flags
 define flag_keys = [
     "weekend",
 ]
