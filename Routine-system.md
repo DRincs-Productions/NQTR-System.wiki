@@ -147,8 +147,8 @@ For disable a commitment you can use the property `disabled`. This property can 
 ***If is string***: you can put a key of flags ( the sistem get the value of flag). Explained here: [Flags - Ability to edit flags in constants](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags#ability-to-edit-flags-in-constants)
 
 In case there are multiple routines in a given hour for a given character:
-- if all are enabled, only the routine with the highest priority will be used while the others are ignored
-- if the routine with the highest priority is disabled, only the second one with the highest priority will be enabled
+- if all are enabled, only the routine with the highest [priority](#priority) will be used while the others are ignored
+- if the routine with the highest priority is disabled, only the second one with the highest [priority](#priority) will be enabled
 - and so on
 
 Exemple:
