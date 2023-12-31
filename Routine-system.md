@@ -170,6 +170,18 @@ define df_routine = {
         background ="bg alice terrace",
     ),
 }
+
+# https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags#ability-to-edit-flags-in-constants
+define flag_keys = [
+    "weekend",
+]
+label update_current_flags_custom:
+    # Custom code
+    if tm.is_weekend:
+        $ set_flags("weekend", True)
+    else:
+        $ set_flags("weekend", False)
+    return
 ```
 
 ## Events
