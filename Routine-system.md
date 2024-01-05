@@ -23,7 +23,7 @@ define df_routine = {
 }
 ```
 
-### Add an Commitment in [dictionary](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/routine.py)
+### Add an Commitment in [dictionary](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/routine_value.rpy)
 
 **Recommended**
 
