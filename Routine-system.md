@@ -4,7 +4,7 @@
 
 ## Commitment
 
-The [Commitment class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/quest.py#L56) is the fundamental element.
+The [Commitment class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/routine.py) is the fundamental element.
 
 ### Usage
 
