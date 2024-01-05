@@ -4,7 +4,7 @@
 
 ## Commitment
 
-The [Commitment class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/routine.py) is the fundamental element.
+The [Commitment class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/routine.py) is the fundamental element for creating a routine system.
 
 ### Usage
 
