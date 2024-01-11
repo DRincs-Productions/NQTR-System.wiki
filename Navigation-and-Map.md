@@ -11,7 +11,7 @@
 
 ## Usage
 
-**INFO**: For don't create problems if you not implement this in your project, the `rooms`, `locations` and `maps` are not defined by default empty. BUT not save the changes.
+**INFO**: For don't create problems if you not implement this in your project, the `rooms`, `locations` and `maps` are not defined by default empty. BUT, if you use the dict without initializing it, the system not save the changes.
 
 For implement this you need to add this in your project:
 
