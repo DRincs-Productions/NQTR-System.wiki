@@ -172,6 +172,7 @@ python:
 * [Medieval Fantasy City Generator](https://watabou.itch.io/medieval-fantasy-city-generator)
 * [Tabletop RPG Map editor II](https://deepnight.itch.io/tabletop-rpg-map-editor)
 * [Neighbourhood Generator](https://watabou.itch.io/neighbourhood)
+* [Styling Wizard](https://mapstyle.withgoogle.com/)
 
 ## Closed Room
 
