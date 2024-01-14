@@ -170,6 +170,8 @@ python:
 * [Hex Kit](https://cone.itch.io/hex-kit)
 * [Village Generator](https://watabou.itch.io/village-generator)
 * [Medieval Fantasy City Generator](https://watabou.itch.io/medieval-fantasy-city-generator)
+* [Tabletop RPG Map editor II](https://deepnight.itch.io/tabletop-rpg-map-editor)
+* [Neighbourhood Generator](https://watabou.itch.io/neighbourhood)
 
 ## Closed Room
 
