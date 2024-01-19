@@ -143,10 +143,4 @@ label talk_back_custom:
 DEFAULT_LABEL_TALK = "nqtr_talk"
 ```
 
-```renpy
-define gui.default_talk_button_icon = "/nqtr_interface/action-talk.webp"
-```
-
 `DEFAULT_LABEL_TALK`: in case `label_name` is not set this label will be started
-
-`gui.default_talk_button_icon`: in case `button_icon` is not use this icon

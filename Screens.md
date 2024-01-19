@@ -44,3 +44,4 @@ So you can create your own screen.
 * Add `nqtr_menu_icon_phone` image in your game folder and edit Smartphone button.
 * Add `nqtr_menu_icon_map` image in your game folder and edit Map button.
 * Add `nqtr_menu_icon_wait` image in your game folder and edit Wait button.
+* Add `nqtr_menu_icon_talk` image in your game folder and edit Talk button.
