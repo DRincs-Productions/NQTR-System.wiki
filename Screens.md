@@ -4,7 +4,7 @@ NQTR gives the recommended screens, but you can use your own screens.
 
 ## Quest memo button
 
-For custom this button is in development: https://github.com/DRincs-Productions/NQTR-System/issues/87
+For custom this button is in development: <https://github.com/DRincs-Productions/NQTR-System/issues/87>
 
 ## Character Info button
 
@@ -34,3 +34,13 @@ This button call the label `open_smartphone` if exist.
 
 So you can create your own screen.
 
+## Edit icons
+
+* Add `nqtr_menu_icon_options` image in your game folder and edit Options button.
+* Add `nqtr_menu_icon_characters_info` image in your game folder and edit Character Info button.
+* Add `nqtr_menu_memo` image in your game folder and edit Quest memo button.
+* Add `nqtr_menu_icon_help` image in your game folder and edit Help button.
+* Add `nqtr_menu_icon_inventory` image in your game folder and edit Inventory button.
+* Add `nqtr_menu_icon_phone` image in your game folder and edit Smartphone button.
+* Add `nqtr_menu_icon_map` image in your game folder and edit Map button.
+* Add `nqtr_menu_icon_wait` image in your game folder and edit Wait button.
