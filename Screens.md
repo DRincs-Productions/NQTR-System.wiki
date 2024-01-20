@@ -34,6 +34,9 @@ This button call the label `open_smartphone` if exist.
 
 So you can create your own screen.
 
+## Recommended icon pack
+* [Detailed Straight Lineal color](https://www.freepik.com/author/freepik/icons/detailed-straight-lineal-color_12?t=f#from_element=resource_detail)
+
 ## Edit icons
 
 * Add `nqtr_menu_icon_options` image in your game folder and edit Options button.
