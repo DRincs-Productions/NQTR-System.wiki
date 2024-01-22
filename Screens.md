@@ -36,6 +36,7 @@ So you can create your own screen.
 
 ## Recommended icon pack
 * [Detailed Straight Lineal color](https://www.freepik.com/author/freepik/icons/detailed-straight-lineal-color_12?t=f)
+* [Basic Rounded Flat](https://www.freepik.com/author/freepik/icons/basic-rounded-flat_6?t=f#from_element=resource_detail)
 
 ## Edit icons
 
