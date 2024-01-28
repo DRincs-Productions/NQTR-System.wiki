@@ -2,10 +2,6 @@
 
 NQTR gives the recommended screens, but you can use your own screens.
 
-## Quest memo button
-
-For custom this button is in development: <https://github.com/DRincs-Productions/NQTR-System/issues/87>
-
 ## Character Info button
 
 You can see a Character Info button in a test project, but it is not implemented in NQTR.
@@ -35,6 +31,7 @@ This button call the label `open_smartphone` if exist.
 So you can create your own screen.
 
 ## Recommended icon pack
+
 * [Detailed Straight Lineal color](https://www.freepik.com/author/freepik/icons/detailed-straight-lineal-color_12?t=f)
 * [Basic Rounded Flat](https://www.freepik.com/author/freepik/icons/basic-rounded-flat_6?t=f#from_element=resource_detail)
 
