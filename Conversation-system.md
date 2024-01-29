@@ -2,7 +2,7 @@
 
 ![Screenshot 2023-10-21 120118](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/b285da01-960b-4a0c-b05b-44c31e34a409)
 
-The Talk system is related to routines. As explained in [Routine system](Routine-system) the [Conversation()](https://github.com/DRincs-Productions/NQTR-toolkit/blob/main/game/tool/action_talk.rpy#L5) classes are used to customize the dialogues.
+The Talk system is related to routines. As explained in [Routine system](Routine-system) the [Conversation()](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/conversation.py) classes are used to customize the dialogues.
 
 This class extend ( have all properties and methods of ) Button class, is very important read the [NQTR Button wiki](Button).
 
