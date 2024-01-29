@@ -49,7 +49,7 @@ make the button image almost totally transparent:
 image action bedroom_mc tv:
     "enviroment_mc_home/bedroom_mc/button/tv.webp"
     alpha 0.01
-image action bedroom_mc tv selected = "enviroment_mc_home/bedroom_mc/tv[tm.timeslot_number].webp"
+image action bedroom_mc tv selected = "enviroment_mc_home/bedroom_mc/tv.webp"
 ```
 
 So:
