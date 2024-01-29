@@ -110,9 +110,16 @@ define DEFAULT_BLOCK_SPENDTIME_DIALOGUE = _("You can't do that now")
 
 ### Not recommended functions
 
+This functions are not recommended because not update update olther variables conditioned by time.
+
+So is consigliabile use the `label after_spending_time(is_check_event=False, is_check_routines=True)` after this functions.
+
+I left the possibility of using them for those who want to follow in a python code.
+Or to customize some possibilities.
+
 #### New Day manualy
 
-Procedure **not recommended**, use appropriate [label](#time-label).
+Procedure **not recommended**, use appropriate [label](#new-day).
 
 **Tip**: use [**after_spending_time**](Methods-for-closing-a-label#jump-after_spending_time) at the end
 
@@ -123,7 +130,7 @@ python:
 
 #### New Houre manualy
 
-Procedure **not recommended**, use appropriate [label](#time-label).
+Procedure **not recommended**, use appropriate [label](#wait).
 
 **Tip**: use [**after_spending_time**](Methods-for-closing-a-label#jump-after_spending_time) at the end.
 
