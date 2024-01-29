@@ -1,5 +1,7 @@
 # Time system
 
+Time system is a system that allows you to manage the time of the game. The class that handles Time is [TimeHandler](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/time.py#L9).
+
 ## Usage
 
 **INFO**: For don't create problems if you not implement this in your project, the `tm` are not defined by default empty. BUT, if you use the dict without initializing it, the system not save the changes.
@@ -34,23 +36,7 @@ default tm = TimeHandler(
 )
 ```
 
-You can manage time through
-
-* [Renpy labels: Time Label](#time-label)
-* [Class functions: Time Handler](#time-handler)
-
-### Time Label
-
-#### Defalut Value
-
-```renpy
-# pressing the hold button will increase the time of:
-define DEFAULT_WAIT_HOUR = 1
-# using the default new day function the time of the next day will be:
-define DEFAULT_BLOCK_SPENDTIME_DIALOGUE = _("You can't do that now")
-```
-
-#### New Day
+### New Day
 
 (**code-snippets**: `DR_NewDay`)
 
@@ -59,7 +45,7 @@ call new_day
 call new_day(time_of_new_day = 9)
 ```
 
-#### Wait
+### Wait
 
 (**code-snippets**: `DR_Wait`)
 
@@ -68,11 +54,7 @@ call wait
 call wait(wait_hour = 3)
 ```
 
-### Time Handler
-
-The class that handles Time is [TimeHandler](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/time.py#L9).
-
-#### Now is between
+### Now is between
 
 (**code-snippets**: `DR_NowIsBetween`)
 
@@ -83,14 +65,14 @@ if (now_is_between(start=routine.hour_start, end=routine.hour_stop)):
     # ...
 ```
 
-#### Is Weekend
+### Is Weekend
 
 ```renpy
 if tm.is_weekend:
     # ...
 ```
 
-#### Check of the day of the week
+### Check of the day of the week
 
 you can use tm.weekday_number to determine what day of the week you are on.
 
@@ -117,9 +99,18 @@ define weekday_names = [
 ]
 ```
 
-#### Not recommended functions
+### Defalut Value
 
-##### New Day manualy
+```renpy
+# pressing the hold button will increase the time of:
+define DEFAULT_WAIT_HOUR = 1
+# using the default new day function the time of the next day will be:
+define DEFAULT_BLOCK_SPENDTIME_DIALOGUE = _("You can't do that now")
+```
+
+### Not recommended functions
+
+#### New Day manualy
 
 Procedure **not recommended**, use appropriate [label](#time-label).
 
@@ -130,7 +121,7 @@ python:
     new_day()
 ```
 
-##### New Houre manualy
+#### New Houre manualy
 
 Procedure **not recommended**, use appropriate [label](#time-label).
 
