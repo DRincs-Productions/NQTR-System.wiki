@@ -11,7 +11,7 @@
 
 The navigation system is designed in the following way:
 
-* The player moves between rooms and can move And from the room he can move to another room in the same location.
+* The player moves between rooms and from the current room can move to another room at the same location.
 * For move in another location the player need to use the map.
 
 ## Usage
