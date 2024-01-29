@@ -55,5 +55,5 @@ image action bedroom_mc tv selected = "enviroment_mc_home/bedroom_mc/tv.webp"
 So:
 
 ```py
-Act(name = _("TV"), picture_in_background = "action bedroom_mc tv", picture_in_background_selected = "action bedroom_mc tv selected", label_name = "nap"),
+Act(name = _("TV"), picture_in_background = "action bedroom_mc tv", picture_in_background_selected = "action bedroom_mc tv selected", label_name = "watching_tv"),
 ```
