@@ -9,6 +9,11 @@
 
 ![Navigation](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/6b493f40-d809-46f1-80ee-b2a905f1951d)
 
+The navigation system is designed in the following way:
+
+* The player moves between rooms and can move And from the room he can move to another room in the same location.
+* For move in another location the player need to use the map.
+
 ## Usage
 
 **INFO**: For don't create problems if you not implement this in your project, the `rooms`, `locations` and `maps` are not defined by default empty. BUT, if you use the dict without initializing it, the system not save the changes.
@@ -111,7 +116,9 @@ This class extend ( have all properties and methods of ) Button class, is very i
 
 ![Screenshot 2023-10-21 120422](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/3b5f36fe-3f37-4a26-9f51-ac2fe9a13938)
 
-### Add a Location in dict
+### Add a Map in dict
+
+There is the possibility to add more maps and connect them with `map_id_north`, `map_id_south`, `map_id_west` and `map_id_east`.
 
 (**code-snippets**: `DR_MapAdd_in_dict`)
 
