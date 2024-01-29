@@ -46,3 +46,23 @@ So you can create your own screen.
 * Add `nqtr_menu_icon_map` image in your game folder and edit Map button.
 * Add `nqtr_menu_icon_wait` image in your game folder and edit Wait button.
 * Add `nqtr_menu_icon_talk` image in your game folder and edit Talk button.
+
+## Room Button
+
+Into the exemple project, I use a room button [Ren'Py Layered Image Masks by Feniks](https://feniksdev.com/how-to-mask-images-in-renpy) to create a room button.
+The [Ren'Py Layered Image Masks by Feniks](https://feniksdev.com/how-to-mask-images-in-renpy) resize a image into a image mask.
+
+exemple:
+
+```renpy
+image pre action alarm = Transform("/nqtr_interface/alarm.webp", xysize=(gui.sprite_size, gui.sprite_size))
+image action alarm = LayeredImageMask("pre action alarm",
+    Transform(crop=(0, 0, gui.sprite_size, gui.sprite_size)),
+    mask="sprite mask",
+    foreground="sprite foreground",
+    background="sprite background"
+)
+```
+
+But if you use large images and/or there are many rooms in one place, this can create major slowdowns.
+So in this case I recommend you create button images by hand.
