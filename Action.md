@@ -71,31 +71,16 @@ python:
 
 ![Screenshot 2023-10-21 115715](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/923e986a-775e-4f32-9871-c6221985b4a2)
 
-These Actions have insert a button at the x,y position.
+Thanks to the "[Picture in Background](Button#picture-in-background)" option you can add actions not on the right but in an x, y position of your preference. Read more here: [Picture in Background](Button#picture-in-background)
 
-To create one just value the parameter `picture_in_background` and `xpos`, `ypos`
-
-**Info**: An Action can have both the side button and the x,y button
-
-### Add an Action wich Picture in background
-
-(**code-snippets**: `DR_ActionAdd_inBG`)
+exemples:
 
 ```renpy
 python:
     actions["action_id"] = Action(name = _("Name"),  picture_in_background = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], hour_start=0, hour_stop=24)
 ```
 
-### Add an Action wich Picture in background in dictionary
-
-(**code-snippets**: `DR_ActionAdd_inBG_in_dict`)
-
 ```renpy
-# dictionary editable at runtime, but it is strongly discouraged to pre-enter elements (dictionary contents are based only on saves)
-default actions = {}
-
-# habitual actions
-# dictionary that cannot be modified at runtime, only by modifying the code. (content is not based on saves, but from the code)
 define df_actions = {
     "action_id" : Action(name = _("Name"),  picture_in_background = "/icon_url.webp", label_name = "label_be_started", room_ids=["room_id_1", "room_id_2"], hour_start=0, hour_stop=24),
 }
