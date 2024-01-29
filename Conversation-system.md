@@ -137,6 +137,13 @@ label talk_back_custom:
     return
 ```
 
+
+## Conversation wich Picture in background
+
+![Screenshot 2023-10-21 115715](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/923e986a-775e-4f32-9871-c6221985b4a2)
+
+With to the "[Picture in Background](Button#picture-in-background)" option you can add conversations not on the right but in an x, y position of your preference. Read more here: [Picture in Background](Button#picture-in-background)
+
 ## Constants
 
 ```python
