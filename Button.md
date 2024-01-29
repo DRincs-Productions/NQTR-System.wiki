@@ -37,3 +37,23 @@ You need to have the following images:
 * background
 * "area" of the button
 * (optional) hover image
+
+exemple:
+
+![bedroom_mc0](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/d90fa551-7339-46c3-a207-d0ff59dc3f8e)
+![tv](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/4acff9f2-3191-4533-bd8f-1b61502a8a88)
+![tv0](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/e257f669-a07d-49a1-b46a-41334fbfcb26)
+
+make the button image almost totally transparent:
+```renpy
+image action bedroom_mc tv:
+    "enviroment_mc_home/bedroom_mc/button/tv.webp"
+    alpha 0.01
+image action bedroom_mc tv selected = "enviroment_mc_home/bedroom_mc/tv[tm.timeslot_number].webp"
+```
+
+So:
+
+```py
+Act(name = _("TV"), picture_in_background = "action bedroom_mc tv", picture_in_background_selected = "action bedroom_mc tv selected", label_name = "nap"),
+```
