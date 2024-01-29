@@ -20,7 +20,7 @@ This option allows you to add an image with the button function to a specific lo
 This is very useful for adding elements in the room that you want to interact with. (For example: TV, character, doors...)
 
 To use this option just give a value to picture_in_background instead of button_icon.  
-In case both are valued you will see 2 pictures the [NQTR Button](Button) and [Picture in Background](#picture-in-background)
+In case both are valued you will see both the button in the "button list" and in the x, y position of your choice.
 
 The following properties are used only for  [Picture in Background](#picture-in-background):
 
