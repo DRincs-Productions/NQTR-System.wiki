@@ -44,7 +44,7 @@ default tm = TimeHandler(
 
 For block the spending time you can use the flag `not_can_spend_time`:
 
-You need to add the flag in the list of flags:
+You need to add the flag in the list of [Flags](https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags):
 
 ```renpy
 # https://github.com/DRincs-Productions/renpy-utility-lib/wiki/Flags
@@ -119,15 +119,18 @@ if (now_is_between(start=routine.hour_start, end=routine.hour_stop)):
 ```
 
 ### Is Weekend
+
 ```renpy
 if tm.is_weekend:
     # ...
 ```
 
 ### Check of the day of the week
+
 you can use tm.weekday_number to determine what day of the week you are on.
 
 example:
+
 ```renpy
 
 if tm.weekday_number == 0:
@@ -148,7 +151,6 @@ define weekday_names = [
     _("{#weekday}Sunday")
 ]
 ```
-
 
 ### Not recommended functions
 
