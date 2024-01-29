@@ -94,6 +94,8 @@ This class extend ( have all properties and methods of ) Button class, is very i
 
 (**code-snippets**: `DR_LocationAdd_in_list`)
 
+When the player click on the location button, the player will be moved to the `external_room_id` and close the map.
+
 ```renpy
 define locations = [
         Location(id = "house_id", key_map="map", name=_("My house"), picture_in_background="icon map home", external_room_id="house_id_external_room", xalign=0.5, yalign=0.5),
