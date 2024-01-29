@@ -24,7 +24,16 @@ In case both are valued you will see both the button in the "button list" and in
 
 The following properties are used only for  [Picture in Background](#picture-in-background):
 
-* `picture_in_background: Optional[str] = None`
-* `picture_in_background_selected: Optional[str] = None`
+* `picture_in_background: Optional[str] = None`: [idle image](https://www.renpy.org/doc/html/screens.html#screen-property-idle)
+* `picture_in_background_selected: Optional[str] = None`: [hover/selected image](https://www.renpy.org/doc/html/screens.html#screen-property-hover)
 * `xalign: Optional[Union[int, float]] = None`
 * `yalign: Optional[Union[int, float]] = None`
+
+## Make a background area a button
+
+If you don't want to add an image in the background, but want to click on a certain area of the image, you can use the following trick.
+
+You need to have the following images:
+* background
+* the "area" of the button
+* (optional) a hover image
