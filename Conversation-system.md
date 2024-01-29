@@ -137,8 +137,7 @@ label talk_back_custom:
     return
 ```
 
-
-## Conversation wich Picture in background
+## Conversation with Picture in background
 
 ![Screenshot 2023-10-21 115715](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/923e986a-775e-4f32-9871-c6221985b4a2)
 

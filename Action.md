@@ -67,7 +67,7 @@ python:
     actions.pop("action_id")
 ```
 
-## Action wich Picture in background
+## Action with Picture in background
 
 ![Screenshot 2023-10-21 115715](https://github.com/DRincs-Productions/NQTR-System/assets/67595890/923e986a-775e-4f32-9871-c6221985b4a2)
 
