@@ -35,5 +35,5 @@ If you don't want to add an image in the background, but want to click on a cert
 
 You need to have the following images:
 * background
-* the "area" of the button
-* (optional) a hover image
+* "area" of the button
+* (optional) hover image
