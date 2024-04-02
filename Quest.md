@@ -53,6 +53,8 @@ python:
 
 (**code-snippets**: `DR_QuestNextStage`)
 
+This function is used to move to the next stage of a quest.
+
 ```renpy
 python:
     quest_next_stage(id = "quest_id")
@@ -61,6 +63,8 @@ python:
 ### Next Stage Only if is completed
 
 (**code-snippets**: `DR_QuestNextStageIfCompleted`)
+
+This function is used to move to the next stage of a quest only if the current stage is completed.
 
 (in process)
 
