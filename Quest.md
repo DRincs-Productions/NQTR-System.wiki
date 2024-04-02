@@ -58,15 +58,15 @@ python:
     quest_next_stage(id = "quest_id")
 ```
 
-### Next Stage Only it is completed
+### Next Stage Only if is completed
 
-(**code-snippets**: `DR_QuestNextStageIfIsCompleted`)
+(**code-snippets**: `DR_QuestNextStageIfCompleted`)
 
 (in process)
 
 ```renpy
 python:
-    quest_next_stage_only_is_completed(id = "quest_id")
+    quest_next_stage_only_if_completed(id = "quest_id")
 ```
 
 ### If Number of Stages completed in Quest
@@ -90,6 +90,7 @@ python:
 ### Quest description
 
 If you need a description of the quest that true over time, you need to add this in your project:
+
 ```renpy
 default quests_descriptions = {
     # "quest_id"  : "description",
