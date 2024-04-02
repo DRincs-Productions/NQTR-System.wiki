@@ -105,12 +105,31 @@ default quests_descriptions = {
 
 For complete a quest you need use [Next Stage](#next-stage) until the last stage.
 
+#### Force completion of a quest
+
 There is a way to force completion of a quest, that is to set the `number_stages_completed_in_quest["quest_id"]` to the last stage.
 
 ```renpy
 python:
     ## -1 because the list starts at 0
     number_stages_completed_in_quest["quest_id"] = len(quests[cur_task_menu].stage_ids) - 1
+```
+
+#### Quest in development
+
+If you want to show a message that the quest is in development, when the quest is completed, you can use the `development` parameter.
+
+```renpy
+define quests = {
+    "ann"  : Quest(
+        id = "ann",
+        title = _("Help [an]"),
+        info_image = None,
+        stage_ids = ["talk al about ann", "take the key"], 
+        description = _("Long Description"),
+        development = True,
+    ),
+}
 ```
 
 ## Stage
