@@ -101,6 +101,18 @@ default quests_descriptions = {
 }
 ```
 
+### Completing a quest
+
+For complete a quest you need use [Next Stage](#next-stage) until the last stage.
+
+There is a way to force completion of a quest, that is to set the `number_stages_completed_in_quest["quest_id"]` to the last stage.
+
+```renpy
+python:
+    ## -1 because the list starts at 0
+    number_stages_completed_in_quest["quest_id"] = len(quests[cur_task_menu].stage_ids) - 1
+```
+
 ## Stage
 
 The [Stage class](https://github.com/DRincs-Productions/NQTR-System/blob/main/pythonpackages/nqtr/quest.py#L56) is a class necessary for the proper functioning of a quest. (Quests are a list of Stages).
